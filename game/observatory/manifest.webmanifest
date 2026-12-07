@@ -1,0 +1,14 @@
+{
+  "name": "PoliSim Evidence Observatory",
+  "short_name": "PoliSimObs",
+  "description": "A quality-gated evidence catalog and historical-accuracy laboratory for PoliSim-DBE.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f5f0",
+  "theme_color": "#1c3a13",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

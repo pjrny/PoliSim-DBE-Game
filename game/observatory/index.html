@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c3a13">
+  <meta name="description" content="A quality-gated evidence catalog and historical-accuracy laboratory for PoliSim-DBE.">
+  <title>PoliSim Evidence Observatory</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to observatory content</a>
+  <header class="site-header">
+    <div class="masthead">
+      <a class="brand" href="#catalog" aria-label="PoliSim Evidence Observatory catalog">
+        <span class="brand-mark" aria-hidden="true">P/E</span>
+        <span class="brand-copy"><strong>POLISIM</strong><span>EVIDENCE OBSERVATORY</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Observatory views">
+        <a href="#catalog" data-nav="catalog">Catalog <span id="nav-catalog-count">00</span></a>
+        <a href="#accuracy" data-nav="accuracy">Accuracy</a>
+        <a href="#decisions" data-nav="decisions">Decision lab</a>
+        <a href="#program" data-nav="program">Research program</a>
+      </nav>
+      <div class="run-stamp"><span>LOCAL EVIDENCE NODE</span><strong id="generated-on">—</strong></div>
+      <button class="mobile-filters" id="mobile-filters" type="button" aria-expanded="false" aria-controls="filter-shelf">Filters</button>
+      <button class="mobile-menu" id="mobile-menu" type="button" aria-expanded="false" aria-controls="primary-nav-mobile">Menu</button>
+    </div>
+    <nav class="mobile-nav" id="primary-nav-mobile" aria-label="Mobile observatory views" hidden>
+      <a href="#catalog" data-nav="catalog">Catalog</a><a href="#accuracy" data-nav="accuracy">Accuracy</a><a href="#decisions" data-nav="decisions">Decision lab</a><a href="#program" data-nav="program">Research program</a>
+    </nav>
+    <div class="filter-shelf" id="filter-shelf">
+      <div class="search-wrap">
+        <label for="catalog-search">Search the evidence index</label>
+        <div class="search-field"><span aria-hidden="true">/</span><input id="catalog-search" type="search" placeholder="Title, author, mechanism, metric, Act…" autocomplete="off"><kbd>/</kbd></div>
+      </div>
+      <div class="filter-field"><label for="class-filter">Evidence class</label><select id="class-filter"><option value="all">All classes</option></select></div>
+      <div class="filter-field"><label for="pillar-filter">Simulation pillar</label><select id="pillar-filter"><option value="all">All pillars</option></select></div>
+      <div class="filter-field"><label for="status-filter">Review state</label><select id="status-filter"><option value="all">All states</option></select></div>
+      <div class="filter-field"><label for="sort-order">Order</label><select id="sort-order"><option value="curated">Foundational first</option><option value="newest">Newest year</option><option value="oldest">Oldest year</option><option value="title">Title A–Z</option></select></div>
+      <div class="filter-actions"><button class="text-button" id="reset-filters" type="button">Reset</button><button class="shortlist-filter" id="shortlist-filter" type="button" aria-pressed="false">Shortlist <span id="shortlist-count">0</span></button></div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="view" id="view-catalog" data-view="catalog" aria-labelledby="catalog-title">
+      <div class="section-intro compact-intro">
+        <div><p class="kicker">INDEX / EVIDENCE OBJECTS</p><h1 id="catalog-title">A research catalog with a chain of custody.</h1></div>
+        <p>Foundational mechanisms, newer studies, official data and research code—mapped to the simulation without mistaking discovery for proof.</p>
+      </div>
+      <div class="metric-strip" id="catalog-metrics" aria-label="Catalog totals"></div>
+      <div class="catalog-ledger" aria-live="polite">
+        <div><strong id="result-count">0 records</strong><span id="active-filter-copy">Complete index</span></div>
+        <p><span class="legend-dot verified"></span> exact source checked <span class="legend-dot pending"></span> discovery pending <span class="legend-dot registry"></span> registry metadata</p>
+      </div>
+      <div class="record-columns" aria-hidden="true"><span>STATE / YEAR</span><span>WORK / RESPONSIBLE AUTHOR</span><span>CLASS / DOMAIN</span><span>SIMULATION LINKS</span><span>REVIEW</span><span>SAVE</span></div>
+      <div id="records-list" class="records-list"></div>
+      <div class="empty-state" id="catalog-empty" hidden><p class="kicker">NO MATCH</p><h2>No evidence object fits this filter combination.</h2><button class="primary-button" type="button" id="empty-reset">Clear filters</button></div>
+      <noscript><p class="noscript">JavaScript is required to explore the local catalog. The source JSON files remain directly inspectable.</p></noscript>
+    </section>
+
+    <section class="view" id="view-accuracy" data-view="accuracy" aria-labelledby="accuracy-title" hidden>
+      <div class="section-intro accuracy-intro">
+        <div><p class="kicker">ACCURACY LAB / 2008–2024</p><h1 id="accuracy-title">Calibration, not validation.</h1></div>
+        <p>Errors stay in their native units, by metric and era. There is no aggregate “accuracy percentage,” and no hidden endpoint-fitting objective.</p>
+      </div>
+      <aside class="disclosure-band"><strong>Holdout status</strong><p>Annual observations through 2024 were inspected during discovery. These are calibration references—not pristine out-of-sample tests. Determinism is not empirical accuracy.</p></aside>
+      <div id="coverage-metrics" class="metric-strip"></div>
+      <div class="lab-toolbar">
+        <div><label for="accuracy-arm">Replay arm</label><select id="accuracy-arm"><option value="control">Control / no policy</option><option value="bounded_decisions">Bounded IIJA proxy</option></select></div>
+        <div><label for="trajectory-metric">Trajectory metric</label><select id="trajectory-metric"></select></div>
+        <p id="replay-status">Loading local replay…</p>
+      </div>
+      <div class="accuracy-grid">
+        <article class="panel chart-panel"><div class="panel-heading"><div><p class="kicker">ANNUAL TRAJECTORY</p><h2 id="trajectory-title">Simulation vs official reference</h2></div><div class="chart-legend"><span class="sim-line">Simulation</span><span class="official-line">Official</span></div></div><div id="trajectory-chart" class="trajectory-chart"></div><p class="panel-note" id="trajectory-note"></p></article>
+        <article class="panel interpretation-panel"><p class="kicker">READING THE RUN</p><h2>What this can—and cannot—establish</h2><ul class="interpretation-list"><li><strong>Comparable macro references</strong><span>Official series support error measurement after units and time basis are aligned.</span></li><li><strong>Authored social references</strong><span>Useful diagnostics, but not independent empirical ground truth.</span></li><li><strong>Determinant references</strong><span>Non-comparable until construct, scale, direction and time basis are validated.</span></li><li><strong>Decision coverage</strong><span>Exactly one bounded partial IIJA proxy is executed; no exact historical reconstruction is claimed.</span></li></ul></article>
+      </div>
+      <article class="panel error-panel"><div class="panel-heading"><div><p class="kicker">PER-METRIC ERROR</p><h2>MAE and RMSE by era</h2></div><span class="microcopy">Native units · no cross-unit aggregation</span></div><div class="table-scroll"><table class="data-table" id="error-table"><thead><tr><th>Metric</th><th>Reference class</th><th>Era</th><th>N</th><th>MAE</th><th>RMSE</th><th>Relative within metric</th></tr></thead><tbody></tbody></table></div></article>
+      <article class="panel determinant-panel"><div class="panel-heading"><div><p class="kicker">SEMANTIC COMPARABILITY GATE</p><h2>Determinants remain diagnostic</h2></div><span class="status-badge status-pending">NOT AN OPTIMIZATION TARGET</span></div><p>Comparator IDs such as <code>trade</code>, <code>output</code>, <code>fincenter</code> and <code>reserve_fx</code> are not silently equated with integrated Big Cycle constructs. The values below describe the present comparator only.</p><div class="table-scroll"><table class="data-table" id="determinant-table"><thead><tr><th>Comparator ID</th><th>Era</th><th>N</th><th>MAE</th><th>RMSE</th><th>Decision use</th></tr></thead><tbody></tbody></table></div></article>
+      <article class="panel impact-panel"><div class="panel-heading"><div><p class="kicker">BOUNDED DECISION / 2024 Q4</p><h2>Endpoint impact is a diagnostic, not a welfare ranking</h2></div></div><div class="table-scroll"><table class="data-table" id="impact-table"><thead><tr><th>Metric</th><th>Control</th><th>Bounded</th><th>Δ</th><th>Δ |error|</th><th>Reference</th><th>Assessment</th></tr></thead><tbody></tbody></table></div></article>
+    </section>
+
+    <section class="view" id="view-decisions" data-view="decisions" aria-labelledby="decisions-title" hidden>
+      <div class="section-intro"><div><p class="kicker">DECISION LAB / INDEPENDENT BRANCHES</p><h1 id="decisions-title">One decision. One fresh trajectory.</h1></div><p>Each treatment begins from a fresh state, matches control before its sole decision, then continues independently. No stacked treatment sequences.</p></div>
+      <aside class="disclosure-band green"><strong>Isolation invariant</strong><p>Pre-decision full-state digests must match; exactly one policy application may differ; replay-only epidemic or exogenous drivers remain outside ordinary counterfactual play.</p></aside>
+      <div id="branch-metrics" class="metric-strip"></div>
+      <article class="panel branch-panel"><div class="panel-heading branch-heading"><div><p class="kicker">COUNTERFACTUAL REGISTER</p><h2>Bounded Act interventions</h2></div><div class="branch-controls"><label for="branch-policy">Policy</label><select id="branch-policy"><option value="all">All policies</option></select></div></div><div class="table-scroll"><table class="data-table branch-table" id="branch-table"><thead><tr><th>Policy / decision</th><th>Change</th><th>Timing</th><th>Isolation</th><th>Δ real GDP</th><th>Δ debt/GDP</th><th>Δ unemployment</th><th>Details</th></tr></thead><tbody></tbody></table></div><div class="empty-state" id="branch-empty" hidden><h2>No completed independent branch run is loaded.</h2><p>The historical IIJA proxy remains available in Accuracy; the isolated Act sweep has not been loaded into this payload.</p></div></article>
+      <article class="panel coverage-panel"><div class="panel-heading"><div><p class="kicker">HISTORICAL-DECISION COVERAGE</p><h2>What the simulation can actually represent</h2></div><div class="branch-controls"><label for="coverage-filter">Classification</label><select id="coverage-filter"><option value="all">All classifications</option><option value="direct">Direct</option><option value="partial">Partial</option><option value="unrepresented">Unrepresented</option><option value="exogenous-only">Exogenous only</option></select></div></div><p class="panel-note">Reviewed historical decisions are not converted into executable actions unless the mapping is defensible. Excluded proxies and their rationale remain visible.</p><div id="coverage-list" class="coverage-list"></div></article>
+    </section>
+
+    <section class="view" id="view-program" data-view="program" aria-labelledby="program-title" hidden>
+      <div class="section-intro"><div><p class="kicker">RESEARCH PROGRAM / FOUNDATION FIRST</p><h1 id="program-title">A narrowing search, not an endless crawl.</h1></div><p>The opening cycle builds the mechanisms and measurement base. Later searches target uncovered decisions, multi-era errors and contradictions.</p></div>
+      <article class="program-contract"><p>RESEARCH MAY PROPOSE CHANGES.</p><h2>Only reproducible multi-era benchmarks may promote them.</h2><div><span>No automatic equation edits</span><span>No citation-count ranking</span><span>No GitHub-star quality points</span><span>No abstract-only coefficients</span></div></article>
+      <section class="program-section"><div class="program-section-heading"><p class="kicker">OPENING CYCLE / 14 DAYS</p><h2>Foundational rotation</h2></div><div id="rotation-list" class="rotation-list"></div></section>
+      <section class="program-section"><div class="program-section-heading"><p class="kicker">EVIDENCE GATES</p><h2>Review tier authorizes use—not merge</h2></div><div id="tier-grid" class="tier-grid"></div></section>
+      <div class="program-two-column">
+        <section class="program-section"><div class="program-section-heading"><p class="kicker">PROMOTION CONTRACT</p><h2>Required candidate gates</h2></div><ol id="promotion-gates" class="gate-list"></ol><blockquote id="merge-gate"></blockquote></section>
+        <section class="program-section"><div class="program-section-heading"><p class="kicker">NARROWING RULES</p><h2>When search must stop</h2></div><div id="narrowing-rules" class="narrowing-rules"></div></section>
+      </div>
+      <section class="program-section"><div class="program-section-heading"><p class="kicker">REJECTED METADATA</p><h2>First-hit mismatches remain in the audit trail</h2></div><div id="rejected-list" class="rejected-list"></div></section>
+      <section class="program-section"><div class="program-section-heading"><p class="kicker">SOURCE INTEGRITY</p><h2>Production simulation remains untouched</h2></div><div id="integrity-list" class="integrity-list"></div></section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><strong>POLISIM EVIDENCE OBSERVATORY</strong><span>Separate evidence layer · zero production writes</span></div><p id="footer-contract">Research proposes. Reproducible multi-era benchmarks decide.</p><button class="text-button" id="export-shortlist" type="button">Export shortlist JSON</button></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><div class="dialog-shell"><div class="dialog-top"><p class="kicker" id="detail-kicker">EVIDENCE OBJECT</p><button class="dialog-close" id="dialog-close" type="button" aria-label="Close details">Close ×</button></div><div id="detail-content"></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="data/observatory_data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    }
+  </script>
+</body>
+</html>
