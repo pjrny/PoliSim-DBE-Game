@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "name": "Foundational-first rotating research program",
+  "startDate": "2026-12-07",
+  "defaultMode": "foundation",
+  "foundationDays": 14,
+  "principles": [
+    "Foundational mechanisms and accounting identities precede recent elasticities.",
+    "Research proposes candidates; only reproducible multi-era benchmarks can promote them.",
+    "Observed endpoints are diagnostics, not fitting instructions.",
+    "Official definitions and source lineage precede secondary summaries.",
+    "International evidence is compared by institution and measurement regime, not pooled indiscriminately."
+  ],
+  "foundationRotation": [
+    {"day": 1, "domain": "debt_accounts", "title": "Debt dynamics and national accounts", "queries": ["public debt dynamics primary balance interest growth identity", "System of National Accounts 2008 stock flow consistency"], "pillars": ["macro_fiscal", "national_accounts"]},
+    {"day": 2, "domain": "growth_income", "title": "Growth, consumption and income", "queries": ["economic growth capital accumulation foundational model", "income distribution national income measurement foundational"], "pillars": ["income_distribution", "national_accounts"]},
+    {"day": 3, "domain": "taxation", "title": "Taxation and incidence", "queries": ["optimal taxation Ramsey Mirrlees original", "tax incidence Harberger Fullerton Metcalf"], "pillars": ["macro_fiscal", "income_distribution"]},
+    {"day": 4, "domain": "money_inflation", "title": "Money, inflation and nominal stocks", "queries": ["monetary fiscal arithmetic price level foundational", "inflation expectations monetary transmission research"], "pillars": ["macro_fiscal", "international_system"]},
+    {"day": 5, "domain": "labor", "title": "Labor, unemployment and wages", "queries": ["Okun potential GNP original", "labor supply taxes elasticity survey identification"], "pillars": ["labor", "income_distribution"]},
+    {"day": 6, "domain": "voting", "title": "Turnout and vote choice", "queries": ["calculus of voting turnout foundational", "American Voter party identification turnout habit"], "pillars": ["electoral_behavior", "political_psychology"]},
+    {"day": 7, "domain": "political_psychology", "title": "Identity, trust and polarization", "queries": ["political identity motivated reasoning voter behavior research", "social identity partisanship polarization foundational"], "pillars": ["political_psychology", "electoral_behavior"]},
+    {"day": 8, "domain": "judgment", "title": "Judgment, risk and bounded rationality", "queries": ["heuristics biases 1974 Science original", "prospect theory bounded rationality original"], "pillars": ["judgment_decision"]},
+    {"day": 9, "domain": "law_institutions", "title": "Law, institutions and state capacity", "queries": ["Coase problem social cost original", "institutions rule of law governance economic outcomes foundational"], "pillars": ["law_institutions", "policy_evaluation"]},
+    {"day": 10, "domain": "housing_welfare", "title": "Housing, welfare and homelessness", "queries": ["homelessness policy causal evidence systematic review", "housing assistance welfare labor supply identification"], "pillars": ["social_policy", "policy_evaluation"]},
+    {"day": 11, "domain": "health_drugs", "title": "Health, drugs and incarceration", "queries": ["drug decriminalization overdose causal evidence conflicting studies", "incarceration crime deterrence Becker evidence review"], "pillars": ["social_policy", "law_institutions"]},
+    {"day": 12, "domain": "international", "title": "International systems and official evidence", "queries": ["China local government debt dataset institutional details", "Europe fiscal rules debt dynamics official research", "reserve currency trade balance international evidence"], "pillars": ["international_system", "macro_fiscal"]},
+    {"day": 13, "domain": "voter_blocs", "title": "Voter-bloc composition and turnout", "queries": ["ANES validated turnout demographic composition methodology", "US Census voting registration demographic turnout official data"], "pillars": ["electoral_behavior", "political_psychology"]},
+    {"day": 14, "domain": "synthesis", "title": "Synthesis and review", "queries": ["replication robustness causal inference policy external validity", "economic model validation multi era holdout calibration"], "pillars": ["policy_evaluation"]}
+  ],
+  "targetedMode": {
+    "activation": "After the 14-day foundation cycle, or when a user-reviewed gap requires earlier targeted work.",
+    "priorityOrder": ["uncovered historical decisions", "large multi-era comparable metric error", "broken or weak mechanism mapping", "missing voter-bloc evidence", "international robustness", "newer replication or contradiction"],
+    "queryConstruction": "Join one observed gap with one mechanism and one method or source constraint. Never query only for a desired endpoint.",
+    "reviewedTargets": [],
+    "targetRequirements": {
+      "reviewStatus": "reviewed",
+      "requiredFields": ["id", "domain", "gap", "queries", "pillars"],
+      "note": "Auto mode stops safely when this list has no eligible reviewed target. A foundation-rotation domain name is not, by itself, targeted-mode authorization."
+    }
+  },
+  "narrowingRules": {
+    "maxQueriesPerDomainPerRun": 2,
+    "maxResultsPerQuery": 8,
+    "stopAfterLowYieldRuns": 2,
+    "lowYieldDefinition": "No new exact-title candidate or metadata-screened methodologically relevant pending-review item. Irrelevant new records and duplicates do not reset the low-yield counter; metadata screening is not methodological approval.",
+    "narrowBeforeBroaden": ["add exact title or author", "restrict source agency or journal", "restrict method to systematic review, causal identification or official dataset", "restrict geography and period to the simulation mapping"],
+    "stopConditions": ["two consecutive low-yield runs", "two independent adequate syntheses reviewed", "the mapped decision is already covered and no contradiction remains", "results become predominantly duplicates or bibliographic mismatches"],
+    "never": ["increase result count indefinitely", "rank solely by citations or stars", "silently accept first-hit metadata", "extract coefficients from abstracts", "modify production equations"]
+  },
+  "promotionContract": {
+    "required": ["provenance", "methodological_relevance", "exact_metric_mapping", "multi_era_improvement", "debt_identity", "cadence_invariance", "policy_behavior", "counterfactual_sanity", "calibration_holdout_disclosure"],
+    "mergeGate": "Do not merge a social or exogenous candidate that only improves 2024 while worsening other eras, policy behavior, debt identity, or cadence invariance.",
+    "automaticProductionEdits": false
+  }
+}

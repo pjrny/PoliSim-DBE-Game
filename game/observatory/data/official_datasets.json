@@ -1,0 +1,172 @@
+[
+  {
+    "id": "dataset-fred", "title": "Federal Reserve Economic Data (FRED)", "authors": "Federal Reserve Bank of St. Louis", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "macro_us", "status": "metadata_only",
+    "url": "https://fred.stlouisfed.org/", "verificationUrl": "https://fred.stlouisfed.org/docs/api/fred/",
+    "relevance": "Long-run United States macro, fiscal, financial and price series with series-specific source and revision metadata.",
+    "access": "Web CSV and API; each series retains its original source agency, units, frequency, seasonal adjustment and revision behavior.",
+    "cautions": ["FRED is an aggregator, not the original producer of every series.", "ALFRED vintages are required when real-time information sets matter."],
+    "tags": {"pillars": ["macro_fiscal", "national_accounts", "labor"], "metrics": ["real_gdp_level", "nominal_gdp", "unemployment", "inflation", "debt_gdp", "median_income", "receipts", "outlays"], "determinants": ["debt_credit", "money_printing", "reserve_currency", "market_depth"], "voterBlocs": [], "acts": ["tax"], "decisions": ["historical_metric_comparison"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "time_series"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-bea-nipa", "title": "National Income and Product Accounts", "authors": "U.S. Bureau of Economic Analysis", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "national_accounts_us", "status": "metadata_only",
+    "url": "https://www.bea.gov/data/gdp/gross-domestic-product", "verificationUrl": "https://www.bea.gov/resources/methodologies/nipa-handbook",
+    "relevance": "Authoritative United States output, income, expenditure and price-account definitions and revisions.",
+    "access": "Interactive tables, downloads and API; NIPA handbook supplies accounting concepts.",
+    "cautions": ["Do not mix nominal and real levels or annual and quarterly rates without conversion.", "Benchmark revisions can change historical values."],
+    "tags": {"pillars": ["national_accounts", "macro_fiscal", "income_distribution"], "metrics": ["real_gdp_level", "nominal_gdp", "inflation"], "determinants": ["debt_credit"], "voterBlocs": [], "acts": [], "decisions": ["national_accounting_identity"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "national_accounts"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-bls", "title": "BLS Public Data and Methodology", "authors": "U.S. Bureau of Labor Statistics", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "labor_prices_us", "status": "metadata_only",
+    "url": "https://www.bls.gov/data/", "verificationUrl": "https://www.bls.gov/opub/hom/",
+    "relevance": "CPS labor-force measures, CES employment and wages, CPI and related official handbooks.",
+    "access": "Series downloads and API; Handbook of Methods documents populations and definitions.",
+    "cautions": ["Unemployment, employment and participation come from different concepts and sometimes different surveys.", "Seasonal adjustment and population controls require explicit treatment."],
+    "tags": {"pillars": ["labor", "national_accounts"], "metrics": ["unemployment", "inflation", "median_income"], "determinants": ["demographics"], "voterBlocs": ["workers", "youth", "seniors"], "acts": [], "decisions": ["labor_market_response"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "survey"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-treasury-fiscal", "title": "Fiscal Data and Monthly Treasury Statement", "authors": "U.S. Department of the Treasury, Bureau of the Fiscal Service", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "fiscal_us", "status": "metadata_only",
+    "url": "https://fiscaldata.treasury.gov/", "verificationUrl": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/",
+    "relevance": "Federal receipts, outlays, deficits, debt and cash operations for fiscal-stock and flow reconciliation.",
+    "access": "Documented API and downloadable tables; statement basis and accounting period must be retained.",
+    "cautions": ["Monthly cash statements are not NIPA federal accounts.", "Debt held by the public and total gross debt are different stocks."],
+    "tags": {"pillars": ["macro_fiscal", "national_accounts"], "metrics": ["debt_gdp", "receipts", "outlays"], "determinants": ["debt_credit"], "voterBlocs": [], "acts": ["tax"], "decisions": ["debt_stock_identity", "budget_reconciliation"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "administrative_records"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-census-cps-voting", "title": "Current Population Survey and Voting and Registration Supplement", "authors": "U.S. Census Bureau", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "income_voting_us", "status": "metadata_only",
+    "url": "https://www.census.gov/programs-surveys/cps.html", "verificationUrl": "https://www.census.gov/topics/public-sector/voting/data.html",
+    "relevance": "Household income, demographics and self-reported voting/registration tables for composition and turnout diagnostics.",
+    "access": "Microdata, tables and technical documentation with weights and universe definitions.",
+    "cautions": ["Self-reported turnout is not validated turnout.", "Survey weights and changing universes are mandatory for bloc comparisons."],
+    "tags": {"pillars": ["income_distribution", "electoral_behavior"], "metrics": ["median_income"], "determinants": ["demographics", "wealth_gap"], "voterBlocs": ["workers", "capitalists", "youth", "seniors", "religious", "immigrants", "technocrats"], "acts": ["democracy"], "decisions": ["turnout_response", "bloc_composition"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "survey"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-irs-soi", "title": "Statistics of Income", "authors": "U.S. Internal Revenue Service", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "tax_income_us", "status": "metadata_only",
+    "url": "https://www.irs.gov/statistics", "verificationUrl": "https://www.irs.gov/statistics/soi-tax-stats-about-soi-data",
+    "relevance": "Tax-return-based income, deductions, liabilities and taxpayer distributions for incidence and receipt analysis.",
+    "access": "Aggregate tables, selected microdata and documentation; disclosure controls and filing populations matter.",
+    "cautions": ["Tax units are not households or voters.", "Filing income concepts differ from national-account and survey income."],
+    "tags": {"pillars": ["income_distribution", "macro_fiscal"], "metrics": ["receipts", "median_income"], "determinants": ["wealth_gap", "debt_credit"], "voterBlocs": ["workers", "capitalists"], "acts": ["tax", "lvt"], "decisions": ["tax_incidence"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "administrative_records"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-cdc-wonder", "title": "CDC WONDER Multiple Cause of Death", "authors": "U.S. Centers for Disease Control and Prevention", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "mortality_us", "status": "metadata_only",
+    "url": "https://wonder.cdc.gov/", "verificationUrl": "https://wonder.cdc.gov/mcd.html",
+    "relevance": "Mortality counts and rates with documented cause, demographic, geographic and suppression rules.",
+    "access": "Query interface and compressed mortality files; ICD codes and provisional/final status must be recorded.",
+    "cautions": ["Drug-overdose definitions require exact ICD selection.", "Counts, crude rates and age-adjusted rates are not interchangeable."],
+    "tags": {"pillars": ["social_policy"], "metrics": ["overdose_deaths"], "determinants": ["demographics", "institutional_trust"], "voterBlocs": ["youth", "seniors"], "acts": ["drug", "mental_health", "healthcare"], "decisions": ["overdose_response"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "vital_records"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-bjs", "title": "Bureau of Justice Statistics Data Tools", "authors": "U.S. Bureau of Justice Statistics", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "justice_us", "status": "metadata_only",
+    "url": "https://bjs.ojp.gov/data-tools", "verificationUrl": "https://bjs.ojp.gov/library/publications",
+    "relevance": "Prison, jail, probation, parole, victimization and criminal-justice statistics with population definitions.",
+    "access": "Reports, tables and data collections with series-specific coverage and methodology.",
+    "cautions": ["Prison and jail stocks differ; admissions and population stocks are not interchangeable.", "Jurisdiction coverage and reporting breaks must be retained."],
+    "tags": {"pillars": ["law_institutions", "social_policy"], "metrics": ["incarcerated_millions"], "determinants": ["rule_of_law", "institutional_trust", "governance"], "voterBlocs": [], "acts": ["law", "drug"], "decisions": ["incarceration_response"], "downstreamEffects": [], "geography": ["United States"], "methods": ["official_statistics", "administrative_records"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-anes", "title": "American National Election Studies Data Center", "authors": "American National Election Studies", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "voters_us", "status": "metadata_only",
+    "url": "https://electionstudies.org/data-center/", "verificationUrl": "https://electionstudies.org/data-center/anes-time-series-cumulative-data-file/",
+    "relevance": "Long-running vote choice, attitudes, identity and turnout measures with weights and question-level documentation.",
+    "access": "Registration-governed academic survey downloads and codebooks.",
+    "cautions": ["Question wording and mode changes can drive apparent shifts.", "Survey blocs are not automatically identical to the simulation's seven authored blocs."],
+    "tags": {"pillars": ["electoral_behavior", "political_psychology"], "metrics": [], "determinants": ["polarization", "institutional_trust"], "voterBlocs": ["workers", "capitalists", "youth", "seniors", "religious", "immigrants", "technocrats"], "acts": ["democracy", "media"], "decisions": ["vote_choice", "turnout_response"], "downstreamEffects": [], "geography": ["United States"], "methods": ["survey", "panel", "time_series"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-eurostat", "title": "Eurostat Database", "authors": "European Commission, Eurostat", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "europe_statistics", "status": "metadata_only",
+    "url": "https://ec.europa.eu/eurostat/data/database", "verificationUrl": "https://ec.europa.eu/eurostat/data/metadata",
+    "relevance": "Harmonized European national accounts, government finance, labor, income, demography and social statistics.",
+    "access": "Bulk download and API with dataset-specific metadata and flags.",
+    "cautions": ["Country coverage and methodology can change with EU membership and statistical revisions.", "Harmonization does not eliminate institutional differences."],
+    "tags": {"pillars": ["international_system", "national_accounts", "labor"], "metrics": ["real_gdp_level", "unemployment", "debt_gdp", "inflation"], "determinants": ["debt_credit", "governance", "demographics", "trade_balance"], "voterBlocs": [], "acts": ["tax"], "decisions": ["cross_country_robustness"], "downstreamEffects": [], "geography": ["Europe", "European Union"], "methods": ["official_statistics", "harmonized_statistics"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-ecb", "title": "ECB Data Portal", "authors": "European Central Bank", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "europe_money_finance", "status": "metadata_only",
+    "url": "https://data.ecb.europa.eu/", "verificationUrl": "https://data.ecb.europa.eu/help/api/overview",
+    "relevance": "Euro-area monetary, financial, balance-of-payments and selected macroeconomic series.",
+    "access": "Data portal and documented API; keys, units and frequencies must be preserved.",
+    "cautions": ["Euro-area aggregates and member-state observations are different units.", "Policy rates and sovereign borrowing costs must remain separate."],
+    "tags": {"pillars": ["international_system", "macro_fiscal"], "metrics": ["inflation", "debt_gdp"], "determinants": ["money_printing", "market_depth", "reserve_currency", "capital_openness"], "voterBlocs": [], "acts": ["tariffs"], "decisions": ["monetary_fiscal_interaction"], "downstreamEffects": [], "geography": ["Euro area", "Europe"], "methods": ["official_statistics", "time_series"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-oecd", "title": "OECD Data Explorer", "authors": "Organisation for Economic Co-operation and Development", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "cross_country", "status": "metadata_only",
+    "url": "https://data-explorer.oecd.org/", "verificationUrl": "https://www.oecd.org/en/data/methodologies.html",
+    "relevance": "Cross-country economic, fiscal, social, education and institutional indicators with methodological metadata.",
+    "access": "Data Explorer, downloads and APIs with dataset-specific methodology.",
+    "cautions": ["Indicator definitions differ across collections.", "Cross-country coefficients require institutional and measurement transportability review."],
+    "tags": {"pillars": ["international_system", "income_distribution", "social_policy"], "metrics": ["real_gdp_level", "debt_gdp", "unemployment", "median_income"], "determinants": ["education", "innovation", "wealth_gap", "governance", "demographics"], "voterBlocs": [], "acts": ["education", "tax", "welfare"], "decisions": ["cross_country_robustness"], "downstreamEffects": [], "geography": ["OECD", "international"], "methods": ["official_statistics", "harmonized_statistics"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-imf", "title": "IMF Data", "authors": "International Monetary Fund", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "global_macro_fiscal", "status": "metadata_only",
+    "url": "https://data.imf.org/", "verificationUrl": "https://www.imf.org/en/Data",
+    "relevance": "International macroeconomic, fiscal, financial and external-sector datasets and forecasts.",
+    "access": "Dataset-specific portals and APIs; WEO projections must be separated from historical outturns.",
+    "cautions": ["Forecast vintages are not realized observations.", "Country metadata and accounting standards vary."],
+    "tags": {"pillars": ["international_system", "macro_fiscal"], "metrics": ["real_gdp_level", "debt_gdp", "inflation"], "determinants": ["debt_credit", "reserve_currency", "trade_balance", "capital_openness"], "voterBlocs": [], "acts": ["tax", "tariffs"], "decisions": ["debt_dynamics", "cross_country_robustness"], "downstreamEffects": [], "geography": ["international"], "methods": ["official_statistics", "forecast_vintages"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-world-bank", "title": "World Bank Open Data", "authors": "World Bank", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "global_development", "status": "metadata_only",
+    "url": "https://data.worldbank.org/", "verificationUrl": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+    "relevance": "Global development indicators for income, demography, education, health, institutions and external balances.",
+    "access": "Web downloads and API with indicator-level source and methodology metadata.",
+    "cautions": ["Many indicators originate with other agencies and contain modeled estimates.", "Missingness and country coverage must be reported."],
+    "tags": {"pillars": ["international_system", "income_distribution", "social_policy"], "metrics": ["real_gdp_level", "inflation"], "determinants": ["demographics", "education", "wealth_gap", "governance", "trade_balance"], "voterBlocs": [], "acts": ["education", "healthcare"], "decisions": ["cross_country_robustness"], "downstreamEffects": [], "geography": ["international"], "methods": ["official_statistics", "modeled_estimates"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-china-nbs", "title": "National Data", "authors": "National Bureau of Statistics of China", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "china_statistics", "status": "metadata_only",
+    "url": "https://data.stats.gov.cn/english/", "verificationUrl": "https://www.stats.gov.cn/english/",
+    "relevance": "Official Chinese output, prices, employment, income, population and sectoral statistics for institution-aware comparison.",
+    "access": "National Data portal and statistical communiqués; English coverage may differ from Chinese coverage.",
+    "cautions": ["Retain Chinese statistical definitions, administrative changes and revisions.", "Do not treat apparent series continuity as proof of unchanged methodology."],
+    "tags": {"pillars": ["international_system", "national_accounts", "labor"], "metrics": ["real_gdp_level", "inflation", "unemployment"], "determinants": ["demographics", "governance", "debt_credit", "trade_balance"], "voterBlocs": [], "acts": ["tariffs", "infra"], "decisions": ["china_comparison"], "downstreamEffects": [], "geography": ["China"], "methods": ["official_statistics"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-china-mof", "title": "Ministry of Finance Statistics and Fiscal Reports", "authors": "Ministry of Finance of the People's Republic of China", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "china_fiscal", "status": "metadata_only",
+    "url": "http://www.mof.gov.cn/en/", "verificationUrl": "http://www.mof.gov.cn/",
+    "relevance": "Official Chinese fiscal revenue, expenditure, budget and government-debt publications for institution-specific debt analysis.",
+    "access": "Official releases and reports, often most complete in Chinese; budget-level and local-government definitions require translation review.",
+    "cautions": ["General public budget, government funds, state-capital operations and social-insurance funds are distinct.", "Local-government financing vehicles are not automatically included in explicit local-government debt."],
+    "tags": {"pillars": ["international_system", "macro_fiscal"], "metrics": ["debt_gdp", "receipts", "outlays"], "determinants": ["debt_credit", "governance"], "voterBlocs": [], "acts": ["tax", "infra"], "decisions": ["china_debt_mapping"], "downstreamEffects": [], "geography": ["China"], "methods": ["official_statistics", "administrative_records"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  },
+  {
+    "id": "dataset-un-sna", "title": "System of National Accounts", "authors": "United Nations Statistics Division and partner organizations", "year": null,
+    "type": "dataset", "evidenceClass": "official_data", "domain": "international_accounting", "status": "metadata_only",
+    "url": "https://unstats.un.org/unsd/nationalaccount/sna.asp", "verificationUrl": "https://unstats.un.org/unsd/nationalaccount/sna2008.asp",
+    "relevance": "International accounting concepts, identities, sectors, stocks, flows and sequence-of-accounts standards.",
+    "access": "Official standards and supporting national-account resources.",
+    "cautions": ["A standard is a measurement framework, not an empirical causal estimate.", "Simulation variables must be mapped to exact account concepts before comparison."],
+    "tags": {"pillars": ["national_accounts", "international_system"], "metrics": ["real_gdp_level", "nominal_gdp", "receipts", "outlays", "debt_gdp"], "determinants": ["debt_credit", "market_depth"], "voterBlocs": [], "acts": ["tax"], "decisions": ["stock_flow_consistency"], "downstreamEffects": [], "geography": ["international"], "methods": ["accounting_standard", "stock_flow_consistency"]},
+    "discovery": {"provider": "curated_official_registry", "observedOn": "2026-12-07", "citationsAtDiscovery": null}
+  }
+]

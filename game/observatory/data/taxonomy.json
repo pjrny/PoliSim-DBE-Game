@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "project": "PoliSim Evidence Observatory",
+  "updatedAt": "2026-12-07",
+  "reviewStatuses": {
+    "verified_exact": "Exact original bibliographic identity and stable source checked; methodology and simulation mapping may still require review.",
+    "verified_original_no_doi": "Original work checked through an authoritative source; no DOI asserted.",
+    "pending_review": "Discovery metadata only. No coefficient, sign, or causal claim may enter a candidate equation.",
+    "metadata_only": "Mutable registry or repository metadata; not methodological approval.",
+    "rejected_mismatch": "A search result whose title, author, year, or original-venue identity did not match the requested work."
+  },
+  "evidenceClasses": {
+    "foundational": "Original work that defines a mechanism, identity, measurement system, or research program.",
+    "review": "Systematic or substantial narrative synthesis; useful for maps of evidence, not automatic causal coefficients.",
+    "causal_empirical": "Research with an explicit identification strategy; transportability still requires review.",
+    "official_data": "Agency or statistical-office dataset with documented definitions and revisions.",
+    "repository": "Executable or inspectable research code; stars are discovery metadata only.",
+    "discovery": "Unreviewed scholarly metadata returned by a search provider."
+  },
+  "pillars": {
+    "macro_fiscal": "Debt, deficits, interest, growth, inflation, monetary-fiscal interactions.",
+    "national_accounts": "GDP, income, flows, stocks, input-output and accounting identities.",
+    "income_distribution": "Wages, household income, wealth, inequality and distribution.",
+    "labor": "Employment, unemployment, participation, wages and labor supply.",
+    "electoral_behavior": "Turnout, vote choice, participation, habit and representation.",
+    "political_psychology": "Identity, motivated reasoning, trust, polarization and political judgment.",
+    "judgment_decision": "General heuristics, risk, learning, choice and bounded rationality.",
+    "law_institutions": "Law, institutional trust, rule of law, governance and state capacity.",
+    "social_policy": "Housing, welfare, health, education, incarceration and drug policy.",
+    "international_system": "Trade, exchange rates, reserve currency, geopolitics and cross-country evidence.",
+    "policy_evaluation": "Identification, causal inference, external validity, replication and model validation."
+  },
+  "simulationIds": {
+    "policies": ["tax", "military", "drug", "church", "housing", "immigration", "welfare", "education", "tariffs", "healthcare", "law", "infra", "green_energy", "universal_prek", "mental_health", "broadband", "ubi", "lvt", "media", "democracy"],
+    "budgetCategories": ["defense", "social_security", "medicare", "medicaid", "income_security", "health", "veterans", "education", "transport", "environment", "international", "science", "justice", "interest", "other"],
+    "voterBlocs": ["workers", "capitalists", "youth", "seniors", "religious", "immigrants", "technocrats"],
+    "bigCycleDeterminants": ["debt_credit", "money_printing", "wealth_gap", "polarization", "geopolitics", "military", "education", "innovation", "infrastructure", "reserve_currency", "trade_balance", "capital_openness", "institutional_trust", "rule_of_law", "energy_sufficiency", "demographics", "governance", "market_depth"],
+    "macroMetrics": ["real_gdp_level", "nominal_gdp", "unemployment", "debt_gdp", "inflation", "median_income", "receipts", "outlays"],
+    "socialMetrics": ["homelessness_pit", "overdose_deaths", "incarcerated_millions"]
+  },
+  "semanticMappingWarnings": [
+    {
+      "status": "non_comparable_until_reviewed",
+      "message": "The historical comparator IDs competitiveness, trade, output, fincenter and reserve_fx must not be silently conflated with integrated Big Cycle IDs.",
+      "comparatorOnlyIds": ["competitiveness", "trade", "output", "fincenter", "reserve_fx"],
+      "requiredReview": ["construct_definition", "unit_scale", "direction", "population", "time_basis", "source_lineage"]
+    },
+    {
+      "status": "diagnostic_only",
+      "message": "Player-party weighted approval and generic-ballot polling are not interchangeable without a validated mapping."
+    }
+  ],
+  "qualityDimensions": {
+    "provenance": "Exact original source, authorship, venue, date and persistent identifier checked.",
+    "methodologicalQuality": "Design, identification, uncertainty, robustness and limitations are explicit and appropriate.",
+    "dataQuality": "Definitions, coverage, revisions, missingness and access are documented.",
+    "relevance": "Mechanism maps to a simulation decision, determinant, metric or voter response without excessive analogy.",
+    "independence": "Evidence is independent of the simulation's authored references and calibration targets.",
+    "transportability": "Population, institutions, geography and period are sufficiently similar or differences are modeled."
+  },
+  "qualityScale": {
+    "0": "Absent, contradictory or unusable.",
+    "1": "Weak or materially incomplete.",
+    "2": "Adequate with documented limitations.",
+    "3": "Strong for the stated use; not a universal quality score."
+  },
+  "tagRules": [
+    "Every record must name at least one pillar and one geography or mark itself general.",
+    "Metric, determinant, voter-bloc, Act and decision mappings are proposed links until separately reviewed.",
+    "Downstream effects are hypotheses, not facts, until the evidence and the simulation mechanism have both been reviewed.",
+    "Citation counts and GitHub stars remain discovery metadata and never contribute to causal validity or promotion.",
+    "A coefficient is extractable only after bibliographic, methodological, unit, population and mapping review."
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "repo-dsge-jl", "title": "DSGE.jl", "authors": "Federal Reserve Bank of New York", "year": null,
+    "type": "repository", "evidenceClass": "repository", "domain": "macro_models", "status": "metadata_only",
+    "url": "https://github.com/FRBNY-DSGE/DSGE.jl", "verificationUrl": "https://github.com/FRBNY-DSGE/DSGE.jl",
+    "relevance": "Inspectability benchmark for solving, estimating and documenting dynamic stochastic general equilibrium models.",
+    "cautions": ["A model implementation is not evidence that its mechanisms or priors fit PoliSim.", "Stars are mutable discovery metadata, not causal validity."],
+    "tags": {"pillars": ["macro_fiscal", "policy_evaluation"], "metrics": ["real_gdp_level", "inflation"], "determinants": ["debt_credit", "money_printing", "market_depth"], "voterBlocs": [], "acts": ["tax"], "decisions": ["model_structure_comparison"], "downstreamEffects": [], "geography": ["United States"], "methods": ["DSGE", "Bayesian_estimation", "reproducible_code"]},
+    "quality": {"provenance": 2, "methodologicalQuality": null, "dataQuality": null, "relevance": 2, "independence": 2, "transportability": null},
+    "review": {"bibliographic": true, "methodology": false, "mapping": false, "coefficientExtraction": "prohibited"},
+    "discovery": {"provider": "github_search", "observedOn": "2026-12-07", "starsAtDiscovery": 970, "citationsAtDiscovery": null}
+  },
+  {
+    "id": "repo-open-macro-models", "title": "OpenSourcedMacroModels", "authors": "dkgaraujo and contributors", "year": null,
+    "type": "repository", "evidenceClass": "repository", "domain": "macro_models", "status": "metadata_only",
+    "url": "https://github.com/dkgaraujo/OpenSourcedMacroModels", "verificationUrl": "https://github.com/dkgaraujo/OpenSourcedMacroModels",
+    "relevance": "Index of official-sector open macroeconomic models for discovering alternative mechanisms and validation practices.",
+    "cautions": ["An index is a discovery route, not a reviewed model endorsement.", "Stars are mutable discovery metadata, not causal validity."],
+    "tags": {"pillars": ["macro_fiscal", "international_system", "policy_evaluation"], "metrics": ["real_gdp_level", "inflation", "debt_gdp"], "determinants": ["debt_credit", "money_printing", "governance"], "voterBlocs": [], "acts": ["tax"], "decisions": ["model_structure_comparison"], "downstreamEffects": [], "geography": ["international"], "methods": ["model_index", "reproducible_code"]},
+    "quality": {"provenance": 2, "methodologicalQuality": null, "dataQuality": null, "relevance": 2, "independence": 2, "transportability": null},
+    "review": {"bibliographic": true, "methodology": false, "mapping": false, "coefficientExtraction": "prohibited"},
+    "discovery": {"provider": "github_search", "observedOn": "2026-12-07", "starsAtDiscovery": 206, "citationsAtDiscovery": null}
+  },
+  {
+    "id": "repo-condorcet", "title": "Condorcet", "authors": "Julien Boudry and contributors", "year": null,
+    "type": "repository", "evidenceClass": "repository", "domain": "election_methods", "status": "metadata_only",
+    "url": "https://github.com/julien-boudry/Condorcet", "verificationUrl": "https://github.com/julien-boudry/Condorcet",
+    "relevance": "Election-method implementations and simulation tools useful for checking aggregation logic independently of voter-behavior claims.",
+    "cautions": ["Voting-rule code does not validate turnout or vote-choice psychology.", "Stars are mutable discovery metadata, not causal validity."],
+    "tags": {"pillars": ["electoral_behavior", "policy_evaluation"], "metrics": [], "determinants": ["institutional_trust", "governance"], "voterBlocs": [], "acts": ["democracy"], "decisions": ["election_aggregation"], "downstreamEffects": [], "geography": ["general"], "methods": ["social_choice", "election_simulation", "reproducible_code"]},
+    "quality": {"provenance": 2, "methodologicalQuality": null, "dataQuality": null, "relevance": 2, "independence": 2, "transportability": null},
+    "review": {"bibliographic": true, "methodology": false, "mapping": false, "coefficientExtraction": "prohibited"},
+    "discovery": {"provider": "github_search", "observedOn": "2026-12-07", "starsAtDiscovery": 129, "citationsAtDiscovery": null}
+  }
+]

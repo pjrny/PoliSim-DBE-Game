@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "domains": {
+    "debt_accounts": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-07"
+    }
+  },
+  "runs": [
+    {
+      "date": "2026-12-07",
+      "mode": "foundation",
+      "domain": "debt_accounts",
+      "queries": [
+        {
+          "query": "public debt dynamics primary balance interest growth identity",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 2,
+          "duplicates": 0,
+          "screenedOut": 6
+        },
+        {
+          "query": "System of National Accounts 2008 stock flow consistency",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 0,
+          "duplicates": 0,
+          "screenedOut": 8
+        }
+      ],
+      "newRecords": 16,
+      "relevantNewRecords": 2,
+      "duplicates": 0,
+      "screenedOut": 14,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    }
+  ]
+}

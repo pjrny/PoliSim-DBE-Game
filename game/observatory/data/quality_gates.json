@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "defaultTier": "U",
+  "tiers": {
+    "A": {
+      "label": "Replicated and transparent",
+      "minimum": "Exact provenance, appropriate design, accessible data and code, and an independent compatible replication. Direction, uncertainty and transportability are documented.",
+      "permittedUse": "May support a precisely mapped coefficient or mechanism candidate after unit and population review; benchmark gates still decide promotion.",
+      "prohibitedUse": "No automatic production update and no claim of universal external validity."
+    },
+    "B": {
+      "label": "Transparent and reviewable",
+      "minimum": "Exact provenance and documented methods, with sufficient data or code to inspect the result. Government statistics require definitions and lineage rather than automatic high-tier status.",
+      "permittedUse": "May support mechanism, sign, timing or bounded-effect candidates within the studied setting.",
+      "prohibitedUse": "No unbounded elasticity transfer and no automatic production update."
+    },
+    "C": {
+      "label": "Exploratory or limited",
+      "minimum": "A coherent argument or estimate exists, but replication materials, identification, independence or external validity are materially limited.",
+      "permittedUse": "Narrative, hypothesis generation and contradiction tracking.",
+      "prohibitedUse": "Cannot by itself override a production coefficient or voter response."
+    },
+    "D": {
+      "label": "Insufficient evidence",
+      "minimum": "Bibliographic identity, method or data cannot support the claimed use.",
+      "permittedUse": "Retain only as a rejected or contextual record when useful for audit.",
+      "prohibitedUse": "Excluded from simulation candidate construction."
+    },
+    "U": {
+      "label": "Unreviewed discovery",
+      "minimum": "Search or registry metadata has been recorded, but required review has not occurred.",
+      "permittedUse": "Exploration, shortlisting and exact-source review.",
+      "prohibitedUse": "No effect size, sign, lag, voter delta or formula extraction."
+    }
+  },
+  "requiredReviews": {
+    "bibliographic": ["exact title", "all responsible authors or institution", "original year and venue", "original versus reprint", "DOI or stable official URL"],
+    "methodological": ["research question", "design and identification", "sample and population", "uncertainty and robustness", "limitations and contradictory evidence", "data and code availability"],
+    "mapping": ["exact simulation variable", "construct definition", "units and scale", "direction", "time basis and lag", "geography and institutions", "partial versus general equilibrium", "independence from calibration references"]
+  },
+  "uncertaintyBudget": {
+    "requiredFields": ["sampling_uncertainty", "model_uncertainty", "measurement_uncertainty", "transportability_uncertainty", "scenario_uncertainty", "calibration_holdout_status"],
+    "rule": "A point estimate without its uncertainty and population is not a production-ready coefficient."
+  },
+  "pitfalls": [
+    {"name": "Endpoint overfitting", "guardrail": "Use per-metric, per-era trajectories and structural gates; reject candidates that improve only a desired endpoint."},
+    {"name": "False holdout", "guardrail": "Through-2024 observations are inspected calibration references, not pristine validation. Do not relabel a subset as unseen after inspection."},
+    {"name": "Voter-bloc reification", "guardrail": "The seven blocs and weights are simulation constructs. Require an explicit survey-to-bloc crosswalk before empirical claims."},
+    {"name": "External-validity stretch", "guardrail": "Record institutions, geography and period; local drug, housing or sex-work evidence cannot be transported nationally by analogy alone."},
+    {"name": "Citation or star inflation", "guardrail": "Popularity remains discovery metadata and contributes zero causal-validity points."},
+    {"name": "Composite-indicator obscurity", "guardrail": "Authored Big Cycle thresholds and coupling edges remain model assumptions until separately evidenced."},
+    {"name": "Partial/general-equilibrium confusion", "guardrail": "Tag equilibrium scope and test downstream fiscal, voter and feedback behavior rather than importing a local effect directly."},
+    {"name": "Vintage and revision bias", "guardrail": "Record observation and data vintage; use real-time vintages when testing decisions made with then-available information."},
+    {"name": "Institutional or funding bias", "guardrail": "Apply the same transparency review to academic, agency, advocacy and think-tank work; record funding and conflicts when available."}
+  ],
+  "promotionPrinciple": "Evidence tier authorizes review, not merge. Promotion requires all reproducible multi-era, identity, cadence, policy and counterfactual gates."
+}

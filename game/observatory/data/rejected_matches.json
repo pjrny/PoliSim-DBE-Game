@@ -1,0 +1,64 @@
+[
+  {
+    "query": "The Burden of the Debt and the National Income — Domar",
+    "returnedTitle": "Income Inequality, Debt Burden and COVID-19",
+    "returnedYear": 2020,
+    "decision": "rejected_mismatch",
+    "reason": "Unrelated title, period and author match; not Domar's 1944 article.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "An Exploration in the Theory of Optimum Income Taxation — Mirrlees",
+    "returnedType": "book_chapter",
+    "returnedYear": 2006,
+    "decision": "rejected_mismatch",
+    "reason": "Later chapter record is not accepted as the original 1971 article.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "Judgment under Uncertainty: Heuristics and Biases",
+    "returnedType": "book_chapter",
+    "returnedYear": 1982,
+    "decision": "rejected_mismatch",
+    "reason": "Later chapter record is not accepted as the original 1974 Science article.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "The Problem of Social Cost — Coase",
+    "returnedType": "book_chapter",
+    "returnedYear": 1972,
+    "decision": "rejected_mismatch",
+    "reason": "Later chapter record is not accepted as the original 1960 journal article.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "Potential GNP: Its Measurement and Significance — Okun",
+    "returnedYear": 1979,
+    "decision": "rejected_mismatch",
+    "reason": "A later record or reprint is not accepted as the original 1962 publication.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "Economic Growth and Income Inequality — Simon Kuznets",
+    "returnedTitle": "Economic Change: Selected Essays in Business Cycles, National Income, and Economic Growth",
+    "returnedDoi": "10.2307/1905589",
+    "decision": "rejected_mismatch",
+    "reason": "The claimed DOI resolves to a different work. Kuznets's 1955 AER article is retained with JSTOR stable URL https://www.jstor.org/stable/1811581 and no DOI asserted.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "Short-Run Equilibrium Dynamics of Unemployment, Vacancies, and Real Wages — Pissarides",
+    "returnedDoi": "10.2307/1821347",
+    "decision": "rejected_mismatch",
+    "reason": "The candidate DOI does not resolve in Crossref. The numeric component is a JSTOR stable identifier; the curated record uses https://www.jstor.org/stable/1821347 with doi=null.",
+    "observedOn": "2026-12-07"
+  },
+  {
+    "query": "Estimating Causal Effects of Treatments in Randomized and Nonrandomized Studies — Rubin",
+    "returnedTitle": "Delayed matching performance after visual Wulst lesions in pigeons.",
+    "returnedDoi": "10.1037/h0077350",
+    "decision": "rejected_mismatch",
+    "reason": "The candidate DOI resolves to an unrelated article. The exact Rubin article is registered as 10.1037/h0037350.",
+    "observedOn": "2026-12-07"
+  }
+]
