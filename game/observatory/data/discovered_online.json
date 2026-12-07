@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "crossref-992765f3dadf",
+    "title": "Changes from the 2008 system of national accounts",
+    "authors": "Unknown",
+    "year": 2025,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "Studies in Methods (Ser. F)",
+    "doi": "10.18356/9789211073225c044",
+    "url": "https://doi.org/10.18356/9789211073225c044",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-d480087c5bc7",
+    "title": "Is the Rising US Debt Sustainable: An Analysis of Primary Balance, Economic Growth, and Real Interest Rate",
+    "authors": "Aman Khan, Olga Murova",
+    "year": 2025,
+    "type": "journal-article",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "Public Budgeting &amp; Finance",
+    "doi": "10.1111/pbaf.12386",
+    "url": "https://doi.org/10.1111/pbaf.12386",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:title>Abstract</jats:title><jats:p>The rising US debt has been a concern for a long time, but the United States is not the only country with a long history of debt. Almost every country in the world, advanced and developing, has a debt history, but it is the size of the debt and the rate at which it has been growing that has increasingly become a concern, raising questions about its sustainability. Recent CBO projections have also raised similar concerns about the rising US debt. This paper examines the question of US debt sustainability, based on an established model of debt sustainability, with a limited range of realistic assumptions.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 2,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "debt",
+          "primary",
+          "balance",
+          "interest",
+          "growth"
+        ],
+        "topicTextHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance",
+          "interest",
+          "growth"
+        ],
+        "methodHits": [
+          "model"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-1f8fb4228937",
+    "title": "Dynamics of Debt Accumulation in India",
+    "authors": "C Rangarajan, D K Srivastava",
+    "year": 2024,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "Federalism and Fiscal Transfers in India",
+    "doi": "10.1093/9780198930426.003.0006",
+    "url": "https://doi.org/10.1093/9780198930426.003.0006",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:title>Abstract</jats:title>\n                  <jats:p>This chapter examines the dynamics of debt accumulation in India for the central government, bringing out the role of primary deficit, growth rate, and interest rate in the evolution of the centre’s debt relative to the GDP. We note that the concerns have become quite serious in recent years when there has been an explosive rise in the debt-GDP ratio. The growth in the debt-GDP ratio has been very large in the years when the nominal growth rate was less than the nominal interest rate. One such phase was during 2000–3, when the growth rate was less than the effective interest rate and the debt-GDP ratio increased both because of cumulated primary deficits and excess of interest rate over growth rate. High levels of debt and interest payment liabilities put a limit on the volume of transfers that could be taken up for the states.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "debt"
+        ],
+        "topicTextHits": [
+          "debt",
+          "primary",
+          "interest",
+          "growth"
+        ],
+        "methodHits": [
+          "dynamics"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-75d3c015e21f",
+    "title": "Chapter 20. Capital services and the national accounts",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch020",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch020",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-31ad30803e78",
+    "title": "Chapter 27. Links to monetary statistics and the flow of funds",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch027",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch027",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-ac322f3d7998",
+    "title": "Chapter 29. Satellite accounts and other extensions",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch029",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch029",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-e44d1387a304",
+    "title": "Chapter 7. The distribution of income accounts",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch007",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch007",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-a1a4388b92e0",
+    "title": "Chapter 8. The redistribution of income accounts",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch008",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch008",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-ec53c401b876",
+    "title": "Chapter 9. The use of income accounts",
+    "authors": "Unknown",
+    "year": 2009,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "System of National Accounts 2008",
+    "doi": "10.5089/9789211615227.071.ch009",
+    "url": "https://doi.org/10.5089/9789211615227.071.ch009",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>This joint publication of the United Nations, the European Commission, the International Monetary Fund, the Organization for Economic Cooperation and Development, and the World Bank reflects the changes and improvements that have been introduced to the System of  National Accounts since its most recent revision in 1993.  The System of  National Accounts 2008 (2008 SNA) is a statistical framework that provides a comprehensive, consistent and flexible set of macroeconomic accounts for policymaking, analysis and research purposes. The 2008 SNA is expected to receive distinguished attention not only from professionals practicing in the field of national accounts but policy makers, analysts, academia and a broad range of users who rely on macroeconomic information obtainable from the updated system of accounts. It also provides an overarching framework for standards in other domains of economic statistics, facilitating the integration of these statistical systems to achieve consistency with national accounts. The publication that contains the 2008 SNA has been substantially updated from its previous version as a result of a multiyear collaborative project. Annex 3 of the publication provides a detailed description of the new features of the 2008 SNA.  The 2008 SNA will support the implementation of international standards in national accounting and provide the methodological basis for improving the international comparability of national accounts data. When adopting the 2008 SNA as the updated new standard of national accounting, the United Nations Statistical Commission encouraged all countries to compile and report their national accounts on the basis of the 2008 SNA as soon as possible. The publication also provides practical new tools to complement the previously published version: a glossary of SNA terms and definitions and a comprehensive index.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-08d28aea391d",
+    "title": "21 Flow-of-Funds Accounts, A System of National Accounts, and Developing Countries",
+    "authors": "Thomas Dawson",
+    "year": 1991,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": "The IMF's Statistical Systems in Context of Revision of the United Nations' A System of National Accounts",
+    "doi": "10.5089/9781557751591.071.ch021",
+    "url": "https://doi.org/10.5089/9781557751591.071.ch021",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p>Sponsored by the IMF's Statistics Department and edited by Vicente Galbis, this volume contributes to the international discussion that resulted in the UN's \"A System of National Accounts, 1993.\" Experts from the IMF, UN, OECD, EC, and statistical institutions examine issues pertaining to external sector transactions, public sector accounts, and financial flows and balances.</jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "System of National Accounts 2008 stock flow consistency",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "bibliographic_mismatch",
+        "reason": "A year anchored in the query did not match the returned work."
+      }
+    }
+  },
+  {
+    "id": "crossref-2f57a78acf3c",
+    "title": "2.1.Primary balance and debt",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/648746445614",
+    "url": "https://doi.org/10.1787/648746445614",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "topicTextHits": [
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-a16d371109ad",
+    "title": "2.5. Debt sensitivity to growth, interest rate and primary balance assumptions",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/732316881541",
+    "url": "https://doi.org/10.1787/732316881541",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 1,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "debt",
+          "primary",
+          "balance",
+          "interest",
+          "growth"
+        ],
+        "topicTextHits": [
+          "debt",
+          "primary",
+          "balance",
+          "interest",
+          "growth"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-f832ea279b07",
+    "title": "Figure 1.3. Gross public debt and primary fiscal balance in selected Latin American and Caribbean countries, 2018",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/888933936368",
+    "url": "https://doi.org/10.1787/888933936368",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "topicTextHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-70f8884851a0",
+    "title": "Figure 11. Higher growth or sustained primary balance surpluses are needed to reverse debt trends",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/888934005625",
+    "url": "https://doi.org/10.1787/888934005625",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "debt",
+          "primary",
+          "balance",
+          "growth"
+        ],
+        "topicTextHits": [
+          "debt",
+          "primary",
+          "balance",
+          "growth"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-25262558f447",
+    "title": "Figure 9.7 Projections of primary balance and public sector net debt (PSND) for the United Kingdom",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/888933589200",
+    "url": "https://doi.org/10.1787/888933589200",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 1,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "topicTextHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-82858eec3b7a",
+    "title": "Public debt at 2025, by different primary-balance scenarios",
+    "authors": "Unknown",
+    "year": null,
+    "type": "component",
+    "evidenceClass": "discovery",
+    "domain": "debt_accounts",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1787/888933414011",
+    "url": "https://doi.org/10.1787/888933414011",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "public debt dynamics primary balance interest growth identity",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "topicTextHits": [
+          "public",
+          "debt",
+          "primary",
+          "balance"
+        ],
+        "methodHits": []
+      }
+    }
+  }
+]
