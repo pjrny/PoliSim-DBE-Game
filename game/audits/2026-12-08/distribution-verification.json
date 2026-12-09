@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-09T06:08:07Z",
+  "repository": "https://github.com/pjrny/PoliSim-DBE-Game",
+  "branch": "release/v0.8.3-audit",
+  "release_commit": "fc4c004c159b73be8dab5e4c69790cdd19abc515",
+  "tag": "v0.8.3",
+  "annotated_tag_object": "9267f1cb5fde6e99bd5aab3e08068195c29d39b8",
+  "remote_branch_commit_at_verification": "fc4c004c159b73be8dab5e4c69790cdd19abc515",
+  "remote_tag_dereferenced_commit": "fc4c004c159b73be8dab5e4c69790cdd19abc515",
+  "github_push_observed": true,
+  "main_merge_performed": false,
+  "archive": {
+    "url": "https://github.com/pjrny/PoliSim-DBE-Game/archive/refs/tags/v0.8.3.zip",
+    "redirect_status": 302,
+    "final_http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 2807517,
+    "sha256": "b8124e8e129ac1bdaf11951375c52456226c1ab695b66442a250f9908e2ccbc2",
+    "zip_crc_test_passed": true,
+    "package_root": "PoliSim-DBE-Game-0.8.3",
+    "package_version": "0.8.3",
+    "required_files_compared_to_release_commit": 11,
+    "all_required_files_match": true,
+    "forbidden_generated_entries_absent": true,
+    "pdf_signature_valid": true,
+    "social_cta_present": true,
+    "evidence": "game/audits/2026-12-08/archive-integrity.json"
+  },
+  "packaged_game_smoke_tests": {
+    "core_self_test_exit_code": 0,
+    "core_self_test_result": "All checks passed",
+    "nightly_command": "node run_nightly.js 1 2026-12-08 .smoke-reports",
+    "nightly_exit_code": 0,
+    "nightly_runs": 15,
+    "nightly_rule_c_flags": 15,
+    "summary_evidence": "game/audits/2026-12-08/archive-smoke-summary.md",
+    "metadata_evidence": "game/audits/2026-12-08/archive-smoke-meta.json"
+  },
+  "release_download_verified": true,
+  "external_social_publication_observed": false,
+  "notes": [
+    "This is post-push evidence recorded on the release branch. The annotated tag remains on the exact tested release commit and is not moved by this documentation commit.",
+    "The pre-push run-log.json and verification-summary.json remain unchanged; their push/download flags describe that earlier point in the workflow.",
+    "The archive smoke batch reproduced RULE C in all 15 runs. Distribution success does not close empirical calibration, pristine-holdout, causal-inference, or JavaScript-to-Lean refinement gates.",
+    "The social package remains unpublished and is intended for a separate operator or AI."
+  ]
+}

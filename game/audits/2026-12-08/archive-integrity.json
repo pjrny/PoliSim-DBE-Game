@@ -1,0 +1,101 @@
+{
+  "archive_url": "https://github.com/pjrny/PoliSim-DBE-Game/archive/refs/tags/v0.8.3.zip",
+  "archive_bytes": 2807517,
+  "archive_sha256": "b8124e8e129ac1bdaf11951375c52456226c1ab695b66442a250f9908e2ccbc2",
+  "zip_crc_test_passed": true,
+  "package_root": "PoliSim-DBE-Game-0.8.3",
+  "package_version": "0.8.3",
+  "required_files": [
+    {
+      "path": "game/index.html",
+      "bytes": 48431,
+      "sha256": "1fd2ee205544625797802986c6aeeeaff54a17e6bfd05268b181ec6025c8edde",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/js/engine.js",
+      "bytes": 176332,
+      "sha256": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/js/vendor/chart.umd.min.js",
+      "bytes": 205399,
+      "sha256": "d2af8974e95271638772e9e9524db5b9a6f58d6ec2d5d781400447b4a31c681e",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/package.json",
+      "bytes": 631,
+      "sha256": "3757c9b5668769ce2841b28f332874cca02c072b5a6ee414dd67af5d43d82038",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/research/papers/2026-12-08/PoliSim-DBE-research-draft.pdf",
+      "bytes": 537907,
+      "sha256": "99428edc1abfda8ccd04f305fc1d803f6a2a9bb8ad2534b4b21da10c68278c45",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/research/papers/2026-12-08/PoliSim-DBE-research-draft.md",
+      "bytes": 30088,
+      "sha256": "5b55a30c591b824e9bcb041af9dd1d1c4b856aee95fbc538fac5bf8089828225",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/formal/PoliSimDBE/Core.lean",
+      "bytes": 4535,
+      "sha256": "bc92a6e1c25fda989668f10cc8f8009f59880468fc50682774ecc0a74f27a974",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/formal/verification/lean-verification.json",
+      "bytes": 5591,
+      "sha256": "135ea7bfdb8b00d790edbbf01fcea66121f39d1d62ee3b5104504b009a027049",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/audits/2026-12-08/verification-summary.json",
+      "bytes": 2897,
+      "sha256": "69afb115e28c7a6b7fbcf3aca3ccbb954dcfddb2d48b29f53ec65c196560ed1c",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/social/2026-12-08/facebook-post-draft.md",
+      "bytes": 2976,
+      "sha256": "802e3155eba2e5dc818b14963d44fa575983b00500048b4fafe19b080645693f",
+      "matches_release_commit": true
+    },
+    {
+      "path": "game/social/2026-12-08/realign2016-nationalist-s2-card.png",
+      "bytes": 150717,
+      "sha256": "9e06b3ce9bd15212029fdaabbb9c224df9176745e2413f0bf1acfb852a490bf0",
+      "matches_release_commit": true
+    }
+  ],
+  "forbidden_entries": [
+    {
+      "path": "game/reports/2026-12-08/traces.json",
+      "absent": true
+    },
+    {
+      "path": "game/node_modules",
+      "absent": true
+    },
+    {
+      "path": "game/formal/.lake",
+      "absent": true
+    },
+    {
+      "path": "game/formal/verification/toolchain",
+      "absent": true
+    },
+    {
+      "path": "game/.replay-tmp",
+      "absent": true
+    }
+  ],
+  "pdf_signature_valid": true,
+  "social_cta_present": true,
+  "passed": true
+}

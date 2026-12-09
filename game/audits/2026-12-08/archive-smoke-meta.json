@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-08",
+ "seedsPerScenario": 1,
+ "runCount": 15,
+ "personas": [
+  "humanitarian",
+  "statesman",
+  "nationalist",
+  "machine",
+  "machiavelli"
+ ],
+ "scenarios": [
+  "gfc2008",
+  "realign2016",
+  "dbe2030"
+ ],
+ "flags": 15
+}
