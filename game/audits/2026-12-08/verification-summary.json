@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-08",
+  "timezone": "America/Chicago",
+  "candidate_version": "v0.8.3",
+  "branch": "release/v0.8.3-audit",
+  "intended_tag": "v0.8.3",
+  "record_scope": "pre-distribution verification; post-push evidence is separate",
+  "engineering_candidate_ready": true,
+  "main_merge_performed": false,
+  "release_checks": {
+    "passed": 21,
+    "failed": 0,
+    "evidence": "game/audits/2026-12-08/release-checks/verification.json"
+  },
+  "real_browser_controls": {
+    "passed": 92,
+    "failed": 0,
+    "evidence": "game/audits/2026-12-08/release-checks/test_browser_controls.txt"
+  },
+  "observatory": {
+    "python_tests_passed": 9,
+    "python_tests_failed": 0,
+    "javascript_suite_passed": true,
+    "deck_records": 133,
+    "production_hashes_match": true
+  },
+  "nightly": {
+    "runs": 150,
+    "turns_per_run": 60,
+    "seeds": 10,
+    "personas": 5,
+    "scenarios": 3,
+    "rule_b_flags": 1,
+    "rule_c_flags": 150,
+    "trace_sha256": "ccd7956fa36a545777354f8f157f6997d45d4f8e8e2afab78ea9fe7ff1184500",
+    "second_batch_byte_identical": true,
+    "trace_committed": false
+  },
+  "counterfactuals": {
+    "branches": 33,
+    "all_pre_decision_digests_match": true,
+    "first_divergence_turn": 6,
+    "all_stated_debt_checks_pass": true
+  },
+  "lean": {
+    "machine_checked": true,
+    "version": "4.19.0",
+    "mathlib_tag": "v4.19.0",
+    "theorems_audited": 10,
+    "custom_axioms_added": false,
+    "placeholders_or_unsafe_declarations": 0,
+    "evidence": "game/formal/verification/lean-verification.json",
+    "scope_limit": "Idealized real-number invariants only; not JavaScript refinement, causal identification, calibration, or forecast proof."
+  },
+  "http_preview": {
+    "passed": true,
+    "report_resources_checked": 6,
+    "report_resources_returned_200": 6,
+    "browser_errors": 0,
+    "pdf_signature_verified": true,
+    "evidence": "game/audits/2026-12-08/http-preview.json"
+  },
+  "distribution": {
+    "github_push_observed": false,
+    "tag_archive_download_verified": false,
+    "external_social_publication_observed": false,
+    "note": "These flags are intentionally false in the immutable pre-push record. Actual post-push verification is written to distribution-verification.json on the release branch."
+  },
+  "open_empirical_gates": [
+    "RULE C debt calibration remains open in all 150 nightly runs; no coefficients were tuned to suppress it.",
+    "No pristine empirical holdout exists through 2024; replay scores are inspected/in-sample diagnostics.",
+    "Within-engine policy contrasts do not identify real-world causal effects; co-interventions remain disclosed.",
+    "State baselines, election distributions, and long-run social behavior still require sourced distribution-level evaluation.",
+    "True Monte Carlo, multiplayer/backend persistence, and external integrations are not established."
+  ]
+}

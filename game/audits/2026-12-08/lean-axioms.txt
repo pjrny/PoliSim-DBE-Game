@@ -1,0 +1,12 @@
+$ lake env lean PrintAxioms.lean
+'PoliSimDBE.totalDeficit_eq_primaryDeficit_add_interest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.nextDebt_eq_primary_plus_interest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.nextDebt_ge_of_deficit_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.nextDebt_le_of_deficit_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.debtToGDP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.debtToGDP_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.logistic_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.logistic_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.effectiveAnnualRate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoliSimDBE.debtGrowthDrag_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom_audit_exit=0

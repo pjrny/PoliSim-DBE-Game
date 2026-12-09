@@ -1,0 +1,50 @@
+{
+  "origin": "http://127.0.0.1:7100",
+  "title": "PoliSim-DBE — Big Cycle Governance Simulator",
+  "resourceCount": 6,
+  "resources": [
+    {
+      "text": "↓ Research paper — PDF",
+      "href": "http://127.0.0.1:7100/research/papers/2026-12-08/PoliSim-DBE-research-draft.pdf",
+      "status": 200,
+      "bytes": 537907,
+      "download": true
+    },
+    {
+      "text": "↓ Research paper — Markdown",
+      "href": "http://127.0.0.1:7100/research/papers/2026-12-08/PoliSim-DBE-research-draft.md",
+      "status": 200,
+      "bytes": 30088,
+      "download": true
+    },
+    {
+      "text": "→ Lean proof roadmap",
+      "href": "http://127.0.0.1:7100/formal/PROOF_ROADMAP.md",
+      "status": 200,
+      "bytes": 4978,
+      "download": false
+    },
+    {
+      "text": "→ Next-version feature roadmap",
+      "href": "http://127.0.0.1:7100/NEXT_VERSION_ROADMAP.md",
+      "status": 200,
+      "bytes": 3665,
+      "download": false
+    },
+    {
+      "text": "→ v0.8.3 release audit",
+      "href": "http://127.0.0.1:7100/audits/PoliSim-DBE-v0.8.3-release-audit.md",
+      "status": 200,
+      "bytes": 3292,
+      "download": false
+    },
+    {
+      "text": "→ Research Observatory",
+      "href": "http://127.0.0.1:7100/observatory/index.html",
+      "status": 200,
+      "bytes": 14827,
+      "download": false
+    }
+  ],
+  "errors": []
+}

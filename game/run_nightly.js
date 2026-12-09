@@ -32,6 +32,25 @@ require('./js/scenario_2016.js');
 require('./js/realworld_events.js');
 require('./js/scenario_2030.js');
 require('./js/devolution.js');
+require('./js/fiscal_data.js');
+require('./js/fiscal_engine.js');
+require('./js/det_rand.js');
+require('./js/campaign_state.js');
+require('./js/opposition.js');
+require('./js/states.js');
+require('./js/electoral_college.js');
+require('./js/candidates.js');
+require('./js/supreme_court.js');
+require('./js/ai_rival.js');
+require('./js/delayed_outcomes.js');
+require('./js/attribution.js');
+require('./js/media_control.js');
+require('./js/vice_act.js');
+require('./js/compass_axes.js');
+require('./js/sector_matrix.js');
+require('./js/time_kernel.js');
+require('./js/macro_v1.js');
+require('./js/big_cycle.js');
 const ENGINE = require('./js/engine.js');
 const PERSONAS = require('./js/personas.js');
 const WORLD = require('./js/world_powers.js');
@@ -120,7 +139,7 @@ function runTouchedLever(run, lever) {
   });
 }
 function calibrationFlags(runs, infos) {
-  const flags = [];
+  let flags = [];
   runs.forEach(r => {
     const tag = { scenario: r.scenarioId, persona: r.personaId, seed: r.seed };
     // (a) |Δmetric| vs ACTUAL beyond threshold while the persona never touched
@@ -185,7 +204,299 @@ function calibrationFlags(runs, infos) {
       }
     }
   });
+  // Structural checks (E–J): engine invariants, run once per scenario
+  flags = flags.concat(structuralFlags(infos));
   return flags;
+}
+
+/* ----------------------------- structural checks (E–J) ----------------------------- */
+const _testHooks = { runNoOp: null };
+function runNoOp(scenario, cadence, turns) {
+  if (_testHooks.runNoOp) return _testHooks.runNoOp(scenario, cadence, turns);
+  const g = ENGINE.createGame(scenario, 'govern', { cadence: cadence });
+  for (let t = 0; t < turns && !g.over; t++) ENGINE.advanceTurn(g);
+  return g;
+}
+
+function approx(a, b, tol) { return Math.abs(a - b) <= tol; }
+
+function ruleE_cadenceEquivalence(infos) {
+  const flags = [];
+  const METRICS = ['gdp_level','unemployment','debt_gdp','inflation','med_income','homelessness','overdoses','incarcerated','sentiment','legitimacy'];
+  const TOLS = { gdp_level: 300, unemployment: 0.8, debt_gdp: 4, inflation: 0.6, med_income: 2000, homelessness: 50, overdoses: 3000, incarcerated: 0.1, sentiment: 5, legitimacy: 5 };
+  SCENARIO_IDS.forEach(sid => {
+    // Same calendar endpoint: 3 years = 12 quarterly = 36 monthly = 156 weekly
+    const gQ = runNoOp(sid, 'quarterly', 12);
+    const gM = runNoOp(sid, 'monthly', 36);
+    const gW = runNoOp(sid, 'weekly', 156);
+    METRICS.forEach(m => {
+      const tol = TOLS[m] || 1;
+      if (!approx(gQ[m], gM[m], tol)) {
+        flags.push({ rule: 'E', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE E (cadence equivalence): ' + sid + ' ' + m + ' quarterly=' + round(gQ[m],2) + ' vs monthly=' + round(gM[m],2) + ' (diff=' + round(Math.abs(gQ[m]-gM[m]),2) + ' > tol=' + tol + ').' });
+      }
+      if (!approx(gQ[m], gW[m], tol)) {
+        flags.push({ rule: 'E', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE E (cadence equivalence): ' + sid + ' ' + m + ' quarterly=' + round(gQ[m],2) + ' vs weekly=' + round(gW[m],2) + ' (diff=' + round(Math.abs(gQ[m]-gW[m]),2) + ' > tol=' + tol + ').' });
+      }
+    });
+  });
+  return flags;
+}
+
+function ruleF_fiscalIdentities(infos) {
+  const flags = [];
+  SCENARIO_IDS.forEach(sid => {
+    const g = runNoOp(sid, 'quarterly', 12);
+    // debt/GDP identity: debt_gdp should equal debt_bn / gdp_nominal * 100
+    const computedDebtGdp = (g.debt_bn / g.gdp_nominal) * 100;
+    if (!approx(g.debt_gdp, computedDebtGdp, 0.5)) {
+      flags.push({ rule: 'F', scenario: sid, persona: '—', seed: '—',
+        summary: 'RULE F (fiscal identity): ' + sid + ' debt/GDP=' + round(g.debt_gdp,2) + '% but debt_bn/gdp_nominal*100=' + round(computedDebtGdp,2) + '% (diff=' + round(Math.abs(g.debt_gdp-computedDebtGdp),2) + ' > 0.5).' });
+    }
+    // Deficit identity: primary + interest = total
+    const computedTotal = g.primary_deficit_bn + g.interest_bn;
+    if (!approx(g.total_deficit_bn, computedTotal, 0.5)) {
+      flags.push({ rule: 'F', scenario: sid, persona: '—', seed: '—',
+        summary: 'RULE F (deficit identity): ' + sid + ' total_deficit=' + round(g.total_deficit_bn,2) + ' but primary+interest=' + round(computedTotal,2) + ' (diff=' + round(Math.abs(g.total_deficit_bn-computedTotal),2) + ' > 0.5).' });
+    }
+    // Consistency: deficit_bn should match total_deficit_bn
+    if (!approx(g.deficit_bn, g.total_deficit_bn, 0.5)) {
+      flags.push({ rule: 'F', scenario: sid, persona: '—', seed: '—',
+        summary: 'RULE F (deficit consistency): ' + sid + ' deficit_bn=' + round(g.deficit_bn,2) + ' vs total_deficit_bn=' + round(g.total_deficit_bn,2) + ' (diff=' + round(Math.abs(g.deficit_bn-g.total_deficit_bn),2) + ' > 0.5).' });
+    }
+  });
+  return flags;
+}
+
+function ruleG_statutoryElections(infos) {
+  const flags = [];
+  SCENARIO_IDS.forEach(sid => {
+    const g = runNoOp(sid, 'quarterly', 60);
+    // Presidential elections: EC must be 538 total, threshold 270
+    (g.elections || []).forEach(e => {
+      const ec = e.electoralCollege;
+      if (!ec) return;
+      if (ec.totalEV !== 538) {
+        flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE G (EC authority): ' + sid + ' presidential ' + e.year + ' has totalEV=' + (ec.totalEV || 'null') + ' (expected 538).' });
+      }
+      if (ec.threshold !== 270) {
+        flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE G (EC authority): ' + sid + ' presidential ' + e.year + ' has threshold=' + (ec.threshold || 'null') + ' (expected 270).' });
+      }
+    });
+    // Congress elections: House must sum to 435, Senate to 100
+    (g.congressElections || []).forEach(ce => {
+      if (ce.house && ce.house.totalSeats !== undefined && ce.house.totalSeats !== 435) {
+        flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE G (House size): ' + sid + ' ' + ce.year + ' House totalSeats=' + ce.house.totalSeats + ' (expected 435).' });
+      }
+      if (ce.senate && ce.senate.totalSeats !== undefined && ce.senate.totalSeats !== 100) {
+        flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE G (Senate size): ' + sid + ' ' + ce.year + ' Senate totalSeats=' + ce.senate.totalSeats + ' (expected 100).' });
+      }
+    });
+    // Verify congressElections totals sum correctly
+    (g.congressElections || []).forEach(ce => {
+      if (ce.type === 'house' && ce.result) {
+        const total = (ce.result.seatsD || 0) + (ce.result.seatsR || 0) + (ce.result.seatsN || 0);
+        if (total !== 435) {
+          flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE G (House sum): ' + sid + ' ' + ce.year + ' House seatsD+R+N=' + total + ' (expected 435).' });
+        }
+      }
+      if (ce.type === 'senate' && ce.result) {
+        const total = (ce.result.seatsD || 0) + (ce.result.seatsR || 0) + (ce.result.seatsN || 0);
+        if (total !== 100) {
+          flags.push({ rule: 'G', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE G (Senate sum): ' + sid + ' ' + ce.year + ' Senate seatsD+R+N=' + total + ' (expected 100).' });
+        }
+      }
+    });
+  });
+  return flags;
+}
+
+function ruleH_saveImportEra(infos) {
+  const flags = [];
+  const CS = global.window.CAMPAIGN_STATE;
+  SCENARIO_IDS.forEach(sid => {
+    // Save/import round trip
+    const g = runNoOp(sid, 'quarterly', 8);
+    const exported = ENGINE.exportJSON(g);
+    const imported = ENGINE.importJSON(exported);
+    // Continue both for 2 turns and compare
+    const g2 = JSON.parse(JSON.stringify(g)); // shallow copy won't work; use fresh
+    const gOrig = runNoOp(sid, 'quarterly', 8);
+    const gImp = ENGINE.importJSON(exported);
+    ENGINE.advanceTurn(gOrig);
+    ENGINE.advanceTurn(gOrig);
+    ENGINE.advanceTurn(gImp);
+    ENGINE.advanceTurn(gImp);
+    const METRICS = ['gdp_level','unemployment','debt_gdp','pc'];
+    const TOLS = { gdp_level: 0.02, unemployment: 0.001, debt_gdp: 0.02, pc: 0.02 };
+    METRICS.forEach(m => {
+      if (!approx(gOrig[m], gImp[m], TOLS[m])) {
+        flags.push({ rule: 'H', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE H (save/import): ' + sid + ' round-trip divergence on ' + m + ': original=' + round(gOrig[m],3) + ' imported=' + round(gImp[m],3) + ' (diff=' + round(Math.abs(gOrig[m]-gImp[m]),4) + ').' });
+      }
+    });
+    // Era continuity: transition and verify protected fields
+    if (CS && CS.transitionEra) {
+      const gEra = runNoOp(sid, 'quarterly', 8);
+      const pre = { house: gEra.party.house, senate: gEra.party.senate, funds: gEra.funds, era: gEra.campaign.era };
+      if (sid === 'gfc2008') {
+        const tr = CS.transitionEra(gEra, 'realign2016');
+        if (!tr.ok) {
+          flags.push({ rule: 'H', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE H (era continuity): ' + sid + ' transition to realign2016 failed: ' + (tr.msg || 'unknown') + '.' });
+        } else if (gEra.party.house !== pre.house || gEra.party.senate !== pre.senate || gEra.funds !== pre.funds) {
+          flags.push({ rule: 'H', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE H (era continuity): ' + sid + ' protected fields mutated across transition: house ' + pre.house + '->' + gEra.party.house + ', senate ' + pre.senate + '->' + gEra.party.senate + ', funds ' + pre.funds + '->' + gEra.funds + '.' });
+        }
+      }
+    }
+    // Trace hash determinism
+    const run1 = PERSONAS.runPersonaGame(sid, 'humanitarian', 's0');
+    const run2 = PERSONAS.runPersonaGame(sid, 'humanitarian', 's0');
+    if (PERSONAS.hashTrace(run1.trace) !== PERSONAS.hashTrace(run2.trace)) {
+      flags.push({ rule: 'H', scenario: sid, persona: '—', seed: '—',
+        summary: 'RULE H (determinism): ' + sid + ' trace hash non-deterministic across identical seeds.' });
+    }
+  });
+  return flags;
+}
+
+function ruleI_courtAndAIRival(infos) {
+  const flags = [];
+  SCENARIO_IDS.forEach(sid => {
+    const g = runNoOp(sid, 'quarterly', 60);
+    // Court checks
+    if (g.supremeCourt) {
+      const c = g.supremeCourt;
+      // Justices must have provenance (appointedBy, year)
+      (c.justices || []).forEach((j, i) => {
+        if (!j.appointedBy || !j.year) {
+          flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE I (court provenance): ' + sid + ' justice[' + i + '] missing appointedBy/year: ' + JSON.stringify(j) + '.' });
+        }
+      });
+      // Annual dedup: no duplicate docket years
+      const docketYears = (c.cases || []).map(ca => ca.year).filter(y => y != null);
+      const dupes = docketYears.filter((y, i, arr) => arr.indexOf(y) !== i);
+      if (dupes.length) {
+        flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE I (court dedup): ' + sid + ' duplicate docket years: ' + [...new Set(dupes)].join(', ') + '.' });
+      }
+      // Vote tallies in decisions
+      (c.cases || []).forEach(ca => {
+        if (typeof ca.liberalVotes !== 'number' || typeof ca.conservativeVotes !== 'number') {
+          flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE I (court votes): ' + sid + ' case ' + (ca.topic || '?') + ' missing liberalVotes/conservativeVotes tally.' });
+        } else if (ca.liberalVotes + ca.conservativeVotes !== 9 && ca.liberalVotes + ca.conservativeVotes !== 0) {
+          flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE I (court votes): ' + sid + ' case ' + (ca.topic || '?') + ' vote sum=' + (ca.liberalVotes + ca.conservativeVotes) + ' (expected 9).' });
+        }
+      });
+    }
+    // AI rival isolation/fairness
+    if (g.aiRival) {
+      // AI rival should use deterministic PRNG, not Math.random
+      if (g.aiRival._usedMathRandom) {
+        flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE I (AI fairness): ' + sid + ' AI rival used Math.random (non-deterministic).' });
+      }
+      // If AI rival has unfair advantages (e.g., extra budget, extra PC)
+      // We check by comparing AI rival moves to what a player could do
+      // This is a structural check: ensure AI and player use same candidate generation
+      if (g.aiRival.moves > 0 && g.aiRival.persona && !PERSONAS.PRESETS[g.aiRival.persona]) {
+        flags.push({ rule: 'I', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE I (AI fairness): ' + sid + ' AI rival persona "' + g.aiRival.persona + '" not in PRESETS.' });
+      }
+    }
+  });
+  return flags;
+}
+
+function ruleJ_longRunBounds(infos) {
+  const flags = [];
+  SCENARIO_IDS.forEach(sid => {
+    // Long-run finite check: 120 turns
+    const g = runNoOp(sid, 'quarterly', 120);
+    const METRICS = ['gdp_level','gdp_nominal','growth','unemployment','debt_gdp','deficit_bn','revenue_bn','outlays_bn','inflation','med_income','homelessness','overdoses','incarcerated','sentiment','legitimacy','pc','funds'];
+    METRICS.forEach(m => {
+      if (!Number.isFinite(g[m])) {
+        flags.push({ rule: 'J', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE J (finite long-run): ' + sid + ' metric ' + m + ' is non-finite (' + g[m] + ') after 120 turns.' });
+      }
+    });
+    // Check determinants finite
+    if (g.det) {
+      ENGINE.DET_IDS.forEach(d => {
+        if (!Number.isFinite(g.det[d])) {
+          flags.push({ rule: 'J', scenario: sid, persona: '—', seed: '—',
+            summary: 'RULE J (finite long-run): ' + sid + ' determinant ' + d + ' is non-finite after 120 turns.' });
+        }
+      });
+    }
+    // Check no 3% unemployment floor
+    // Run a scenario with extreme policies to push unemployment below 3%
+    const gLow = ENGINE.createGame(sid, 'govern', { cadence: 'quarterly' });
+    for (let t = 0; t < 20 && !gLow.over; t++) {
+      // Apply stimulus policies
+      try { ENGINE.applyPolicy(gLow, 'tax', 'flat'); } catch (e) {}
+      try { ENGINE.applyPolicy(gLow, 'military', 'conscription'); } catch (e) {}
+      try { ENGINE.applyPolicy(gLow, 'education', 'stem'); } catch (e) {}
+      ENGINE.advanceTurn(gLow);
+    }
+    if (gLow.unemployment >= 3.0 - 0.001) {
+      // This isn't necessarily a bug; the engine may have a floor. Check by running longer.
+      const gLong = ENGINE.createGame(sid, 'govern', { cadence: 'quarterly' });
+      for (let t = 0; t < 60 && !gLong.over; t++) {
+        try { ENGINE.applyPolicy(gLong, 'tax', 'flat'); } catch (e) {}
+        try { ENGINE.applyPolicy(gLong, 'military', 'conscription'); } catch (e) {}
+        ENGINE.advanceTurn(gLong);
+      }
+      if (gLong.unemployment >= 2.9) {
+        flags.push({ rule: 'J', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE J (unemployment floor): ' + sid + ' unemployment floor suspected at ' + round(gLong.unemployment,2) + '% (cannot reach <2.9% even with stimulus).' });
+      }
+    }
+    // Check no 250% debt clamp
+    const gHigh = ENGINE.createGame(sid, 'govern', { cadence: 'quarterly' });
+    for (let t = 0; t < 60 && !gHigh.over; t++) {
+      try { ENGINE.applyPolicy(gHigh, 'tax', 'none'); } catch (e) {}
+      try { ENGINE.applyPolicy(gHigh, 'military', 'massive'); } catch (e) {}
+      try { ENGINE.applyBudget(gHigh, 'defense', 3.0); } catch (e) {}
+      ENGINE.advanceTurn(gHigh);
+    }
+    if (gHigh.debt_gdp < 250) {
+      // Not necessarily a bug; may just not reach 250 in 60 turns. Check if there's a hard cap.
+      const gVeryHigh = ENGINE.createGame(sid, 'govern', { cadence: 'quarterly' });
+      for (let t = 0; t < 120 && !gVeryHigh.over; t++) {
+        try { ENGINE.applyPolicy(gVeryHigh, 'tax', 'none'); } catch (e) {}
+        try { ENGINE.applyBudget(gVeryHigh, 'defense', 3.0); } catch (e) {}
+        ENGINE.advanceTurn(gVeryHigh);
+      }
+      if (gVeryHigh.debt_gdp < 250 && gVeryHigh.debt_gdp > 200) {
+        flags.push({ rule: 'J', scenario: sid, persona: '—', seed: '—',
+          summary: 'RULE J (debt clamp): ' + sid + ' debt/GDP clamp suspected at ' + round(gVeryHigh.debt_gdp,1) + '% (cannot exceed 250% even with 120 turns of deficit).' });
+      }
+    }
+  });
+  return flags;
+}
+
+function structuralFlags(infos) {
+  return [].concat(
+    ruleE_cadenceEquivalence(infos),
+    ruleF_fiscalIdentities(infos),
+    ruleG_statutoryElections(infos),
+    ruleH_saveImportEra(infos),
+    ruleI_courtAndAIRival(infos),
+    ruleJ_longRunBounds(infos)
+  );
 }
 
 /* ----------------------------- aggregation ----------------------------- */
@@ -572,11 +883,17 @@ function analysisHTML(an) {
 }
 
 function flagsHTML(flags, maxShown) {
-  const doc = '<p class="note"><b>Rules (V1):</b> ' +
-    '<b>A</b> — |Δmetric| vs the scripted ACTUAL track beyond threshold (overdoses ±30%, homelessness ±40%, debt/GDP ±15pts, unemployment ±3pts, median income ±15%, real GDP ±15%) on a run whose persona never touched a lever for that metric — divergence the driver is not responsible for ⇒ scenario calibration suspect. ' +
-    '<b>B</b> — a single Act moving |S| by &gt; 8 within an 8-turn window uncontaminated by other Acts ⇒ evidence-check candidate for that Act\u2019s channels. ' +
-    '<b>C</b> — debt/GDP up &gt; 40 pts over the run ⇒ spiral check. ' +
-    '<b>D</b> — overdose deaths below the engine\u2019s own documented evidence cap (MATH_AND_LOGIC.md: legal −15% with public/universal healthcare, else −7%; decriminalized −7%) ⇒ cross-check failure; the engine floors at the cap, so this should never fire.</p>';
+  const doc = '<p class="note"><b>Rules (V2 A–J):</b> ' +
+    '<b>A</b> — untouched-metric divergence vs ACTUAL (overdoses ±30%, homelessness ±40%, debt/GDP ±15pts, unemployment ±3pts, median income ±15%, real GDP ±15%). ' +
+    '<b>B</b> — single-Act |ΔS|&gt;8 in clean 8-turn window. ' +
+    '<b>C</b> — debt/GDP up &gt;40 pts over the run. ' +
+    '<b>D</b> — overdose deaths below the documented evidence cap. ' +
+    '<b>E</b> — identical-calendar-end cadence equivalence (quarterly vs monthly vs weekly, same elapsed years). ' +
+    '<b>F</b> — fiscal identities: debt_gdp ≈ debt_bn/gdp_nominal×100 and primary_deficit+interest ≈ total_deficit. ' +
+    '<b>G</b> — statutory elections: EC total 538/threshold 270, House 435, Senate 100. ' +
+    '<b>H</b> — save/import round-trip deterministic and era continuity (protected seats/funds/policies). ' +
+    '<b>I</b> — Court vote tallies, provenance (appointedBy/year), annual docket dedup; AI rival isolation/fairness (deterministic PRNG, valid persona). ' +
+    '<b>J</b> — finite long-run (120 turns), no hard 3% unemployment floor, no 250% debt/GDP clamp.</p>';
   if (!flags.length) return '<p>No calibration flags fired this night. The V1 rules stayed silent.</p>' + doc;
   const counts = {};
   flags.forEach(fl => { counts[fl.rule] = (counts[fl.rule] || 0) + 1; });
@@ -593,7 +910,10 @@ function flagsHTML(flags, maxShown) {
   let overflow = 0;
   if (maxShown != null && shown.length > maxShown) { overflow = shown.length - maxShown; shown = shown.slice(0, maxShown); }
   return tally +
-    shown.map(fl => '<div class="flag"><span class="rule">RULE ' + fl.rule + '</span> <code>' + esc(fl.scenario) + ' / ' + esc(fl.persona) + ' / ' + esc(fl.seed) + '</code> — ' + esc(fl.summary) + '</div>').join('') +
+    shown.map(fl => {
+      const tag = fl.persona === '—' && fl.seed === '—' ? '<code>' + esc(fl.scenario) + '</code> (structural)' : '<code>' + esc(fl.scenario) + ' / ' + esc(fl.persona) + ' / ' + esc(fl.seed) + '</code>';
+      return '<div class="flag"><span class="rule">RULE ' + fl.rule + '</span> ' + tag + ' — ' + esc(fl.summary) + '</div>';
+    }).join('') +
     (collapsed.length ? '<p class="note">…plus ' + collapsed.length + ' further RULE C seed-level entries with identical per-persona numbers — all in <code>calibration-ledger.jsonl</code>.</p>' : '') +
     (overflow ? '<p class="note">…plus ' + overflow + ' further flags omitted from this lean report — all in <code>calibration-ledger.jsonl</code> and <code>report.html</code>.</p>' : '') + doc;
 }
@@ -715,10 +1035,13 @@ function buildSummaryMD(date, seedsPerScenario, runs, infos, flags, analysis) {
       if (seenC[k]) { collapsed++; return; }
       seenC[k] = 1; shown.push(fl);
     });
-    shown.slice(0, 20).forEach(fl => { md += '- **RULE ' + fl.rule + '** `' + fl.scenario + '/' + fl.persona + '/' + fl.seed + '` — ' + fl.summary + '\n'; });
+    shown.slice(0, 20).forEach(fl => {
+      const tag = fl.persona === '—' && fl.seed === '—' ? '`' + fl.scenario + '` (structural)' : '`' + fl.scenario + '/' + fl.persona + '/' + fl.seed + '`';
+      md += '- **RULE ' + fl.rule + '** ' + tag + ' — ' + fl.summary + '\n';
+    });
     if (collapsed) md += '- …plus ' + collapsed + ' seed-level RULE C entries with identical per-persona numbers (see calibration-ledger.jsonl).\n';
   }
-  md += '\n_Rules: A untouched-metric divergence vs ACTUAL · B single-Act |ΔS|>8 in clean 8-turn window · C debt/GDP +40pts spiral · D overdose outcome below the documented evidence cap. Full report: report.html · data of record: traces.json_\n';
+  md += '\n_Rules V2: A untouched-metric divergence vs ACTUAL · B single-Act |ΔS|>8 · C debt/GDP +40pts spiral · D overdose cap breach · E cadence equivalence · F fiscal identities · G statutory elections (538/270, 435/100) · H save/import determinism + era continuity · I Court provenance/votes/dedup + AI rival fairness · J finite long-run, no 3% unemployment floor, no 250% debt clamp. Full report: report.html · data of record: traces.json_\n';
   return md;
 }
 
@@ -818,3 +1141,19 @@ function main() {
 }
 
 if (require.main === module) main();
+
+/* ---- test exports: rule checkers for test_nightly_rules.js ---- */
+module.exports = {
+  structuralFlags,
+  ruleE_cadenceEquivalence,
+  ruleF_fiscalIdentities,
+  ruleG_statutoryElections,
+  ruleH_saveImportEra,
+  ruleI_courtAndAIRival,
+  ruleJ_longRunBounds,
+  runNoOp,
+  scenarioInfo,
+  approx,
+  SCENARIO_IDS,
+  _testHooks
+};

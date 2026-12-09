@@ -1,0 +1,304 @@
+{
+  "generated_at": "2026-12-09T05:28:11.442Z",
+  "node": "v24.21.0",
+  "platform": "win32",
+  "suites": [
+    {
+      "suite": "test.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:25:15.775Z",
+      "finished_at": "2026-12-09T05:26:05.484Z",
+      "duration_seconds": 49.709,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test.txt"
+    },
+    {
+      "suite": "test_time_macro.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_time_macro.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:05.491Z",
+      "finished_at": "2026-12-09T05:26:05.871Z",
+      "duration_seconds": 0.38,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_time_macro.txt"
+    },
+    {
+      "suite": "fiscal_test.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "fiscal_test.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:05.874Z",
+      "finished_at": "2026-12-09T05:26:06.365Z",
+      "duration_seconds": 0.491,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/fiscal_test.txt"
+    },
+    {
+      "suite": "test_finance_corrections.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_finance_corrections.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:06.368Z",
+      "finished_at": "2026-12-09T05:26:07.104Z",
+      "duration_seconds": 0.736,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_finance_corrections.txt"
+    },
+    {
+      "suite": "test_media_outcomes.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_media_outcomes.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:07.105Z",
+      "finished_at": "2026-12-09T05:26:07.511Z",
+      "duration_seconds": 0.406,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_media_outcomes.txt"
+    },
+    {
+      "suite": "test_industrial_dynamics.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_industrial_dynamics.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:07.513Z",
+      "finished_at": "2026-12-09T05:26:24.888Z",
+      "duration_seconds": 17.375,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_industrial_dynamics.txt"
+    },
+    {
+      "suite": "test_campaign_cadence.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_campaign_cadence.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:24.891Z",
+      "finished_at": "2026-12-09T05:26:25.868Z",
+      "duration_seconds": 0.977,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_campaign_cadence.txt"
+    },
+    {
+      "suite": "test_vnext_integration.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_vnext_integration.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:25.870Z",
+      "finished_at": "2026-12-09T05:26:36.410Z",
+      "duration_seconds": 10.54,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_vnext_integration.txt"
+    },
+    {
+      "suite": "test_nightly_rules.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_nightly_rules.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:36.414Z",
+      "finished_at": "2026-12-09T05:26:49.350Z",
+      "duration_seconds": 12.936,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_nightly_rules.txt"
+    },
+    {
+      "suite": "test_ai_isolation.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_ai_isolation.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:49.352Z",
+      "finished_at": "2026-12-09T05:26:50.026Z",
+      "duration_seconds": 0.674,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_ai_isolation.txt"
+    },
+    {
+      "suite": "test_candidate_elections.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_candidate_elections.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:50.029Z",
+      "finished_at": "2026-12-09T05:26:51.779Z",
+      "duration_seconds": 1.75,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_candidate_elections.txt"
+    },
+    {
+      "suite": "test_election_resolution.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_election_resolution.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:51.784Z",
+      "finished_at": "2026-12-09T05:26:52.527Z",
+      "duration_seconds": 0.743,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_election_resolution.txt"
+    },
+    {
+      "suite": "test_court.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_court.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:52.529Z",
+      "finished_at": "2026-12-09T05:26:53.231Z",
+      "duration_seconds": 0.702,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_court.txt"
+    },
+    {
+      "suite": "support_vnext_test.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "support_vnext_test.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:53.233Z",
+      "finished_at": "2026-12-09T05:26:53.730Z",
+      "duration_seconds": 0.497,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/support_vnext_test.txt"
+    },
+    {
+      "suite": "test_theme_static.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_theme_static.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:53.733Z",
+      "finished_at": "2026-12-09T05:26:53.934Z",
+      "duration_seconds": 0.201,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_theme_static.txt"
+    },
+    {
+      "suite": "test_vice_balance.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_vice_balance.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:53.937Z",
+      "finished_at": "2026-12-09T05:26:54.561Z",
+      "duration_seconds": 0.624,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_vice_balance.txt"
+    },
+    {
+      "suite": "test_weekly_events.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_weekly_events.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:26:54.563Z",
+      "finished_at": "2026-12-09T05:27:02.685Z",
+      "duration_seconds": 8.122,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_weekly_events.txt"
+    },
+    {
+      "suite": "validate.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "validate.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:27:02.687Z",
+      "finished_at": "2026-12-09T05:27:03.358Z",
+      "duration_seconds": 0.671,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/validate.txt"
+    },
+    {
+      "suite": "observatory/tests/test_accuracy.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "observatory/tests/test_accuracy.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:27:03.359Z",
+      "finished_at": "2026-12-09T05:27:15.087Z",
+      "duration_seconds": 11.728,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/observatory-tests-test_accuracy.txt"
+    },
+    {
+      "suite": "test_browser_controls.js",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_browser_controls.js"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:27:15.089Z",
+      "finished_at": "2026-12-09T05:28:10.801Z",
+      "duration_seconds": 55.712,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/test_browser_controls.txt"
+    },
+    {
+      "suite": "research-log.schema.json + example",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "scripts/validate_research_log.js",
+        "operations/research-log.example.json"
+      ],
+      "cwd": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
+      "started_at": "2026-12-09T05:28:10.803Z",
+      "finished_at": "2026-12-09T05:28:11.439Z",
+      "duration_seconds": 0.636,
+      "exit_code": 0,
+      "signal": null,
+      "log_path": "audits/2026-12-08/release-checks/research-log-schema.txt"
+    }
+  ],
+  "passed": 21,
+  "failed": 0
+}

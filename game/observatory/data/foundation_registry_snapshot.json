@@ -1,0 +1,1557 @@
+{
+  "observedOn": "2026-12-07",
+  "provider": "Crossref REST /works/{doi}",
+  "records": {
+    "10.2307/2222721": {
+      "queryDoi": "10.2307/2222721",
+      "DOI": "10.2307/2222721",
+      "title": [
+        "A Contribution to the Theory of Taxation"
+      ],
+      "author": [
+        {
+          "given": "F. P.",
+          "family": "Ramsey",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1927,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1927,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Economic Journal"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "37",
+      "issue": "145",
+      "page": "47",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/2222721",
+      "resource": {
+        "primary": {
+          "URL": "https://www.jstor.org/stable/10.2307/2222721?origin=crossref"
+        }
+      }
+    },
+    "10.2307/2296779": {
+      "queryDoi": "10.2307/2296779",
+      "DOI": "10.2307/2296779",
+      "title": [
+        "An Exploration in the Theory of Optimum Income Taxation"
+      ],
+      "author": [
+        {
+          "given": "J. A.",
+          "family": "Mirrlees",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1971,
+            4
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1971,
+            4
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Review of Economic Studies"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "38",
+      "issue": "2",
+      "page": "175",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/2296779",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296779"
+        }
+      }
+    },
+    "10.1126/science.185.4157.1124": {
+      "queryDoi": "10.1126/science.185.4157.1124",
+      "DOI": "10.1126/science.185.4157.1124",
+      "title": [
+        "Judgment under Uncertainty: Heuristics and Biases"
+      ],
+      "author": [
+        {
+          "given": "Amos",
+          "family": "Tversky",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Hebrew University, Jerusalem, Israel"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Daniel",
+          "family": "Kahneman",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hebrew University, Jerusalem, Israel"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1974,
+            9,
+            27
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1974,
+            9,
+            27
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Science"
+      ],
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "type": "journal-article",
+      "volume": "185",
+      "issue": "4157",
+      "page": "1124-1131",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1126/science.185.4157.1124",
+      "resource": {
+        "primary": {
+          "URL": "https://www.science.org/doi/10.1126/science.185.4157.1124"
+        }
+      }
+    },
+    "10.1086/466560": {
+      "queryDoi": "10.1086/466560",
+      "DOI": "10.1086/466560",
+      "title": [
+        "The Problem of Social Cost"
+      ],
+      "author": [
+        {
+          "given": "R. H.",
+          "family": "Coase",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1960,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1960,
+            10
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Journal of Law and Economics"
+      ],
+      "publisher": "University of Chicago Press",
+      "type": "journal-article",
+      "volume": "3",
+      "issue": null,
+      "page": "1-44",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1086/466560",
+      "resource": {
+        "primary": {
+          "URL": "https://www.journals.uchicago.edu/doi/10.1086/466560"
+        }
+      }
+    },
+    "10.1086/259394": {
+      "queryDoi": "10.1086/259394",
+      "DOI": "10.1086/259394",
+      "title": [
+        "Crime and Punishment: An Economic Approach"
+      ],
+      "author": [
+        {
+          "given": "Gary S.",
+          "family": "Becker",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1968,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1968,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Political Economy"
+      ],
+      "publisher": "University of Chicago Press",
+      "type": "journal-article",
+      "volume": "76",
+      "issue": "2",
+      "page": "169-217",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1086/259394",
+      "resource": {
+        "primary": {
+          "URL": "https://www.journals.uchicago.edu/doi/10.1086/259394"
+        }
+      }
+    },
+    "10.4159/9780674369542": {
+      "queryDoi": "10.4159/9780674369542",
+      "DOI": "10.4159/9780674369542",
+      "title": [
+        "Capital in the Twenty-First Century"
+      ],
+      "author": [
+        {
+          "given": "Thomas",
+          "family": "Piketty",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            12,
+            31
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            12,
+            31
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            12,
+            31
+          ]
+        ]
+      },
+      "container-title": [],
+      "publisher": "Harvard University Press",
+      "type": "edited-book",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "ISBN": [
+        "9780674430006",
+        "9780674369542"
+      ],
+      "URL": "https://doi.org/10.4159/9780674369542",
+      "resource": {
+        "primary": {
+          "URL": "https://www.degruyterbrill.com/document/doi/10.4159/9780674369542/html"
+        }
+      }
+    },
+    "10.2307/1925895": {
+      "queryDoi": "10.2307/1925895",
+      "DOI": "10.2307/1925895",
+      "title": [
+        "The Pure Theory of Public Expenditure"
+      ],
+      "author": [
+        {
+          "given": "Paul A.",
+          "family": "Samuelson",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1954,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1954,
+            11
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Review of Economics and Statistics"
+      ],
+      "publisher": "JSTOR",
+      "type": "journal-article",
+      "volume": "36",
+      "issue": "4",
+      "page": "387",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1925895",
+      "resource": {
+        "primary": {
+          "URL": "https://www.jstor.org/stable/1925895?origin=crossref"
+        }
+      }
+    },
+    "10.2307/2224214": {
+      "queryDoi": "10.2307/2224214",
+      "DOI": "10.2307/2224214",
+      "title": [
+        "Stability in Competition"
+      ],
+      "author": [
+        {
+          "given": "Harold",
+          "family": "Hotelling",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1929,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1929,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Economic Journal"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "39",
+      "issue": "153",
+      "page": "41",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/2224214",
+      "resource": {
+        "primary": {
+          "URL": "https://www.jstor.org/stable/2224214?origin=crossref"
+        }
+      }
+    },
+    "10.2307/2297896": {
+      "queryDoi": "10.2307/2297896",
+      "DOI": "10.2307/2297896",
+      "title": [
+        "Job Creation and Job Destruction in the Theory of Unemployment"
+      ],
+      "author": [
+        {
+          "given": "D. T.",
+          "family": "Mortensen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "C. A.",
+          "family": "Pissarides",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1994,
+            7,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1994,
+            7,
+            1
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Review of Economic Studies"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "61",
+      "issue": "3",
+      "page": "397-415",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/2297896",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2297896"
+        }
+      }
+    },
+    "10.1086/261013": {
+      "queryDoi": "10.1086/261013",
+      "DOI": "10.1086/261013",
+      "title": [
+        "A Rational Theory of the Size of Government"
+      ],
+      "author": [
+        {
+          "given": "Allan H.",
+          "family": "Meltzer",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Scott F.",
+          "family": "Richard",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1981,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1981,
+            10
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Political Economy"
+      ],
+      "publisher": "University of Chicago Press",
+      "type": "journal-article",
+      "volume": "89",
+      "issue": "5",
+      "page": "914-927",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1086/261013",
+      "resource": {
+        "primary": {
+          "URL": "https://www.journals.uchicago.edu/doi/10.1086/261013"
+        }
+      }
+    },
+    "10.1017/CBO9780511808678": {
+      "queryDoi": "10.1017/CBO9780511808678",
+      "DOI": "10.1017/cbo9780511808678",
+      "title": [
+        "Institutions, Institutional Change and Economic Performance"
+      ],
+      "author": [
+        {
+          "given": "Douglass C.",
+          "family": "North",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1990,
+            10,
+            26
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1990,
+            10,
+            26
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2012,
+            6,
+            5
+          ]
+        ]
+      },
+      "container-title": [],
+      "publisher": "Cambridge University Press",
+      "type": "monograph",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "ISBN": [
+        "9780521397346",
+        "9780521394161",
+        "9780511808678"
+      ],
+      "URL": "https://doi.org/10.1017/cbo9780511808678",
+      "resource": {
+        "primary": {
+          "URL": "https://www.cambridge.org/core/product/identifier/9780511808678/type/book"
+        }
+      }
+    },
+    "10.2307/1914185": {
+      "queryDoi": "10.2307/1914185",
+      "DOI": "10.2307/1914185",
+      "title": [
+        "Prospect Theory: An Analysis of Decision under Risk"
+      ],
+      "author": [
+        {
+          "given": "Daniel",
+          "family": "Kahneman",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Amos",
+          "family": "Tversky",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1979,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1979,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Econometrica"
+      ],
+      "publisher": "JSTOR",
+      "type": "journal-article",
+      "volume": "47",
+      "issue": "2",
+      "page": "263",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1914185",
+      "resource": {
+        "primary": {
+          "URL": "https://www.jstor.org/stable/1914185?origin=crossref"
+        }
+      }
+    },
+    "10.2307/1879431": {
+      "queryDoi": "10.2307/1879431",
+      "DOI": "10.2307/1879431",
+      "title": [
+        "The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism"
+      ],
+      "author": [
+        {
+          "given": "George A.",
+          "family": "Akerlof",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1970,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1970,
+            8
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Quarterly Journal of Economics"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "84",
+      "issue": "3",
+      "page": "488",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1879431",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1879431"
+        }
+      }
+    },
+    "10.2307/1884513": {
+      "queryDoi": "10.2307/1884513",
+      "DOI": "10.2307/1884513",
+      "title": [
+        "A Contribution to the Theory of Economic Growth"
+      ],
+      "author": [
+        {
+          "given": "Robert M.",
+          "family": "Solow",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1956,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1956,
+            2
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Quarterly Journal of Economics"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "70",
+      "issue": "1",
+      "page": "65",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1884513",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884513"
+        }
+      }
+    },
+    "10.2307/1927837": {
+      "queryDoi": "10.2307/1927837",
+      "DOI": "10.2307/1927837",
+      "title": [
+        "Quantitative Input and Output Relations in the Economic Systems of the United States"
+      ],
+      "author": [
+        {
+          "given": "Wassily W.",
+          "family": "Leontief",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1936,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1936,
+            8
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Review of Economics and Statistics"
+      ],
+      "publisher": "JSTOR",
+      "type": "journal-article",
+      "volume": "18",
+      "issue": "3",
+      "page": "105",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1927837",
+      "resource": {
+        "primary": {
+          "URL": "https://www.jstor.org/stable/1927837?origin=crossref"
+        }
+      }
+    },
+    "10.2307/1884852": {
+      "queryDoi": "10.2307/1884852",
+      "DOI": "10.2307/1884852",
+      "title": [
+        "A Behavioral Model of Rational Choice"
+      ],
+      "author": [
+        {
+          "given": "Herbert A.",
+          "family": "Simon",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1955,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1955,
+            2
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Quarterly Journal of Economics"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "69",
+      "issue": "1",
+      "page": "99",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1884852",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884852"
+        }
+      }
+    },
+    "10.2307/1953324": {
+      "queryDoi": "10.2307/1953324",
+      "DOI": "10.2307/1953324",
+      "title": [
+        "A Theory of the Calculus of Voting"
+      ],
+      "author": [
+        {
+          "given": "William H.",
+          "family": "Riker",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peter C.",
+          "family": "Ordeshook",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1968,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1968,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            8,
+            1
+          ]
+        ]
+      },
+      "container-title": [
+        "American Political Science Review"
+      ],
+      "publisher": "Cambridge University Press (CUP)",
+      "type": "journal-article",
+      "volume": "62",
+      "issue": "1",
+      "page": "25-42",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/1953324",
+      "resource": {
+        "primary": {
+          "URL": "https://www.cambridge.org/core/product/identifier/S000305540011562X/type/journal_article"
+        }
+      }
+    },
+    "10.1086/258636": {
+      "queryDoi": "10.1086/258636",
+      "DOI": "10.1086/258636",
+      "title": [
+        "The Incidence of the Corporation Income Tax"
+      ],
+      "author": [
+        {
+          "given": "Arnold C.",
+          "family": "Harberger",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1962,
+            6
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1962,
+            6
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Political Economy"
+      ],
+      "publisher": "University of Chicago Press",
+      "type": "journal-article",
+      "volume": "70",
+      "issue": "3",
+      "page": "215-240",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1086/258636",
+      "resource": {
+        "primary": {
+          "URL": "https://www.journals.uchicago.edu/doi/10.1086/258636"
+        }
+      }
+    },
+    "10.1016/0022-0531(70)90039-6": {
+      "queryDoi": "10.1016/0022-0531(70)90039-6",
+      "DOI": "10.1016/0022-0531(70)90039-6",
+      "title": [
+        "On the measurement of inequality"
+      ],
+      "author": [
+        {
+          "given": "Anthony B",
+          "family": "Atkinson",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1970,
+            9
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1970,
+            9
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Economic Theory"
+      ],
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "volume": "2",
+      "issue": "3",
+      "page": "244-263",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1016/0022-0531(70)90039-6",
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/0022053170900396"
+        }
+      }
+    },
+    "10.2307/2298123": {
+      "queryDoi": "10.2307/2298123",
+      "DOI": "10.2307/2298123",
+      "title": [
+        "Identification of Endogenous Social Effects: The Reflection Problem"
+      ],
+      "author": [
+        {
+          "given": "Charles F.",
+          "family": "Manski",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1993,
+            7
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1993,
+            7
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Review of Economic Studies"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "60",
+      "issue": "3",
+      "page": "531",
+      "ISBN": null,
+      "URL": "https://doi.org/10.2307/2298123",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2298123"
+        }
+      }
+    },
+    "10.1086/260266": {
+      "queryDoi": "10.1086/260266",
+      "DOI": "10.1086/260266",
+      "title": [
+        "Are Government Bonds Net Wealth?"
+      ],
+      "author": [
+        {
+          "given": "Robert J.",
+          "family": "Barro",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1974,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1974,
+            11
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Political Economy"
+      ],
+      "publisher": "University of Chicago Press",
+      "type": "journal-article",
+      "volume": "82",
+      "issue": "6",
+      "page": "1095-1117",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1086/260266",
+      "resource": {
+        "primary": {
+          "URL": "https://www.journals.uchicago.edu/doi/10.1086/260266"
+        }
+      }
+    },
+    "10.1162/003355398555793": {
+      "queryDoi": "10.1162/003355398555793",
+      "DOI": "10.1162/003355398555793",
+      "title": [
+        "The Behavior of U. S. Public Debt and Deficits"
+      ],
+      "author": [
+        {
+          "given": "H.",
+          "family": "Bohn",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1998,
+            8,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1998,
+            8,
+            1
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "The Quarterly Journal of Economics"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "113",
+      "issue": "3",
+      "page": "949-963",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1162/003355398555793",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/qje/article-lookup/doi/10.1162/003355398555793"
+        }
+      }
+    },
+    "10.1016/S1573-4420(02)80005-2": {
+      "queryDoi": "10.1016/S1573-4420(02)80005-2",
+      "DOI": "10.1016/s1573-4420(02)80005-2",
+      "title": [
+        "Chapter 26 Tax incidence"
+      ],
+      "author": [
+        {
+          "given": "Don",
+          "family": "Fullerton",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gilbert E.",
+          "family": "Metcalf",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2002
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2002
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Handbook of Public Economics"
+      ],
+      "publisher": "Elsevier",
+      "type": "book-chapter",
+      "volume": null,
+      "issue": null,
+      "page": "1787-1872",
+      "ISBN": [
+        "9780444823151"
+      ],
+      "URL": "https://doi.org/10.1016/s1573-4420(02)80005-2",
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1573442002800052"
+        }
+      }
+    },
+    "10.1093/cje/bet075": {
+      "queryDoi": "10.1093/cje/bet075",
+      "DOI": "10.1093/cje/bet075",
+      "title": [
+        "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff"
+      ],
+      "author": [
+        {
+          "given": "T.",
+          "family": "Herndon",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Ash",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R.",
+          "family": "Pollin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            12,
+            24
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            3,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2013,
+            12,
+            24
+          ]
+        ]
+      },
+      "container-title": [
+        "Cambridge Journal of Economics"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "volume": "38",
+      "issue": "2",
+      "page": "257-279",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1093/cje/bet075",
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/cje/article-lookup/doi/10.1093/cje/bet075"
+        }
+      }
+    },
+    "10.1257/pol.4.2.1": {
+      "queryDoi": "10.1257/pol.4.2.1",
+      "DOI": "10.1257/pol.4.2.1",
+      "title": [
+        "Measuring the Output Responses to Fiscal Policy"
+      ],
+      "author": [
+        {
+          "given": "Alan J",
+          "family": "Auerbach",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Economics, 530 Evans Hall, University of California, Berkeley, CA 94720-3880 and National Bureau of Economic Research."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuriy",
+          "family": "Gorodnichenko",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Economics, 530 Evans Hall, University of California, Berkeley, CA 94720-3880 and National Bureau of Economic Research."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            5,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2012,
+            5,
+            1
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "American Economic Journal: Economic Policy"
+      ],
+      "publisher": "American Economic Association",
+      "type": "journal-article",
+      "volume": "4",
+      "issue": "2",
+      "page": "1-27",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1257/pol.4.2.1",
+      "resource": {
+        "primary": {
+          "URL": "https://pubs.aeaweb.org/doi/10.1257/pol.4.2.1"
+        }
+      }
+    },
+    "10.1037/h0037350": {
+      "queryDoi": "10.1037/h0037350",
+      "DOI": "10.1037/h0037350",
+      "title": [
+        "Estimating causal effects of treatments in randomized and nonrandomized studies."
+      ],
+      "author": [
+        {
+          "given": "Donald B.",
+          "family": "Rubin",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1974,
+            10
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            1974,
+            10
+          ]
+        ]
+      },
+      "container-title": [
+        "Journal of Educational Psychology"
+      ],
+      "publisher": "American Psychological Association (APA)",
+      "type": "journal-article",
+      "volume": "66",
+      "issue": "5",
+      "page": "688-701",
+      "ISBN": null,
+      "URL": "https://doi.org/10.1037/h0037350",
+      "resource": {
+        "primary": {
+          "URL": "https://doi.apa.org/doi/10.1037/h0037350"
+        }
+      }
+    }
+  }
+}

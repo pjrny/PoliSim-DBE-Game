@@ -1,4 +1,248 @@
-# PoliSim-DBE — Math & Logic Reference (v0.4)
+# PoliSim-DBE — Math & Logic Reference (v0.8.2)
+
+> **Authority and versioning.** This vNext addendum is authoritative for the current build. The v0.3–v0.7 material below is retained as a historical design/reference record. Where it conflicts with current behavior — quarterly-only time, the 3% unemployment floor, the 250% debt clamp, approval-threshold presidential elections, presidential-loss game-over, standalone Big Cycle state, or manual-only migration — this addendum and the cited current modules govern.
+
+## A. Canonical calendar and cadence-equivalent mechanics
+
+`js/time_kernel.js` defines weekly, monthly, and quarterly periods using ISO timestamps at UTC noon. A year contains exactly 52 weekly periods; the final period absorbs the calendar remainder. Monthly and quarterly periods use true calendar boundaries. Elapsed time is:
+
+```
+dtYears = (periodEnd − periodStart) / 365.2425 days
+```
+
+Recurring mechanics use elapsed time rather than assuming one turn equals one quarter:
+
+```
+compound:       x(t+dt) = x(t) · exp(log1p(rAnnual) · dt)
+annual flow:    Δx       = annualFlow · dt
+mean reversion: x(t+dt)  = x + (target−x) · (1−exp(−κ·dt))
+half-life:      x(t+dt)  = x · 0.5^(dt/halfLifeYears)
+hazard:         p        = 1−exp(−λ·dt)
+legacy quarter coefficient a → κ = −4·ln(1−a)
+```
+
+`authoredTurnsInPeriod` maps every quarter-authored content row whose authored start date falls inside the current period. One-time shocks use `_shocksSeen` for deduplication; real-world and market event lists are processed in authored order. The same date-based approach drives scenario rows and statutory elections. Therefore weekly/monthly play does not merely rescale elections while leaving shocks on quarterly turn numbers.
+
+Equivalence means the same elapsed-calendar process within tested numerical/gameplay tolerances. It does **not** mean that 52 weekly UI steps and four quarterly UI steps produce bit-for-bit identical state: player action opportunities, election-period aggregation, and rounding can differ.
+
+## B. Current labor, inflation, growth, and debt blocks
+
+`js/macro_v1.js` supersedes the historical labor/debt equations below.
+
+### Labor market
+
+```
+Δu = [−0.4·(growth−g*) + 0.3·(uNatural−u) + datedShocks + policyU] · dt
+uNatural = 5.0
+uNext = max(0.3, u + Δu)       // numerical negativity guard only
+```
+
+The normal attractor is 5%, not 3%. Below-natural unemployment can add inflation pressure (`0.15` per point of gap) and subtract potential growth (`0.05` per point of gap).
+
+### Growth and prices
+
+```
+gdpReal(t+dt)  = gdpReal · exp(log1p(growthAnnual/100) · dt)
+price(t+dt)    = price · exp(log1p(inflationAnnual/100) · dt)
+gdpNominal     = gdpReal · priceIndex
+inflation(t+dt) = meanReversion(inflation, target, κ=−4·ln(0.75), dt)
+```
+
+### Interest and nominal debt
+
+```
+sigmoid(x; mid,k) = 1 / (1 + exp(−k·(x−mid)))
+rEff = 1.5 + 1.0 + 3.5·sigmoid(debtGDP; 90,0.08)          // annual %
+debtGrowthDrag = 1.5·sigmoid(debtGDP; 100,0.06)          // growth pp
+
+primaryDeficit = (outlays−interest) − revenue
+totalDeficit   = outlays − revenue = primaryDeficit + interest
+debt(t+dt)     = debt + totalDeficit · dt
+debtGDP        = 100 · debt / gdpNominal
+```
+
+Interest enters the stock identity once. Debt is not capped at 250%. Extreme debt changes a smooth crisis hazard rather than forcing the ratio back to a clamp. These identities do not establish realistic long-run calibration; the nightly RULE C findings below remain open.
+
+## C. Current social dynamics and scoped policy timing
+
+This section supersedes the historical median-income, overdose-drift, and quarterly-ramp equations retained below. It describes the accepted production merge in `js/engine.js`; calibration metadata and evidence labels live in `js/data.js`.
+
+### Elapsed-time Act ramps
+
+For a non-stalled Act, `qs = 4 × dtYears` is the elapsed time measured in quarter-equivalents. The opening ramp is `a`, the authored lag is measured in quarters, and:
+
+```
+s = qs / lag
+b = min(1, a + s)       // closing ramp
+```
+
+Production still uses the **closing ramp** for demand, outlays, revenue, determinants, voter-group drift, and Act-budget links. Exact period-average integration is deliberately scoped to only `fx.odPct` and `fx.workersBonus`:
+
+```
+if a + s <= 1: average = (a + b) / 2
+otherwise:     average = 1 − (1−a)^2 / (2s)
+```
+
+A general all-channel ramp rewrite was rejected after treated-policy benchmarks worsened outlay and GDP cadence, including linked Acts. `ENGINE.aggregateEffects(st)` without its optional ramp argument continues to expose closing-ramp effects. Act-budget consolidation therefore retains a disclosed small transient mismatch during social ramp-up; linked-Act endpoint and cadence gates pass.
+
+### Real median household income
+
+```
+annualGrowth = 0.95 + 0.5 × (realGDPGrowth − potentialGrowth) + workersBonus
+annualGrowth = clamp(annualGrowth, −95, 200)
+income1      = clamp(income0 × (1 + annualGrowth/100)^dtYears, 30000, 200000)
+```
+
+The worker-policy channel uses the scoped period-average ramp above. The `0.95` and `0.5` coefficients are **evaluated locally** against the bundled FRED-derived annual reference series through 2024. Every reported era improved against the prior control, but those observations had been inspected: this is reduced-form calibration, not independent causal estimation or pristine holdout validation.
+
+### Annual overdose-death flow
+
+The metric is annual overdose deaths, not a cumulative population stock. Its carried level is integrated over elapsed time:
+
+```
+T       = 36000 + 2500 × (year − 2008) + replayOnlyDriver(year)
+κ       = 0.80
+r       = 4 ln(max(0.05, 1 + odPct/100))
+gap     = κ − r
+```
+
+For nonzero `gap`:
+
+```
+effectiveEquilibrium = κT / gap
+x1 = effectiveEquilibrium + (x0 − effectiveEquilibrium) exp(−gap × dtYears)
+```
+
+For near-zero `gap`, `x1 = x0 + κT × dtYears`. Integration precedes the `[5000,400000]` numerical bound and the existing enactment-anchor reduction cap. The policy channel uses the scoped period-average ramp.
+
+Senior approval responds to the **realized post-cap** quarter-equivalent change, not to the authored policy coefficient alone:
+
+```
+odPctNow = qs > 0 && odOpen > 0
+  ? 100 × ((max(overdoses1,0.01) / odOpen)^(1/qs) − 1)
+  : 0
+```
+
+The existing senior update multiplies this signal by `qs` exactly once. Thus natural and replay-only trends affect voters as well as policy-driven changes.
+
+### Replay firewalls and evidence status
+
+The 2013–2024 epidemic-equilibrium table is **replay-only reduced-form fitted calibration**. Historical replay harnesses attach it explicitly after verifying that a newly created ordinary game is driver-free. It is not separately sourced causal evidence and is not holdout validation.
+
+Ordinary counterfactual Realignment SIM tables remain empty:
+
+```
+realign: { shocks: {}, unempShock: {}, outlayShock: {} }
+```
+
+A laboratory may create an empty `inflationShock` table, but restored ordinary Realignment tables contain no active drivers. COVID macro shocks and the laboratory inflation transform are not production Realignment mechanics. Generated/authored weekly briefings are not historical-decision inputs.
+
+The combined social-plus-exogenous laboratory passes all 17 structural checks, including exact debt identities, deterministic continuation, arm isolation, driver consistency, ordinary-game firewalls, Q4 inflation alignment, and social cadence. Its 2020–2022 GDP MAE improves sharply, but 2023–2024 GDP MAE worsens to 310.3 versus 236.9 for control. It therefore remains `DIAGNOSTIC_ONLY_LIMITED`; no production exogenous merge is authorized.
+
+## D. Continuous campaign, era reports, and opposition
+
+`js/campaign_state.js` carries one authoritative state through:
+
+```
+gfc2008 → 2015 era report → realign2016 → 2029 era report → dbe2030 → continued play
+```
+
+Activating the next content pack does not recreate the game. `protectedHash` covers policies, budget, sectors, determinants, approval, party, legacy repeal/disruption, Act-budget links, campaign use, dark tactics, and event state; history, funds, metrics, and subsystem state remain on the same object. Era reports record start/end dates, metrics, elections, Acts, party control, and the continuity hash. Their start boundary is the era's initial `start` record or its actual `transition` record, and election/midterm arrays are filtered to the inclusive `[turnStart, turnEnd]` interval rather than copied cumulatively.
+
+Presidential loss sets `party.president=false` and activates opposition. Six actions remain playable: bargain, obstruct, oversight, amend, court challenge, and state lab. A later constitutional victory deactivates opposition and restores executive play without resetting the campaign. Legitimacy ≤15 remains a collapse condition.
+
+Executive restrictions are enforced in the underlying APIs as well as the UI. Sector transitions, tax changes, SWF transfers/purchases, acquisitions/nationalization, and governing-only conversions reject opposition or game-over calls before mutation. AI administration proposals use the reserved `_aiAdminAction` path rather than impersonating player executive authority.
+
+## E. Elections, institutions, candidates, and third parties
+
+General elections use statutory November dates and are resolved once per date. Presidential resolution uses 538 electoral votes and 270 for an outright majority, including Maine/Nebraska district handling. Without a majority, the contingent House vote uses 50 state delegations, requires 26, excludes DC, and records an explicit deadlock if no candidate reaches 26.
+
+The House has 435 seats using 2020 apportionment and persistent state delegations. The Senate has 100 persistent seats across three classes; institutional membership remains integral and unchanged between elections.
+
+Candidate previews do not commit nominees. Only the explicit persistence path writes race candidates. Bounded score-differential modifiers are:
+
+```
+president: ±1.5 lean/support points
+senator/governor: ±1.2
+House: ±1.0
+modifier = clamp(2.5·(candidateScoreDifference), −officeCap, +officeCap)
+```
+
+Player party codes are D, R, and N. Positive state `lean` remains Democratic-leaning. D/R approval effects apply to the player's own ballot line. N presidential and gubernatorial contests use an explicitly stylized three-way support model, not a claim of estimated real-world third-party probabilities.
+
+## F. Budget, taxes, finance, and validation invariants
+
+The consolidated model separates campaign, Super PAC, Treasury, SWF/public assets, and Influence. Internal transfers are ledger movements; external Super PAC receipts alone receive the Court's campaign-finance modifier. SWF unrealized gains are not spendable cash. Acquisitions record purchase value, assumed debt, funding source, operating flows, employment, and strategic capacity separately.
+
+For an ordinary enabled tax instrument:
+
+```
+base           = baseShareOfGDP · nominalGDP
+statutoryYield = base · rate
+net            = statutoryYield − deductions − credits − avoidance − complianceLoss − behavioralAdjustment
+dedicated      = dedicatedTax ? max(0,net) · swfEarmark : 0
+```
+
+VAT replacement is counted once:
+
+```
+vatNet = grossVAT·complianceFactor − standardCredits − administration
+incomeTaxLost = individualIncomeTaxBase · replacementShare
+transitionCostAnnual = nominalGDP·transitionCostPctOfGDP / transitionYears
+netRevenueChange = vatNet − incomeTaxLost − transitionCostAnnual
+```
+
+`applyTaxChange` accepts only known instruments and fields, requires finite numeric values in `[0,1]` and a boolean `enabled`, rejects enabling a zero-baseline tax without a positive rate, validates the entire change before mutation, and retains at most 100 tax-change log entries. Monetary APIs reject negative, NaN, and infinite values as appropriate. Super PAC creation validates the committee name and available shared-pool funds before creating or debiting anything. Rejected executive, transfer, conversion, acquisition, and PAC calls leave account/ownership state unchanged.
+
+## G. Integrated 18-determinant Big Cycle
+
+`initBigCycle` and `tickBigCycle` run in `js/engine.js`. The authoritative object is `st.bigCycle` with `det`, `stage`, `couplingMemory`, evidence labeling, and last-period dates. Engine-provided targets link debt, inflation, education, innovation, military, reserve currency, legitimacy, financial-center status, and voter polarization into the 18-determinant process. Coupling and stage hysteresis consume `dtYears`.
+
+Campaign → Big Cycle reads `st.bigCycle.det` and `st.bigCycle.stage` directly. It does not initialize `bigCycleDets`, call `classifyStage`, increment `stageTurns`, or create `bigCycleState`. This is both an integration rule and a render-purity requirement. The model remains authored/deterministic, not an empirical forecast; the older eight-determinant dashboard and world dataset remain separate legacy presentations with their documented scale differences.
+
+## H. Supreme Court provenance and decisions
+
+The Court contains nine active seats when full. Nomination requires a genuine vacancy, presidential control, and 10 PC. D nominees use deterministic ideology in `[0,0.35)`; R nominees in `[0.65,1)`; N nominees in `[0.35,0.65)`, so a third-party nomination is not silently treated as D or R.
+
+For justice `j` and a case:
+
+```
+pConservative = clamp(0.08 + 0.84·ideology_j, 0.05, 0.95)
+```
+
+The deterministic case/justice seed resolves the vote. `appointedBy` is preserved and reported in majority provenance, but adds no second hidden bonus beyond ideology. Duplicate year/topic cases return the existing record, case effects apply once, and an even-justice tie produces no national model effect.
+
+## I. Delayed outcomes, attribution, media, and retention
+
+Delayed outcome records carry cause, metric, onset/peak/end turns and dates, and effect-at-peak. Materialization is linked back to related news/social entries. Domestic/external/cyclical decomposition is model attribution, not proof of real-world causality.
+
+Owned-media deletion spends resources, records the attempted suppression and related story, adds heat/exposure and voter memory, and decays those pressures by elapsed time. It does not silently erase the authoritative campaign record.
+
+The bottom-right live feed is presentation-only. It stores at most 120 items and `visibleItems()` returns at most 40 after filtering. It neither advances nor rewinds the simulation. Full campaign logs, snapshots, era reports, and exports are separate from this display retention rule. The old 600-item `newsLog` truncation is removed: long campaigns retain early news for Report/export instead of confusing display bounding with historical deletion.
+
+Automatic era reports are generated on the first clock step of the following year, before that period's macro update. Their `yearEnd` and `turnEnd` refer to the completed 2015/2029 era; their `yearStart` and `turnStart` come from the era's actual start/transition boundary. The transition itself neither rewinds the canonical clock nor stamps the scenario's default quarter into its boundary. Thus the verified weekly reports span turns 0–416 / 2008–2015 and 417–1144 / 2016–2029, with only their own presidential and midterm records.
+
+## J. Saves, reports, migration, and deterministic continuation
+
+`ENGINE.exportJSON` writes report schema 2 plus `saveSchemaVersion:3` and the authoritative `state`. `_calendar` is omitted and rebuilt deterministically from the canonical clock. `ENGINE.importJSON` accepts a full campaign save, restores party/cadence/persona options, rebuilds the calendar, invokes fiscal and Court migration automatically, initializes delayed outcomes, and creates Big Cycle state if missing. A report-only legacy export without authoritative state is rejected honestly rather than pretending to be resumable.
+
+Full-state export/import tests compare continued simulation, not merely successful parsing. CSV exports contain dated snapshots; nightly outputs retain traces, HTML/Markdown reports, metadata, and a calibration ledger.
+
+## K. Verification and calibration status
+
+Current targeted checks include 90 real-browser offline interactions, 27 permanent industrial-dynamics diagnostics, 102 campaign/snapback cadence checks, 32 fiscal sections, 44 Court assertions, 52 election assertions, 16 rival-isolation assertions, and 38 theme checks, plus the main, macro/cadence, integration, support, candidate, media/outcome, nightly-rule, weekly-event, and four-gate validation suites. Browser checks use actual UI controls under `file://`; fixtures only make branches reachable. They also check render purity, mobile/desktop overflow, keyboard-accessible education dialogs, visible curated source links, computed dark surfaces, zero browser errors, and zero external requests. Separate cold desktop and 390px mobile education captures pass with readable title contrast and no page-width overflow.
+
+A dedicated full-campaign test plays 1,148 weekly periods from 2008 into 2030 in approximately 1.3 seconds. It verifies two automatic reports spanning 2008–2015 and 2016–2029, contiguous turn intervals, exactly era-scoped election/midterm records, exact protected-state and calendar preservation at both transitions, integer institutions, finite macro state, 7,395 retained news entries including the first, and deterministic three-period continuation after a roughly 14 MB save/import round trip. The separate weekly-event run covers 1,145 turns with 1,143 generated events, 37 historical events, all 50 states, and 1,180 event-log entries.
+
+The scoped social candidate and its production merge were independently accepted. The combined social-plus-exogenous laboratory was independently accepted for **limited diagnostics only**: all 17 structural checks pass, but its 2023–2024 GDP MAE is 310.3 versus 236.9 for control. That candidate is not merged into production. Historical observations through 2024 have been inspected, so replay comparisons are evaluated-local calibration rather than pristine holdout validation; the replay epidemic driver is reduced-form fitting, not independent causal identification.
+
+The final 2026-12-02 nightly batch ran 150 games in approximately 12.4 seconds. Its tally is RULE B ×3 and RULE C ×150, with no RULE E–J flags. RULE B identifies three Freedom Dividend single-Act `|ΔS|>8` windows for evidence review. RULE C identifies debt/GDP growth beyond the warning threshold; no-op baselines also spiral, so this is an engine/scenario calibration issue rather than solely a persona artifact. Structural rule passes must not be described as calibration-clean results.
+
+Open limitations include synthetic state baselines, stylized candidate/third-party behavior, no mod-pack `delayedFx`, no completed full WCAG AA contrast audit, unresolved fiscal/elasticity calibration, and deferred backend multiplayer.
+
+---
+
+# Historical reference (v0.4 and earlier)
 
 > **v0.4 additions:** (1) scenario system — `window.SCENARIOS` (GFC 2008 classic /
 > The Realignment 2016 dual-track), scenario clock (`clockYearOf`, `turnToYear`, era-based
@@ -89,6 +333,8 @@ gdp_nominal  = gdp_level · priceIndex
 Okun's classic coefficient is ≈ −0.5; we use −0.4 for the post-1990 weakening
 (Ball, Leigh & Loungani, IMF 2013). The GFC adds direct quarterly unemployment shocks
 (+0.2…+0.9 pp, turns 1–8) for labor-market scarring/hysteresis that pure Okun misses.
+> **Superseded historical equation:** current production uses §C annual compounding.
+
 Median income: `growth_qtr = (growth − 0.5)/4 + workersBonus/4`, where workersBonus
 comes from Welfare/Education/Freedom-Dividend transfers — the "shared prosperity" channel.
 
@@ -163,6 +409,7 @@ flat-to-down 2008–2017 PIT actuals (HUD AHAR) to keep the lever meaningful.
 
 **Overdose deaths (CDC/NCHS-anchored)**
 ```
+# SUPERSEDED — current production uses the elapsed-time ODE in §C
 base drift: +2 %/qtr (2008–2012), +3.5 %/qtr (2013–2015 fentanyl ramp), +2 %/qtr (2016+)
 Legal+Taxed: −3 %/qtr; Decriminalized: −0.8 %/qtr; treatment (Healthcare ≥ public): −1.5 %/qtr
 v0.3 fix (A4): cumulative reduction vs the enactment level is CAPPED per policy —
@@ -279,6 +526,8 @@ Act reactions (`NEWS.actReacts[policyId]`) fire on enactment. Items rotate (4s i
 pause on hover); the Report tab keeps the full scrollable log.
 
 ## 9. Lag & ledger mechanics
+
+> **Superseded historical timing:** current production advances by `qs/lag`; only overdose and worker-income channels use exact period-average ramps (§C).
 
 Each act change sets `ramp = 0`; every non-stalled turn `ramp += 1/lag` until 1.
 v0.3 fix (A7) lag floors: education 8, housing zoning reform 8 (permits → construction),

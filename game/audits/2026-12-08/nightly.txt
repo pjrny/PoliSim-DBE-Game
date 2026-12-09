@@ -1,0 +1,7 @@
+nightly 2026-12-08: 150 runs (10 seeds × 5 personas × 3 scenarios) in 46542ms
+  traces.json sha256[0:16] = ccd7956fa36a5457 · 11134 KB
+  calibration flags: 151 (150 RULE C + 1 RULE B; see summary.md for the ordered tally)
+  wrote reports\2026-12-08/{traces.json,report.html,report-committed.html,summary.md,meta.json} + index.html + ledger
+
+Observed process wall time: 47.902 seconds. Exit code: 0.
+Log note: the repetitive ordered console flag list is summarized above; the complete ordered tally and per-run evidence are preserved in summary.md and calibration-ledger.jsonl.

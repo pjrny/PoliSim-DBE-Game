@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PoliSim-DBE — Big Cycle Governance Simulator</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23292524'/%3E%3Cpath d='M12 50h40v5H12zm5-22h30v5H17zm3-12h24v5H20zm-5-5 17-8 17 8v3H15zm4 8h4v14h-4zm12 0h4v14h-4zm12 0h4v14h-4z' fill='%23fbbf24'/%3E%3C/svg%3E">
 <!-- v0.6: all libraries vendored locally — the game is fully self-contained and
      works offline / on any browser, including accelerated mobile modes where CDNs
      are blocked (that was the "fails to load everywhere" bug). -->
@@ -21,7 +22,73 @@
     }
   });
 </script>
+<script>
+  /* E21 theme boot: apply stored/system theme before first paint.
+     Runs synchronously in <head>; safe under file:// and privacy mode. */
+  (function () {
+    var html = document.documentElement;
+    var body = document.body;
+    function storage() {
+      try { if (window.localStorage) return window.localStorage; } catch (e) {}
+      try { if (typeof localStorage !== 'undefined' && localStorage) return localStorage; } catch (e) {}
+      return null;
+    }
+    var ls = storage();
+    var theme = null;
+    // 1) try per-profile stored theme
+    try {
+      if (ls) {
+        var profiles = JSON.parse(ls.getItem('polisim_profiles') || '{}');
+        var current = ls.getItem('polisim_current_profile');
+        if (current && profiles[current] && profiles[current].settings) {
+          theme = profiles[current].settings.theme;
+        }
+      }
+    } catch (e) {}
+    // 2) guest fallback
+    if (!theme) {
+      try { if (ls) theme = ls.getItem('polisim_guest_theme'); } catch (e) {}
+    }
+    theme = theme || 'system';
+    if (theme === 'system') {
+      try {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          html.setAttribute('data-theme', 'dark');
+        } else {
+          html.removeAttribute('data-theme');
+        }
+      } catch (e) { html.removeAttribute('data-theme'); }
+    } else {
+      html.setAttribute('data-theme', theme);
+    }
+    // 3) reduced-motion early (before body exists we queue; after DOM ready we set class)
+    var motionReduced = false;
+    try {
+      if (ls) {
+        var profiles2 = JSON.parse(ls.getItem('polisim_profiles') || '{}');
+        var current2 = ls.getItem('polisim_current_profile');
+        if (current2 && profiles2[current2] && profiles2[current2].settings) {
+          motionReduced = !!profiles2[current2].settings.reduceMotion;
+        }
+      }
+    } catch (e) {}
+    if (!motionReduced) {
+      try {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          motionReduced = true;
+        }
+      } catch (e) {}
+    }
+    if (motionReduced) {
+      if (body) body.classList.add('reduce-motion');
+      else document.addEventListener('DOMContentLoaded', function () {
+        if (document.body) document.body.classList.add('reduce-motion');
+      });
+    }
+  })();
+</script>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/vnext_ui.css">
 </head>
 <body class="bg-stone-100 text-stone-800 min-h-screen flex flex-col">
 
@@ -43,6 +110,8 @@
       <span id="hd-scenario" class="badge bg-stone-600 hidden"></span>
     </div>
     <div class="hd-actions ml-auto flex items-center gap-2">
+      <!-- vNext: theme toggle -->
+      <button id="btn-theme" type="button" class="btn-ghost !text-[11px] !py-1 !px-2" title="Cycle theme: dark, light, system" aria-label="Cycle theme (dark, light, system)">🌓</button>
       <!-- v0.6 (WS-B): profile bar mount point — rendered by js/profiles.js -->
       <span id="profile-slot"></span>
       <!-- WS-D: the pending-event badge is its own button (not nested in Next Quarter),
@@ -57,7 +126,7 @@
     <div class="max-w-7xl mx-auto px-4 flex gap-1 text-sm" id="tabs">
       <button data-tab="dashboard" class="tab-btn tab-active"><span class="tab-full">Dashboard</span><span class="tab-short">Dash</span></button>
       <button data-tab="acts" class="tab-btn"><span class="tab-full">Acts</span><span class="tab-short">Acts</span></button>
-      <button data-tab="budget" class="tab-btn"><span class="tab-full">Budget</span><span class="tab-short">Budget</span></button>
+      <button data-tab="budget" class="tab-btn"><span class="tab-full">Budget &amp; Tax</span><span class="tab-short">Budget</span></button>
       <button data-tab="network" class="tab-btn"><span class="tab-full">Network &amp; Compass</span><span class="tab-short">Network</span></button>
       <button data-tab="party" class="tab-btn"><span class="tab-full">Party</span><span class="tab-short">Party</span></button>
       <button data-tab="report" class="tab-btn"><span class="tab-full">Report</span><span class="tab-short">Report</span></button>
@@ -81,15 +150,30 @@
     </div>
   </div>
 
+  <!-- voter-bloc education modal; intentionally independent of the game-over overlay -->
+  <div id="bloc-modal" class="hidden fixed inset-0 z-50 bg-stone-900/70 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="bloc-modal-title">
+    <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6">
+      <div class="flex items-start justify-between gap-4 mb-3">
+        <div>
+          <h2 id="bloc-modal-title" class="text-xl font-bold">Voter bloc</h2>
+          <p id="bloc-modal-weight" class="text-xs text-amber-700 font-semibold mt-1"></p>
+        </div>
+        <button id="bloc-modal-close" class="btn-ghost border border-stone-300" aria-label="Close voter information">Close</button>
+      </div>
+      <div id="bloc-modal-body" class="text-sm text-stone-700 space-y-3"></div>
+    </div>
+  </div>
+
   <!-- glossary modal -->
-  <div id="tip-modal" class="hidden fixed inset-0 z-50 bg-stone-900/60 flex items-center justify-center p-4">
+  <div id="tip-modal" class="hidden fixed inset-0 z-50 bg-stone-900/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="tip-title">
     <div class="bg-white rounded-xl shadow-2xl max-w-md w-full p-6">
       <div class="flex items-start justify-between mb-2">
-        <h2 id="tip-title" class="text-lg font-bold">…</h2>
-        <button id="tip-close" class="text-stone-400 hover:text-stone-700 text-lg leading-none">✕</button>
+        <h2 id="tip-title" class="text-lg font-bold text-stone-800">…</h2>
+        <button id="tip-close" class="text-stone-400 hover:text-stone-700 text-lg leading-none" aria-label="Close education popup">✕</button>
       </div>
       <div id="tip-slide-label" class="text-[11px] uppercase tracking-wide text-amber-700 font-semibold mb-1"></div>
       <p id="tip-body" class="text-sm text-stone-600 min-h-[4.5rem]"></p>
+      <div id="tip-sources" class="hidden mt-3 text-[11px] leading-5" aria-label="Sources and context"></div>
       <div class="flex items-center justify-between mt-4">
         <button id="tip-prev" class="btn-ghost border border-stone-300 !px-3 !py-1 text-xs">← Prev</button>
         <div id="tip-dots" class="flex gap-1.5"></div>
@@ -132,11 +216,13 @@
       <p id="event-context" class="text-[13px] text-stone-600 leading-snug mb-2"></p>
       <div id="event-blocs" class="flex flex-wrap gap-1 mb-3"></div>
       <div id="event-options" class="border border-stone-200 rounded-lg divide-y divide-stone-200 mb-3"></div>
-      <p class="text-[11px] text-stone-500 mb-3">⏳ Respond before next quarter — silence costs you with the people watching this.</p>
+      <p id="event-response-note" class="text-[11px] text-stone-500 mb-3">⏳ Respond before the next turn — silence costs you with the people watching this.</p>
       <div class="flex items-center justify-between">
         <button id="event-later" class="btn-ghost border border-stone-300 text-xs">Respond later</button>
         <span id="event-queue" class="text-[11px] text-stone-400"></span>
       </div>
+      <div id="event-provenance" class="hidden mt-3 pt-3 border-t border-stone-200 text-[11px] font-semibold"></div>
+      <div id="event-sources" class="hidden mt-2 text-[11px] text-stone-500"></div>
       <div id="event-actual" class="hidden mt-3 pt-3 border-t border-stone-200 text-[11px] text-stone-500 italic"></div>
     </div>
   </div>
@@ -173,9 +259,9 @@
         <div id="studio-templates" class="grid md:grid-cols-2 gap-2 mb-3"></div>
         <h3 class="card-title-sm mb-2">…or start from an existing Act</h3>
         <div class="border border-stone-200 rounded-lg p-2.5 bg-stone-50">
-          <label class="text-[11px] font-semibold text-stone-500" for="studio-actpick">Start from an existing Act — the 16 researched built-ins, as calibratable templates</label>
+          <label class="text-[11px] font-semibold text-stone-500" for="studio-actpick">Start from an existing Act — every built-in Act is available as a calibratable template</label>
           <select id="studio-actpick" class="w-full text-xs border border-stone-300 rounded px-2 py-1.5 bg-white mt-1">
-            <option value="">— pick a built-in Act to use as your template… —</option>
+            <option value="">— pick any built-in Act to use as your template… —</option>
           </select>
           <details id="studio-actev-wrap" class="hidden mt-1.5">
             <summary class="text-[11px] font-semibold text-teal-700 cursor-pointer">📖 Read the Evidence</summary>
@@ -184,6 +270,12 @@
           <div class="flex justify-end mt-2">
             <button id="studio-actuse" class="btn-ghost border border-teal-600 !text-teal-700 !text-xs hidden">Use this Act as my template →</button>
           </div>
+        </div>
+        <!-- vNext: JSON mod packs (Democracy 4-style content packs, validated by the same rules as Act Studio) -->
+        <div class="border border-stone-200 rounded-lg p-2.5 bg-stone-50 mt-3">
+          <label class="text-[11px] font-semibold text-stone-500" for="mod-pack-file">…or load a mod pack (JSON) — a whole content pack of Acts with evidence labels &amp; compass deltas, validated by the same caps as the Act Studio</label>
+          <input type="file" id="mod-pack-file" accept=".json" class="w-full text-xs mt-1">
+          <p id="mod-pack-status" class="text-[11px] text-stone-500 mt-1">No pack loaded. See <code>mods/example-pack.json</code> for the schema.</p>
         </div>
       </div>
 
@@ -297,6 +389,13 @@
       <p class="text-[11px] text-stone-400 mb-3">Eight heavy Acts researched from primary sources (SSA, CMS, USDA, EPA, DOL, OMB): what each did to the budget, the metrics and the determinants — and who screams if it is stripped away. ✂ Repeal is <b>permanent</b>: the federal lines shrink, removal effects unwind over 4 quarters, and states/cities pick up part of the function.</p>
       <div id="act-timelines" class="space-y-2"></div>
     </div>
+    <!-- vNext: Personal Liberty & Regulated Vice Markets Act -->
+    <div class="card mt-5" id="vice-card">
+      <h2 class="card-title">Personal Liberty &amp; Regulated Vice Markets <span class="text-[10px] font-normal text-stone-400">(four modules, evidence-tiered)</span></h2>
+      <p class="text-[11px] text-stone-400 mb-3">Each vice module carries an evidence label: sourced historical, evaluated policy, authored gameplay, or modeled assumption. Portugal = decriminalization evidence only. Rhode Island = local sex-work experiment only. Gambling includes a mandatory financial-harm channel.</p>
+      <div id="vice-modules" class="grid md:grid-cols-2 gap-3"></div>
+      <div id="vice-evidence-panel" class="mt-3 hidden"></div>
+    </div>
   </section>
 
   <!-- ===================== BUDGET ===================== -->
@@ -308,11 +407,8 @@
         <div id="uncovered-banner" class="hidden mb-3 p-2.5 rounded-lg bg-amber-50 border border-amber-300 text-amber-900 text-[12px]"></div>
         <div id="budget-rows" class="space-y-1.5"></div>
         <div class="mt-4 pt-3 border-t border-stone-200">
-          <h3 class="card-title-sm">Add a new federal sector <span class="text-stone-400 font-normal">(one-time 8 PC)</span></h3>
-          <div class="sector-add-row flex gap-2 items-center">
-            <select id="sector-select" class="text-xs border border-stone-300 rounded px-2 py-1.5 bg-stone-50 flex-1"></select>
-            <button id="sector-add" class="btn-primary !text-xs">Add sector</button>
-          </div>
+          <h3 class="card-title-sm">New programs are enacted as Acts</h3>
+          <p class="text-[11px] text-stone-400">Green energy, universal pre-K, mental-health expansion, and rural broadband now use the Acts tab: upfront PC, upkeep, implementation lag, voter effects, metric effects, and budget consolidation. They no longer bypass those rules through an “add sector” control.</p>
         </div>
       </div>
       <div class="space-y-5">
@@ -322,7 +418,7 @@
         </div>
         <div class="card">
           <h3 class="card-title-sm">How this works</h3>
-          <p class="text-xs text-stone-500">Category outlays scale with their multiplier (baseline ≈ 20.5% of GDP in total). Deviations carry real effects: more Income Security lifts demand and cuts homelessness; cutting Medicaid raises overdoses. Receipts come from your tax Acts (VAT, tariffs with Laffer saturation, church tax, LVT…). Interest grows automatically with debt × the effective rate.</p>
+          <p class="text-xs text-stone-500">Category outlays scale with their multiplier (baseline ≈ 20.5% of GDP in total). Deviations carry real effects: more Income Security lifts demand and cuts homelessness; cutting Medicaid raises overdoses. Receipts reconcile the editable federal tax instruments to the 17.5%-of-GDP baseline, then add tariffs and other Act revenue. At 100%, the Tax Reform Act replaces the other federal tax instruments with VAT; linked benefit outlays do not disappear. Interest grows automatically with debt × the effective rate.</p>
         </div>
       </div>
     </div>
@@ -398,7 +494,7 @@
         <div class="card">
           <h2 class="card-title">Voter Groups <span id="el-poll" class="float-right text-teal-800"></span></h2>
           <div id="voter-table" class="space-y-2"></div>
-          <p class="text-[11px] text-stone-400 mt-3">Win threshold: weighted approval ≥ 50%. Elections follow the scenario calendar (−5 midterm penalty for holding the White House). In the GFC scenario, losing the presidency ends the game; a new party in The Realignment simply keeps organizing.</p>
+          <p class="text-[11px] text-stone-400 mt-3">Presidential outcomes follow Electoral College authority (270 EV to win), not a simple national-approval threshold. Elections follow the statutory calendar. Losing the presidency opens playable opposition while preserving party institutions, Acts, funds, metrics, and campaign history; a later victory returns the same party to power.</p>
           <div id="election-history" class="mt-3 text-xs"></div>
         </div>
       </div>
@@ -443,8 +539,24 @@
     <p id="report-profile-note" class="hidden text-[11px] text-stone-400 mb-2"></p>
     <div class="flex flex-wrap gap-2 mb-4">
       <button id="dl-csv" class="btn-primary">⬇ Download CSV (turn history)</button>
-      <button id="dl-json" class="btn-primary">⬇ Download JSON (full log)</button>
+      <button id="dl-json" class="btn-primary">⬇ Download full campaign save</button>
+      <button id="load-json" class="btn-ghost border border-stone-300" type="button">⇧ Load campaign save</button>
+      <input id="load-json-file" type="file" accept=".json,application/json" class="hidden" aria-label="Choose a PoliSim campaign save">
+      <button id="dl-share-svg" class="btn-primary">⬇ Share SVG</button>
+      <button id="dl-share-png" class="btn-primary">⬇ Share PNG</button>
     </div>
+    <section id="research-resources" class="card mb-5" aria-labelledby="research-resources-title">
+      <h2 id="research-resources-title" class="card-title">Research, Formal Methods &amp; Next Version</h2>
+      <p class="text-xs text-stone-500 mb-3">Source-bound documents for inspecting the simulation’s methods and limits. The archived v0.8.2 manuscript is a methods-review draft, not peer reviewed or a validated forecasting claim.</p>
+      <ul class="space-y-3 text-sm">
+        <li><a class="text-teal-700 underline font-semibold" href="research/papers/2026-12-08/PoliSim-DBE-research-draft.pdf" download>↓ Research paper — PDF</a><p class="text-xs text-stone-500 mt-0.5">Methods, equations, 150-run diagnostics, replay results, and limitations; archived v0.8.2 evidence.</p></li>
+        <li><a class="text-teal-700 underline font-semibold" href="research/papers/2026-12-08/PoliSim-DBE-research-draft.md" download>↓ Research paper — Markdown</a><p class="text-xs text-stone-500 mt-0.5">Editable manuscript with citations and direct source paths.</p></li>
+        <li><a class="text-teal-700 underline font-semibold" href="formal/PROOF_ROADMAP.md" target="_blank" rel="noopener">→ Lean proof roadmap</a><p class="text-xs text-stone-500 mt-0.5">Exact accounting invariants, verification status, and the separate JavaScript-conformance work still required.</p></li>
+        <li><a class="text-teal-700 underline font-semibold" href="NEXT_VERSION_ROADMAP.md" target="_blank" rel="noopener">→ Next-version feature roadmap</a><p class="text-xs text-stone-500 mt-0.5">Accounting, sourced state data, untouched holdouts, accessibility, modding, and later backend options.</p></li>
+        <li><a class="text-teal-700 underline font-semibold" href="audits/PoliSim-DBE-v0.8.3-release-audit.md" target="_blank" rel="noopener">→ v0.8.3 release audit</a><p class="text-xs text-stone-500 mt-0.5">Repairs, observed test evidence, source identity, and unresolved empirical calibration gates.</p></li>
+        <li><a class="text-teal-700 underline font-semibold" href="observatory/index.html" target="_blank" rel="noopener">→ Research Observatory</a><p class="text-xs text-stone-500 mt-0.5">Review candidate evidence, replay diagnostics, and research status without auto-approving sources.</p></li>
+      </ul>
+    </section>
     <div class="card mb-5">
       <h2 class="card-title">Determinants — Game Start vs Now</h2>
       <div class="overflow-x-auto">
@@ -496,9 +608,24 @@
   </div>
 </div>
 
+<!-- vNext: Live Feed dock (bottom-right) -->
+<div id="live-feed-dock" class="hidden">
+  <div id="live-feed-panel" role="log" aria-live="polite" aria-label="Live news feed">
+    <div id="live-feed-header">
+      <span>Live Feed</span>
+      <button id="feed-pause" class="btn-ghost !text-[10px] !py-0.5 !px-2" aria-pressed="false">Pause</button>
+      <button id="feed-clear" class="btn-ghost !text-[10px] !py-0.5 !px-2">Clear</button>
+    </div>
+    <div id="live-feed-items"></div>
+  </div>
+  <button id="live-feed-chip" type="button" aria-expanded="false" aria-controls="live-feed-panel">
+    Feed <span class="badge-count" id="feed-badge">0</span>
+  </button>
+</div>
+
 <footer class="bg-stone-200 border-t border-stone-300">
   <div class="max-w-7xl mx-auto px-4 py-3 text-[11px] text-stone-500 leading-relaxed">
-    <b>PoliSim-DBE v0.4</b> · Act categories · budget sub-departments · The Realignment (2016) dual-track scenario · Act-effect research layer · Educational simulation — stylized model, not a forecast.
+    <b>PoliSim-DBE vNext (v0.8)</b> · canonical time kernel (weekly/monthly/quarterly) · cadence-invariant macro (labor-market process, nominal debt identity, no hard clamps) · 18-determinant Big Cycle · continuous campaign 2008→2030 · 50-state layer + Electoral College · 16 legacy USA Acts with stock-decay repeal · 8-axis political compass (Filteries-style gates) + sector-ownership matrix · delayed outcomes + attribution · five-account finance (Treasury/SWF/Super PAC/campaign/influence) · Act Studio + JSON mod packs · evidence labels: Historical / Evaluated / Authored / Scenario fiction · Educational simulation — stylized model, not a forecast.
     Data: FRED via igo_open_data (pulled 2026-09-19; GDPC1, GDP, UNRATE, GFDEGDQ188S, PAYEMS, MEHOINUSA672N, CPIAUCSL, FGRECPT/FGEXPND Q4 SAAR NIPA), HUD AHAR, CDC/NCHS NVSS, BJS, CBO, PWBM — full list & formulas in
     <a href="MATH_AND_LOGIC.md" class="text-teal-700 underline">MATH_AND_LOGIC.md</a> ·
     <a href="https://github.com/pjrny/PoliSim-DBE-Game" class="text-teal-700 underline" target="_blank" rel="noopener">github.com/pjrny/PoliSim-DBE-Game</a>
@@ -512,17 +639,47 @@
 <script src="js/data.js"></script>
 <script src="js/scenario_2016.js"></script>
 <script src="js/realworld_events.js"></script>
+<script src="js/weekly_events.js"></script>
 <script src="js/scenario_2030.js"></script>
 <script src="js/market_data.js"></script>
 <script src="js/act_studio.js"></script>
 <script src="js/event_queue.js"></script>
 <script src="js/world_powers.js"></script>
 <script src="js/devolution.js"></script>
+<!-- vNext fiscal/finance modules (R1: E4–E6, E13–E15) -->
+<script src="js/fiscal_data.js"></script>
+<script src="js/fiscal_engine.js"></script>
+<script src="js/tax_ui.js"></script>
+<!-- vNext campaign/states/institutions modules -->
+<script src="js/det_rand.js"></script>
+<script src="js/campaign_state.js"></script>
+<script src="js/opposition.js"></script>
+<script src="js/states.js"></script>
+<script src="js/electoral_college.js"></script>
+<script src="js/candidates.js"></script>
+<script src="js/supreme_court.js"></script>
+<script src="js/ai_rival.js"></script>
+<script src="js/legacy_acts.js"></script>
+<!-- vNext: media-outcomes stream modules -->
+<script src="js/delayed_outcomes.js"></script>
+<script src="js/attribution.js"></script>
+<script src="js/media_control.js"></script>
+<script src="js/vice_act.js"></script>
+<script src="js/compass_axes.js"></script>
+<script src="js/sector_matrix.js"></script>
+<script src="js/live_feed.js"></script>
+<script src="js/share_integration.js"></script>
+<script src="js/mod_loader.js"></script>
+<script src="js/time_kernel.js"></script>
+<script src="js/macro_v1.js"></script>
+<script src="js/big_cycle.js"></script>
 <script src="js/engine.js"></script>
 <script src="js/compass_data.js"></script>
 <script src="js/compass.js"></script>
 <script src="js/profiles.js"></script>
 <script src="js/modes.js"></script>
+<script src="js/education_sources.js"></script>
 <script src="js/ui.js"></script>
+<script src="js/vnext_ui.js"></script>
 </body>
 </html>

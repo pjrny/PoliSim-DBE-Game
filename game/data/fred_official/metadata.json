@@ -1,0 +1,151 @@
+{
+  "query_date": "2026-12-07",
+  "source": "FRED (Federal Reserve Economic Data)",
+  "tool": "igo_open_data plugin via agent-gw",
+  "tool_path": "/app/.agents/plugins/igo_open_data/scripts/igo_open_data_tool.py",
+  "documentation_ref": "/mnt/agents/output/data/igo_sources.md lines 112-151",
+  "realtime_end": "2026-12-06",
+  "series": {
+    "GDPC1": {
+      "description": "Real Gross Domestic Product",
+      "frequency": "quarterly (native)",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/GDPC1.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "415bd11f8edd25f667026b96e14ab01a4f987ee1139d87ed37322911977a89ea"
+    },
+    "GDP": {
+      "description": "Gross Domestic Product",
+      "frequency": "quarterly (native)",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/GDP.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "000bdacab4ff603a20ec709824d2104f0c14de28c52d91efc367df90b179bcdd"
+    },
+    "UNRATE": {
+      "description": "Unemployment Rate",
+      "frequency": "monthly -> quarterly via avg",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/UNRATE.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "390d89baf3044ba90480d52bfd684a23476646853b195f4655f526075b428334"
+    },
+    "CPIAUCSL": {
+      "description": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "frequency": "monthly -> quarterly via avg",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/CPIAUCSL.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "67f54f11c695f9ede1887a971686743576f5feaff68c2325f3e3b16409724042"
+    },
+    "FGRECPT": {
+      "description": "Federal Government Current Receipts",
+      "frequency": "quarterly (native)",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/FGRECPT.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "3afec4ae7c9e07b294c58ddd1dfc63cf0561b5b7908b61de61754da7440aff2b"
+    },
+    "FGEXPND": {
+      "description": "Federal Government: Current Expenditures",
+      "frequency": "quarterly (native)",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/FGEXPND.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "aa200b76417aca642f0e59d2a09a03e1f9f537d34e515035ac251ffc82921e40"
+    },
+    "GFDEGDQ188S": {
+      "description": "Federal Debt: Total Public Debt as Percent of Gross Domestic Product",
+      "frequency": "quarterly (native)",
+      "rows": 88,
+      "filepath": "/mnt/agents/output/game/data/fred_official/GFDEGDQ188S.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-10-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "8e7819876781fd43e9f27371ba792821c1fa0ddbdc78a3a4f331deb67dea7aaa"
+    },
+    "MEHOINUSA672N": {
+      "description": "Real Median Household Income in the United States",
+      "frequency": "annual (native)",
+      "rows": 22,
+      "filepath": "/mnt/agents/output/game/data/fred_official/MEHOINUSA672N.csv",
+      "requested_start": "2004-01-01",
+      "requested_end": "2025-12-31",
+      "first_observation": "2004-01-01",
+      "last_observation": "2025-01-01",
+      "returned_realtime_start_values": [
+        "2026-12-06"
+      ],
+      "returned_realtime_end_values": [
+        "2026-12-06"
+      ],
+      "sha256": "78a56f763ef62a36cc6d1d6039ace15a005e175901a72733cebf9b3e0ae92bb5"
+    }
+  },
+  "citation": "Federal Reserve Bank of St. Louis, FRED Database. Retrieved 2026-12-07 through the igo_open_data agent-gw plugin using latest-data queries; returned observation vintage fields are 2026-12-06.",
+  "retrieval_method": "FRED latest-data queries without explicit realtime_start/realtime_end parameters; vintage fields below are the values returned on every upstream observation.",
+  "realtime_start": "2026-12-06",
+  "vintage_note": "An explicit single-day 2026-12-06 real-time request returned HTTP 400 and is not the successful retrieval method. The successful latest-data responses themselves carry realtime_start=realtime_end=2026-12-06.",
+  "calibration_disclosure": "Annual comparison errors through 2024 were inspected during discovery; these observations are not pristine holdouts."
+}

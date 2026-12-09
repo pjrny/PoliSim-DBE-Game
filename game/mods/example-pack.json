@@ -1,0 +1,47 @@
+{
+  "name": "Example Pack — UBI & Democracy Dollars",
+  "version": "1.0",
+  "author": "PoliSim-DBE vNext sample",
+  "evidence": "Evaluated—local/analogous",
+  "policies": [
+    {
+      "id": "custom_freedom_dividend",
+      "name": "Freedom Dividend Act",
+      "kind": "select",
+      "cat": "welfare",
+      "def": "off",
+      "lag": 4,
+      "desc": "A universal basic income of $1,000/month for every adult citizen, funded by a 10% VAT. Inspired by Andrew Yang's 2020 platform; the Alaska Permanent Fund dividend and cash-transfer studies (e.g., Stockton SEED) are the closest evaluated analogues — macro coefficients here are Authored calibration, not findings.",
+      "cost": "Adds ~2.5% of GDP to outlays at full ramp; the paired VAT recovers part of it. Treat net cost as a modeling assumption.",
+      "expected": "Primary: demand +0.2 pp (multiplier-weighted transfers), homelessness floor via income support, overdose trajectory softened slightly. Secondary: workforce participation mixed in the transfer literature. Lag 4 turns.",
+      "options": [
+        { "id": "off", "label": "Not enacted", "pc": 0, "fx": {}, "groups": {} },
+        { "id": "pilot", "label": "Pilot ($500/mo, 3 years)", "pc": 12, "upkeep": { "perTurn": 2, "turns": 8 }, "fx": { "demand": 0.1, "homelessPct": -0.2 }, "groups": { "workers": 2, "youth": 3, "capitalists": -1, "religious": 1 } },
+        { "id": "full", "label": "Full dividend ($1,000/mo + 10% VAT)", "pc": 22, "upkeep": { "perTurn": 4, "turns": 10 }, "fx": { "demand": 0.2, "homelessPct": -0.6, "odPct": -0.3, "revAdd": 0.8 }, "groups": { "workers": 4, "youth": 5, "capitalists": -2, "technocrats": 1, "religious": 0 } }
+      ]
+    },
+    {
+      "id": "custom_democracy_dollars",
+      "name": "Democracy Dollars Act",
+      "kind": "select",
+      "cat": "democracy",
+      "def": "off",
+      "lag": 2,
+      "desc": "Every voter receives $100/year of campaign vouchers (Yang's 'Democracy Dollars'), diluting large-donor influence. Seattle's Democracy Voucher Program (2017) is the closest evaluated analogue; take-up and dilution coefficients are Authored calibration.",
+      "cost": "~0.03% of GDP in voucher outlays; revenue-neutral framing in the source platform.",
+      "expected": "Primary: innovation + modestly (voucher civic-tech admin), secondary: capitalists -, youth +. Lag 2 turns.",
+      "options": [
+        { "id": "off", "label": "Not enacted", "pc": 0, "fx": {}, "groups": {} },
+        { "id": "on", "label": "Enact $100/voter vouchers", "pc": 10, "upkeep": { "perTurn": 1, "turns": 6 }, "fx": { "det": { "innovation": 0.1 } }, "groups": { "youth": 4, "capitalists": -3, "technocrats": 2, "religious": 0, "workers": 1, "immigrants": 1 } }
+      ]
+    }
+  ],
+  "axisDeltas": {
+    "custom_freedom_dividend": { "welfare": -4, "econ": -1, "reform": -2 },
+    "custom_democracy_dollars": { "auth": -2, "reform": -3, "seclib": 2 }
+  },
+  "evidenceByAct": {
+    "custom_freedom_dividend": "Evaluated—local/analogous",
+    "custom_democracy_dollars": "Evaluated—local/analogous"
+  }
+}

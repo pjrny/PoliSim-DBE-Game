@@ -1,0 +1,788 @@
+{
+  "meta": {
+    "source": "replay_historical_decisions.json",
+    "generatedDate": "2026-12-07T04:06:37.162Z",
+    "cadence": "quarterly",
+    "calibrationDisclosure": "Annual observations through 2024 were inspected during discovery; corrected GFC growth, early cyclical receipts, social equations and the replay-only overdose driver are calibration targets or fitted reduced-form components, so there is no pristine holdout through 2024 and internal determinism is not empirical accuracy.",
+    "normalizationNote": "Per-metric per-era scores; never aggregated across incompatible units. comparable=false metrics are diagnostic-only and excluded from promotion judgment. Social metrics referenceClass=authored_bundled_reference (not independent ground truth).",
+    "paths": {
+      "accuracyJson": "/mnt/agents/output/research-observatory/reports/2026-12-07/accuracy.json",
+      "counterfactualsJson": "/mnt/agents/output/research-observatory/reports/2026-12-07/counterfactuals.json",
+      "counterfactualsTrajectoriesJson": "/mnt/agents/output/research-observatory/reports/2026-12-07/counterfactuals_trajectories.json",
+      "accuracyMd": "/mnt/agents/output/research-observatory/reports/2026-12-07/accuracy.md",
+      "promotionGateTestsJson": "/mnt/agents/output/research-observatory/reports/2026-12-07/promotion_gate_tests.json"
+    }
+  },
+  "perEra": {
+    "control": {
+      "fred": {
+        "2008-2016": {
+          "gdp_level": {
+            "mae": 149.24330254161558,
+            "rmse": 187.00875578670255,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "gdp_nominal": {
+            "mae": 175.9992547403397,
+            "rmse": 229.62696742324823,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "unemployment": {
+            "mae": 1.2893129681032773,
+            "rmse": 1.5063016217732084,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "debt_gdp": {
+            "mae": 13.895805349893818,
+            "rmse": 14.887853139248822,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "inflation": {
+            "mae": 0.7694197050148525,
+            "rmse": 0.9296568456032591,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "med_income": {
+            "mae": 2924.1520432881694,
+            "rmse": 3548.5517896194233,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$"
+          },
+          "revenue_bn": {
+            "mae": 119.154253217998,
+            "rmse": 150.14406217901487,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "outlays_bn": {
+            "mae": 200.07042764114306,
+            "rmse": 266.88942913694177,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          }
+        },
+        "2017-2024": {
+          "gdp_level": {
+            "mae": 216.36162634446464,
+            "rmse": 273.4167321417219,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "gdp_nominal": {
+            "mae": 1232.2042157265773,
+            "rmse": 1557.759517224559,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "unemployment": {
+            "mae": 1.7092152947262291,
+            "rmse": 1.7377700975265284,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "debt_gdp": {
+            "mae": 20.722772044140598,
+            "rmse": 21.52791338613176,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "inflation": {
+            "mae": 1.7195205586029527,
+            "rmse": 2.617043114213285,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "med_income": {
+            "mae": 3163.605227294209,
+            "rmse": 3642.2369114484477,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$"
+          },
+          "revenue_bn": {
+            "mae": 322.68413955606,
+            "rmse": 431.3677330898282,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "outlays_bn": {
+            "mae": 501.05963264406705,
+            "rmse": 557.0345876468547,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          }
+        }
+      },
+      "social": {
+        "2008-2016": {
+          "homelessness": {
+            "mae": 20.85153995038498,
+            "rmse": 23.561412399247285,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "k"
+          },
+          "overdoses": {
+            "mae": 1896.0559376519684,
+            "rmse": 2301.7283229338227,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "annual"
+          },
+          "incarcerated": {
+            "mae": 0.014657453986796002,
+            "rmse": 0.01738072413315091,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "millions"
+          },
+          "med_income": {
+            "mae": 2924.1520432881694,
+            "rmse": 3548.5517896194233,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "$"
+          }
+        },
+        "2017-2024": {
+          "homelessness": {
+            "mae": 46.345419067441455,
+            "rmse": 79.51174986677438,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "k"
+          },
+          "overdoses": {
+            "mae": 5865.2963817471755,
+            "rmse": 6629.185374385406,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "annual"
+          },
+          "incarcerated": {
+            "mae": 0.11057263949073054,
+            "rmse": 0.14759464228613423,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "millions"
+          },
+          "med_income": {
+            "mae": 3163.605227294209,
+            "rmse": 3642.2369114484477,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "$"
+          }
+        }
+      },
+      "determinants": {
+        "2008-2016": {
+          "education": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "innovation": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "competitiveness": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "military": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "trade": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "output": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "fincenter": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "reserve_fx": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          }
+        },
+        "2017-2024": {
+          "education": {
+            "mae": 3.875,
+            "rmse": 4.911720676097125,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "innovation": {
+            "mae": 4.150521571284809,
+            "rmse": 4.219529792489625,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "competitiveness": {
+            "mae": 12.674739214357572,
+            "rmse": 12.777661460712693,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "military": {
+            "mae": 3.875,
+            "rmse": 3.952847075210474,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "trade": {
+            "mae": 1.375,
+            "rmse": 1.9685019685029528,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "output": {
+            "mae": 24.888991528845068,
+            "rmse": 25.105840118228265,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "fincenter": {
+            "mae": 3.95510431425706,
+            "rmse": 4.0417615691892825,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "reserve_fx": {
+            "mae": 16.520026078564396,
+            "rmse": 16.644244422645542,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          }
+        }
+      }
+    },
+    "bounded": {
+      "fred": {
+        "2008-2016": {
+          "gdp_level": {
+            "mae": 149.24330254161558,
+            "rmse": 187.00875578670255,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "gdp_nominal": {
+            "mae": 175.9992547403397,
+            "rmse": 229.62696742324823,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "unemployment": {
+            "mae": 1.2893129681032773,
+            "rmse": 1.5063016217732084,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "debt_gdp": {
+            "mae": 13.895805349893818,
+            "rmse": 14.887853139248822,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "inflation": {
+            "mae": 0.7694197050148525,
+            "rmse": 0.9296568456032591,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "med_income": {
+            "mae": 2924.1520432881694,
+            "rmse": 3548.5517896194233,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$"
+          },
+          "revenue_bn": {
+            "mae": 119.154253217998,
+            "rmse": 150.14406217901487,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "outlays_bn": {
+            "mae": 200.07042764114306,
+            "rmse": 266.88942913694177,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          }
+        },
+        "2017-2024": {
+          "gdp_level": {
+            "mae": 210.71385667318282,
+            "rmse": 264.8632090946514,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "gdp_nominal": {
+            "mae": 1220.794403088145,
+            "rmse": 1538.9820920680365,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "unemployment": {
+            "mae": 1.6979903765410116,
+            "rmse": 1.72578757881932,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "debt_gdp": {
+            "mae": 20.589846789071963,
+            "rmse": 21.401363355954786,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "inflation": {
+            "mae": 1.7155315412028298,
+            "rmse": 2.6135025486897265,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "percentage_points"
+          },
+          "med_income": {
+            "mae": 3148.409092165737,
+            "rmse": 3628.2627906280914,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$"
+          },
+          "revenue_bn": {
+            "mae": 318.6550430242273,
+            "rmse": 425.8445678057444,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          },
+          "outlays_bn": {
+            "mae": 470.63808671217157,
+            "rmse": 521.0396765634277,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": true,
+            "referenceClass": "official_fred",
+            "unit": "$bn"
+          }
+        }
+      },
+      "social": {
+        "2008-2016": {
+          "homelessness": {
+            "mae": 20.85153995038498,
+            "rmse": 23.561412399247285,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "k"
+          },
+          "overdoses": {
+            "mae": 1896.0559376519684,
+            "rmse": 2301.7283229338227,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "annual"
+          },
+          "incarcerated": {
+            "mae": 0.014657453986796002,
+            "rmse": 0.01738072413315091,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "millions"
+          },
+          "med_income": {
+            "mae": 2924.1520432881694,
+            "rmse": 3548.5517896194233,
+            "n": 9,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "$"
+          }
+        },
+        "2017-2024": {
+          "homelessness": {
+            "mae": 46.407643515431374,
+            "rmse": 79.60930237193018,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "k"
+          },
+          "overdoses": {
+            "mae": 5865.2963817471755,
+            "rmse": 6629.185374385406,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "annual"
+          },
+          "incarcerated": {
+            "mae": 0.11057263949073054,
+            "rmse": 0.14759464228613423,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "millions"
+          },
+          "med_income": {
+            "mae": 3148.409092165737,
+            "rmse": 3628.2627906280914,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_bundled_reference",
+            "unit": "$"
+          }
+        }
+      },
+      "determinants": {
+        "2008-2016": {
+          "education": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "innovation": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "competitiveness": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "military": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "trade": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "output": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "fincenter": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "reserve_fx": {
+            "mae": null,
+            "rmse": null,
+            "n": 0,
+            "observedCells": 9,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          }
+        },
+        "2017-2024": {
+          "education": {
+            "mae": 3.875,
+            "rmse": 4.911720676097125,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "innovation": {
+            "mae": 4.150521571284809,
+            "rmse": 4.219529792489625,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "competitiveness": {
+            "mae": 12.674739214357572,
+            "rmse": 12.777661460712693,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "military": {
+            "mae": 3.875,
+            "rmse": 3.952847075210474,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "trade": {
+            "mae": 1.375,
+            "rmse": 1.9685019685029528,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "output": {
+            "mae": 24.88932966822592,
+            "rmse": 25.106155973912248,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "fincenter": {
+            "mae": 3.95510431425706,
+            "rmse": 4.0417615691892825,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          },
+          "reserve_fx": {
+            "mae": 16.520026078564396,
+            "rmse": 16.644244422645542,
+            "n": 8,
+            "observedCells": 8,
+            "comparable": false,
+            "referenceClass": "authored_scenario",
+            "unit": "index"
+          }
+        }
+      }
+    }
+  },
+  "isolation": {
+    "comparedPreDecisionQuarters": 55,
+    "firstDigestDifferenceTurn": 56,
+    "expectedFirstDigestDifferenceTurn": 56
+  },
+  "harnessAssertions": {
+    "passed": true,
+    "failureCount": 0,
+    "failures": []
+  }
+}

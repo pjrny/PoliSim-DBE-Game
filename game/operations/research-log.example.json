@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "daily-2026-12-08-v082",
+  "date": "2026-12-08",
+  "kind": "daily",
+  "status": "complete_with_failures",
+  "started_at": "2026-12-08T08:00:00-06:00",
+  "finished_at": "2026-12-08T09:00:00-06:00",
+  "timezone": "America/Chicago",
+  "source": {
+    "repository": "pjrny/PoliSim-DBE-Game",
+    "branch": "local-recovered-v0.8.2",
+    "commit": null,
+    "dirty": true,
+    "source_root": "work/2026-12-08/game",
+    "candidate_version": "v0.8.2",
+    "matches_audited_candidate": true
+  },
+  "code_hashes": {
+    "game/js/engine.js": "c76635e3114de59f84ecb0fe4197718bd3629dc48722c37aeaa6c46b76d581de",
+    "game/js/data.js": "2d84be901f6899ff29789c4359b948d64ae16eccef451b1184e0c55122524763"
+  },
+  "commands": [
+    {
+      "argv": ["node", "work/2026-12-08/game/run_nightly.js", "10", "2026-12-08", "work/2026-12-08/game/reports"],
+      "cwd": "workspace-root",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/nightly.log",
+      "duration_seconds": 132.156
+    }
+  ],
+  "configuration": {
+    "scenarios": ["gfc2008", "realign2016", "dbe2030"],
+    "personas": ["humanitarian", "statesman", "nationalist", "machine", "machiavelli"],
+    "seeds": ["s0", "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9"],
+    "cadence": "quarterly",
+    "turns": 60,
+    "counterfactual_decision_turn": 6,
+    "counterfactual_horizon_turns": 12
+  },
+  "artifacts": [
+    {
+      "path": "game/reports/2026-12-08/traces.json",
+      "sha256": "40aab3a80c569956bc4cf537e6642619e96f090e0284e9b1788e9495f951aca6",
+      "bytes": 11471785,
+      "media_type": "application/json",
+      "role": "nightly-data-of-record"
+    }
+  ],
+  "tests": [
+    {
+      "suite": "test.js",
+      "status": "failed",
+      "passed": null,
+      "failed": 2,
+      "not_run": null,
+      "messages": [
+        "(xxv-b) baseline inflation differs at floating-point representation scale",
+        "(xxvii-d) baseline driver inflation differs from the exact captured constant"
+      ],
+      "log_sha256": null
+    },
+    {
+      "suite": "test_browser_controls.js",
+      "status": "blocked",
+      "passed": null,
+      "failed": null,
+      "not_run": null,
+      "messages": ["Playwright dependency unavailable; no browser interaction executed"],
+      "log_sha256": null
+    }
+  ],
+  "metrics": {
+    "run_count": 150,
+    "flags_by_rule": { "B": 1, "C": 150 },
+    "noop_debt_gdp_delta_points": { "gfc2008": 49.6, "realign2016": 71.7, "dbe2030": 98.8 },
+    "replay_errors": [
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "gdp_level",
+        "n": 8,
+        "mae": 216.36162634446464,
+        "rmse": 273.4167,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      }
+    ],
+    "counterfactuals": {
+      "branch_count": 33,
+      "all_pre_decision_digests_match": true,
+      "first_divergence_turn": 6,
+      "all_stated_debt_checks_pass": true
+    },
+    "reproducibility": {
+      "compared_runs": 150,
+      "decision_trace_mismatches": 0,
+      "runs_with_scalar_end_state_differences": 86,
+      "largest_absolute_numeric_difference": 7.275957614183426e-11,
+      "largest_relative_numeric_difference": 1.4857953381441702e-14
+    }
+  },
+  "research": {
+    "new_pending_review": 16,
+    "metadata_screened_relevant": 14,
+    "approved": 0,
+    "rejected": 0,
+    "duplicates": 0,
+    "query_errors": 0,
+    "deck_records": 133,
+    "source_snapshot_hashes": {},
+    "holdout_disclosure": "Annual observations through 2024 were inspected during discovery; no pristine empirical holdout exists."
+  },
+  "findings": [
+    {
+      "id": "A-02",
+      "severity": "S1",
+      "class": "calibration",
+      "summary": "All 150 nightly runs triggered the debt/GDP escalation rule, including systemic no-op escalation.",
+      "reproduction": "Run the recorded nightly command and inspect summary.md and traces.json.",
+      "evidence_paths": ["game/reports/2026-12-08/summary.md"],
+      "disposition": "weekly_candidate"
+    }
+  ],
+  "claims": {
+    "deterministic_replay_observed": true,
+    "pristine_empirical_holdout": false,
+    "causal_identification": false,
+    "lean_machine_checked": false,
+    "github_push_observed": false,
+    "release_download_verified": false,
+    "external_publication_observed": false
+  }
+}

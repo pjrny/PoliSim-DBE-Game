@@ -1,0 +1,41 @@
+
+=== TEST 1: Cadence period mapping ===
+  quarterly: GFC T0=2008 Q1 T1=2008 Q1 | Realign T0=2016 Q4 T1=2017 Q1
+  monthly: GFC T0=2008 Q1 T1=2008 Q1 | Realign T0=2016 Q4 T1=2017 Q1
+  weekly: GFC T0=2008 Q1 T1=2008 Q1 | Realign T0=2016 Q4 T1=2017 Q1
+
+=== TEST 2: One-year no-op cadence equivalence ===
+    gfc2008 PC deltas — q=145.0 m=144.6 w=144.3
+    gfc2008 election timing — q:pres=0 mids=0 | m:pres=0 mids=0 | w:pres=0 mids=0
+    realign2016 PC deltas — q=142.6 m=142.6 w=142.6
+    realign2016 election timing — q:pres=0 mids=0 | m:pres=0 mids=0 | w:pres=0 mids=0
+
+=== TEST 3: Election timing across cadences ===
+  gfc quarterly: pres=2012 mids=2010 house=2008,2010,2012 senate=2008,2010,2012
+  gfc monthly: pres=2012 mids=2010 house=2008,2010,2012 senate=2008,2010,2012
+  gfc weekly: pres=2012 mids=2010 house=2008,2010,2012 senate=2008,2010,2012
+
+=== TEST 4: campaignOpen on election turn ===
+  quarterly: campaignOpen on election turn=true
+  monthly: campaignOpen on election turn=true
+  weekly: campaignOpen on election turn=true
+
+=== TEST 5: Export/import round trip ===
+  quarterly: round-trip OK, continuation 3 turns
+  monthly: round-trip OK, continuation 6 turns
+  weekly: round-trip OK, continuation 15 turns
+
+=== TEST 6: Era transitions ===
+  era=dbe2030 year=2030 turn=92 party={"house":158,"senate":25,"governors":17,"president":false} funds=300
+
+=== TEST 7: Opposition flow ===
+  active=false president=true turn=36 elections=[{"turn":20,"year":2012,"pct":30,"won":false},{"turn":36,"year":2016,"pct":79.9,"won":true}]
+
+=== TEST 8: Big Cycle lag/hysteresis ===
+  init deterministic=true hysteresis flips=0/20 elapsed stage q=Rising w=Rising coupling innov 59.55->59.75 engine stage=Rising elapsed=1.00
+
+=== TEST 9: Full weekly 2008-2030 campaign ===
+  era=dbe2030 year=2030 turns=1148 reports=2 news=7395 exportKB=14018 runtimeMs=6286.0
+
+=== SUMMARY ===
+All vNext integration tests PASSED

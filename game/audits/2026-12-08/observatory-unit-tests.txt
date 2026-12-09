@@ -1,0 +1,14 @@
+test_cross_source_deduplication_is_auditable (test_research_pipeline.BuildDataTests.test_cross_source_deduplication_is_auditable) ... ok
+test_latest_fallback_when_no_eligible_dated_report_exists (test_research_pipeline.BuildDataTests.test_latest_fallback_when_no_eligible_dated_report_exists) ... ok
+test_newest_nonfuture_dated_report_directory_wins (test_research_pipeline.BuildDataTests.test_newest_nonfuture_dated_report_directory_wins) ... ok
+test_replay_and_coverage_are_bound_to_the_selected_run (test_research_pipeline.BuildDataTests.test_replay_and_coverage_are_bound_to_the_selected_run) ... ok
+test_duplicates_across_sources_do_not_reset_low_yield (test_research_pipeline.CollectorTests.test_duplicates_across_sources_do_not_reset_low_yield) ... ok
+test_irrelevant_new_metadata_is_low_yield_and_stops (test_research_pipeline.CollectorTests.test_irrelevant_new_metadata_is_low_yield_and_stops) ... ok
+test_production_files_remain_unchanged (test_research_pipeline.CollectorTests.test_production_files_remain_unchanged) ... ok
+test_relevant_candidate_resets_low_yield_without_approval (test_research_pipeline.CollectorTests.test_relevant_candidate_resets_low_yield_without_approval) ... ok
+test_targeted_mode_requires_reviewed_gap_and_auto_stops_safely (test_research_pipeline.CollectorTests.test_targeted_mode_requires_reviewed_gap_and_auto_stops_safely) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.352s
+
+OK

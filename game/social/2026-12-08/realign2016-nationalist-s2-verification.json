@@ -1,0 +1,3897 @@
+{
+  "status": "verified_decisions_bounded_numeric_replay_and_rendered_png",
+  "runDate": "2026-12-07",
+  "generatedOn": "2026-12-08",
+  "scenarioId": "realign2016",
+  "personaId": "nationalist",
+  "seed": "s2",
+  "turns": 60,
+  "archivedTraceEntries": 203,
+  "freshTraceMatchesArchive": true,
+  "independentReplayRejectedMoves": [],
+  "exactScalarEquality": false,
+  "numericTolerance": {
+    "absolute": 1e-09,
+    "relativeAboveMagnitudeOne": 1e-12
+  },
+  "freshEndStateDifferences": [
+    {
+      "path": "fresh.endState.gdp_nominal",
+      "actual": 42698.29997068271,
+      "expected": 42698.29997068272,
+      "absolute": 7.275957614183426e-12,
+      "relative": 1.7040391816955723e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.debt_gdp",
+      "actual": 257.69110770316723,
+      "expected": 257.6911077031671,
+      "absolute": 1.1368683772161603e-13,
+      "relative": 4.41174857506419e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.deficit_bn",
+      "actual": 11542.637077137342,
+      "expected": 11542.63707713735,
+      "absolute": 7.275957614183426e-12,
+      "relative": 6.303548803934076e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.revenue_bn",
+      "actual": 11433.301947331574,
+      "expected": 11433.30194733157,
+      "absolute": 3.637978807091713e-12,
+      "relative": 3.1819143969523033e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.outlays_bn",
+      "actual": 22975.939024468917,
+      "expected": 22975.93902446892,
+      "absolute": 3.637978807091713e-12,
+      "relative": 1.583386343085842e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.S",
+      "actual": 49.61474463990396,
+      "expected": 49.61474463990397,
+      "absolute": 7.105427357601002e-15,
+      "relative": 1.432120110497611e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.weightedApproval",
+      "actual": 87.00501162690237,
+      "expected": 87.0050116269024,
+      "absolute": 2.842170943040401e-14,
+      "relative": 3.2666749764120334e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.approval.capitalists",
+      "actual": 37.864000174169256,
+      "expected": 37.86400017416928,
+      "absolute": 2.1316282072803006e-14,
+      "relative": 5.629696274759928e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[0].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[1].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[2].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[3].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[4].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[5].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[6].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[7].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[8].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[9].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[10].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[11].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[12].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[13].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[14].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[15].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[16].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[17].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[18].districts[0].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[18].districts[1].scores.N",
+      "actual": 15.393021667306476,
+      "expected": 15.39302166730648,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3080027791724443e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[19].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[20].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[21].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[22].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[23].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[24].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[25].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[26].districts[0].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[26].districts[1].scores.N",
+      "actual": 15.309163637575857,
+      "expected": 15.30916363757586,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3206451788656023e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[26].districts[2].scores.N",
+      "actual": 16.45968883868789,
+      "expected": 16.459688838687892,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.1584330746581177e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[26].districts[3].scores.N",
+      "actual": 17.523187141050748,
+      "expected": 17.52318714105075,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.027435791333715e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[27].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[28].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[29].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[30].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[31].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[32].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[33].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[34].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[35].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[36].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[37].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[38].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[39].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[40].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[41].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[42].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[43].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[44].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[45].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[46].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[47].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[48].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[49].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "fresh.endState.elections[1].electoralCollege.states[50].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    }
+  ],
+  "independentReplayEndStateDifferences": [
+    {
+      "path": "replay.endState.gdp_nominal",
+      "actual": 42698.29997068271,
+      "expected": 42698.29997068272,
+      "absolute": 7.275957614183426e-12,
+      "relative": 1.7040391816955723e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.debt_gdp",
+      "actual": 257.69110770316723,
+      "expected": 257.6911077031671,
+      "absolute": 1.1368683772161603e-13,
+      "relative": 4.41174857506419e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.deficit_bn",
+      "actual": 11542.637077137342,
+      "expected": 11542.63707713735,
+      "absolute": 7.275957614183426e-12,
+      "relative": 6.303548803934076e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.revenue_bn",
+      "actual": 11433.301947331574,
+      "expected": 11433.30194733157,
+      "absolute": 3.637978807091713e-12,
+      "relative": 3.1819143969523033e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.outlays_bn",
+      "actual": 22975.939024468917,
+      "expected": 22975.93902446892,
+      "absolute": 3.637978807091713e-12,
+      "relative": 1.583386343085842e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.S",
+      "actual": 49.61474463990396,
+      "expected": 49.61474463990397,
+      "absolute": 7.105427357601002e-15,
+      "relative": 1.432120110497611e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.weightedApproval",
+      "actual": 87.00501162690237,
+      "expected": 87.0050116269024,
+      "absolute": 2.842170943040401e-14,
+      "relative": 3.2666749764120334e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.approval.capitalists",
+      "actual": 37.864000174169256,
+      "expected": 37.86400017416928,
+      "absolute": 2.1316282072803006e-14,
+      "relative": 5.629696274759928e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[0].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[1].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[2].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[3].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[4].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[5].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[6].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[7].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[8].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[9].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[10].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[11].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[12].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[13].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[14].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[15].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[16].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[17].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[18].districts[0].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[18].districts[1].scores.N",
+      "actual": 15.393021667306476,
+      "expected": 15.39302166730648,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3080027791724443e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[19].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[20].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[21].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[22].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[23].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[24].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[25].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[26].districts[0].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[26].districts[1].scores.N",
+      "actual": 15.309163637575857,
+      "expected": 15.30916363757586,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3206451788656023e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[26].districts[2].scores.N",
+      "actual": 16.45968883868789,
+      "expected": 16.459688838687892,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.1584330746581177e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[26].districts[3].scores.N",
+      "actual": 17.523187141050748,
+      "expected": 17.52318714105075,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.027435791333715e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[27].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[28].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[29].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[30].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[31].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[32].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[33].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[34].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[35].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[36].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[37].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[38].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[39].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[40].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[41].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[42].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[43].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[44].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[45].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[46].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[47].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[48].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[49].scores.N",
+      "actual": 15.58389223844295,
+      "expected": 15.583892238442953,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.279734500496948e-16,
+      "withinTolerance": true
+    },
+    {
+      "path": "replay.endState.elections[1].electoralCollege.states[50].scores.N",
+      "actual": 15.22139223844295,
+      "expected": 15.221392238442954,
+      "absolute": 3.552713678800501e-15,
+      "relative": 2.3340267586218643e-16,
+      "withinTolerance": true
+    }
+  ],
+  "freshRoundedClaims": [
+    {
+      "key": "gdp_level",
+      "digits": 1,
+      "actual": 31865.8,
+      "archived": 31865.8
+    },
+    {
+      "key": "gdp_nominal",
+      "digits": 1,
+      "actual": 42698.3,
+      "archived": 42698.3
+    },
+    {
+      "key": "growth",
+      "digits": 2,
+      "actual": 3.71,
+      "archived": 3.71
+    },
+    {
+      "key": "unemployment",
+      "digits": 2,
+      "actual": 5.04,
+      "archived": 5.04
+    },
+    {
+      "key": "debt_gdp",
+      "digits": 1,
+      "actual": 257.7,
+      "archived": 257.7
+    },
+    {
+      "key": "med_income",
+      "digits": 0,
+      "actual": 103667,
+      "archived": 103667
+    },
+    {
+      "key": "homelessness",
+      "digits": 1,
+      "actual": 388.9,
+      "archived": 388.9
+    },
+    {
+      "key": "overdoses",
+      "digits": 0,
+      "actual": 80166,
+      "archived": 80166
+    },
+    {
+      "key": "S",
+      "digits": 2,
+      "actual": 49.61,
+      "archived": 49.61
+    },
+    {
+      "key": "sentiment",
+      "digits": 1,
+      "actual": 43.6,
+      "archived": 43.6
+    },
+    {
+      "key": "legitimacy",
+      "digits": 1,
+      "actual": 38.5,
+      "archived": 38.5
+    },
+    {
+      "key": "weightedApproval",
+      "digits": 1,
+      "actual": 87,
+      "archived": 87
+    }
+  ],
+  "replayRoundedClaims": [
+    {
+      "key": "gdp_level",
+      "digits": 1,
+      "actual": 31865.8,
+      "archived": 31865.8
+    },
+    {
+      "key": "gdp_nominal",
+      "digits": 1,
+      "actual": 42698.3,
+      "archived": 42698.3
+    },
+    {
+      "key": "growth",
+      "digits": 2,
+      "actual": 3.71,
+      "archived": 3.71
+    },
+    {
+      "key": "unemployment",
+      "digits": 2,
+      "actual": 5.04,
+      "archived": 5.04
+    },
+    {
+      "key": "debt_gdp",
+      "digits": 1,
+      "actual": 257.7,
+      "archived": 257.7
+    },
+    {
+      "key": "med_income",
+      "digits": 0,
+      "actual": 103667,
+      "archived": 103667
+    },
+    {
+      "key": "homelessness",
+      "digits": 1,
+      "actual": 388.9,
+      "archived": 388.9
+    },
+    {
+      "key": "overdoses",
+      "digits": 0,
+      "actual": 80166,
+      "archived": 80166
+    },
+    {
+      "key": "S",
+      "digits": 2,
+      "actual": 49.61,
+      "archived": 49.61
+    },
+    {
+      "key": "sentiment",
+      "digits": 1,
+      "actual": 43.6,
+      "archived": 43.6
+    },
+    {
+      "key": "legitimacy",
+      "digits": 1,
+      "actual": 38.5,
+      "archived": 38.5
+    },
+    {
+      "key": "weightedApproval",
+      "digits": 1,
+      "actual": 87,
+      "archived": 87
+    }
+  ],
+  "allRoundedAndDiscreteClaimsMatchArchive": true,
+  "traceFnv1a": "4852bd69",
+  "sourceTrace": "work/2026-12-08/game/reports/2026-12-07/traces.json",
+  "sourceTraceSha256": "78bb2caec83ccf34b367c846aba8dc53b250e3b0f4969725c5aa505efd41b17c",
+  "engineSha256": "c76635e3114de59f84ecb0fe4197718bd3629dc48722c37aeaa6c46b76d581de",
+  "dataSha256": "2d84be901f6899ff29789c4359b948d64ae16eccef451b1184e0c55122524763",
+  "shareRendererSha256": "8872afe6930880d307ed21ca60d41c668a78aff3233b97a0e7b845b7811eb629",
+  "svgWidth": 1240,
+  "svgHeight": 2470,
+  "correctedOutcome": "3 simulated election wins · 60-quarter run complete",
+  "footerStatus": "Public download unavailable; release pending. No working download claim.",
+  "forecastDisclaimer": "Simulation result, not a real-world forecast.",
+  "causalCaveat": "The Freedom Dividend RULE B window also includes 16 budget moves and 6 event records; it is not a causally isolated policy effect.",
+  "endState": {
+    "turn": 60,
+    "over": false,
+    "overReason": null,
+    "won": false,
+    "gdp_level": 31865.81129546375,
+    "gdp_nominal": 42698.29997068272,
+    "growth": 3.711861917650931,
+    "unemployment": 5.039474949567673,
+    "debt_gdp": 257.6911077031671,
+    "deficit_bn": 11542.63707713735,
+    "revenue_bn": 11433.30194733157,
+    "outlays_bn": 22975.93902446892,
+    "inflation": 2.133793375431662,
+    "med_income": 103666.8630430871,
+    "homelessness": 388.8611806832058,
+    "overdoses": 80165.91407209527,
+    "incarcerated": 1.6603189655912107,
+    "sentiment": 43.62852731653662,
+    "legitimacy": 38.495421558595446,
+    "pc": 158.01990332513284,
+    "funds": 260.020739645578,
+    "S": 49.61474463990397,
+    "stage": "Early Decline",
+    "weightedApproval": 87.0050116269024,
+    "approval": {
+      "workers": 98.65313612964552,
+      "capitalists": 37.86400017416928,
+      "youth": 95.21679598158023,
+      "seniors": 99.85127824242683,
+      "religious": 82.21576801040491,
+      "immigrants": 93.20505828319524,
+      "technocrats": 95.103821433705
+    },
+    "det": {
+      "education": 92.65545986053381,
+      "innovation": 100,
+      "competitiveness": 73.13839427441926,
+      "military": 84.64123424847877,
+      "trade": 76.52176026906069,
+      "output": 99.99998885192734,
+      "fincenter": 76.84815567739233,
+      "reserve_fx": 83.04827614530078
+    },
+    "party": {
+      "house": 235,
+      "senate": 100,
+      "governors": 50,
+      "president": true
+    },
+    "elections": [
+      {
+        "turn": 16,
+        "year": 2020,
+        "pct": 88.9,
+        "won": true,
+        "playerParty": "N",
+        "winner": "N",
+        "ecWon": true,
+        "method": "electoral_college",
+        "electoralCollege": {
+          "totalD": 0,
+          "totalR": 0,
+          "totalN": 538,
+          "totalEV": 538,
+          "playerParty": "N",
+          "playerEV": 538,
+          "winner": "N",
+          "resolution": "electoral_college",
+          "threshold": 270,
+          "states": [
+            {
+              "state": "AL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 7.39,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "AK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "AZ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 13.39,
+              "scores": {
+                "D": 0,
+                "R": 2,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "AR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "CA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 54,
+              "winner": "N",
+              "margin": 4.85,
+              "scores": {
+                "D": 10,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "CO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 12.85,
+              "scores": {
+                "D": 2,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "CT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 8.85,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "DE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 9.85,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "FL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 30,
+              "winner": "N",
+              "margin": 12.39,
+              "scores": {
+                "D": 0,
+                "R": 3,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "GA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 14.39,
+              "scores": {
+                "D": 0,
+                "R": 1,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "HI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.85,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "ID",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "IL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 8.85,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "IN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "IA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 12.39,
+              "scores": {
+                "D": 0,
+                "R": 3,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "KS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 7.39,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "KY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 6.39,
+              "scores": {
+                "D": 0,
+                "R": 9,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "LA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "ME",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 4,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 4
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 14.85006048589438
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 15.682944153095184
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 15.321435371073482
+                  }
+                }
+              ]
+            },
+            {
+              "state": "MD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 6.85,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "MA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 5.85,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "MI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 15,
+              "winner": "N",
+              "margin": 13.85,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "MN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 11.85,
+              "scores": {
+                "D": 3,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "MS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.39,
+              "scores": {
+                "D": 0,
+                "R": 9,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "MO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "MT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 7.39,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "NE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 5,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 5
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 15.385060485894378
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 15.621939065376814
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 16.685294274682697
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 3,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 13.932323528895672
+                  }
+                }
+              ]
+            },
+            {
+              "state": "NV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 13.85,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "NH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 13.85,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "NJ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 14,
+              "winner": "N",
+              "margin": 9.85,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "NM",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 10.85,
+              "scores": {
+                "D": 4,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "NY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 28,
+              "winner": "N",
+              "margin": 6.85,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "NC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 12.39,
+              "scores": {
+                "D": 0,
+                "R": 3,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "ND",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "OH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 17,
+              "winner": "N",
+              "margin": 11.39,
+              "scores": {
+                "D": 0,
+                "R": 4,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "OK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "OR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 9.85,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "PA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 13.85,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "RI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 7.85,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "SC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "SD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "TN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 7.39,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "TX",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 40,
+              "winner": "N",
+              "margin": 10.39,
+              "scores": {
+                "D": 0,
+                "R": 5,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "UT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.39,
+              "scores": {
+                "D": 0,
+                "R": 9,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "VT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 6.85,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "VA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 13,
+              "winner": "N",
+              "margin": 11.85,
+              "scores": {
+                "D": 3,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "WA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 12,
+              "winner": "N",
+              "margin": 7.85,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            },
+            {
+              "state": "WV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "WI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 14.39,
+              "scores": {
+                "D": 0,
+                "R": 1,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "WY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.39,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.385060485894378
+              },
+              "districts": null,
+              "candidateMod": 1.255
+            },
+            {
+              "state": "DC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 4.85,
+              "scores": {
+                "D": 10,
+                "R": 0,
+                "N": 14.85006048589438
+              },
+              "districts": null,
+              "candidateMod": 0.72
+            }
+          ],
+          "candidateD": "realign2016:2020:D:president:2020",
+          "candidateR": "realign2016:2020:R:president:2020",
+          "candidateN": "realign2016:2020:N:president:2020",
+          "candidateMod": 0.535
+        }
+      },
+      {
+        "turn": 32,
+        "year": 2024,
+        "pct": 91.4,
+        "won": true,
+        "playerParty": "N",
+        "winner": "N",
+        "ecWon": true,
+        "method": "electoral_college",
+        "electoralCollege": {
+          "totalD": 0,
+          "totalR": 0,
+          "totalN": 538,
+          "totalEV": 538,
+          "playerParty": "N",
+          "playerEV": 538,
+          "winner": "N",
+          "resolution": "electoral_college",
+          "threshold": 270,
+          "states": [
+            {
+              "state": "AL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 7.34,
+              "scores": {
+                "D": 0,
+                "R": 8.24,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "AK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 8.58,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "AZ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 13.42,
+              "scores": {
+                "D": 0,
+                "R": 2.16,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "AR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 5.36,
+              "scores": {
+                "D": 0,
+                "R": 10.22,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "CA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 54,
+              "winner": "N",
+              "margin": 5.22,
+              "scores": {
+                "D": 10,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "CO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 13.45,
+              "scores": {
+                "D": 1.77,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "CT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 9.22,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "DE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 10.44,
+              "scores": {
+                "D": 4.78,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "FL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 30,
+              "winner": "N",
+              "margin": 12.39,
+              "scores": {
+                "D": 0,
+                "R": 3.19,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "GA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 14.35,
+              "scores": {
+                "D": 0,
+                "R": 1.23,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "HI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 6.22,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "ID",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.36,
+              "scores": {
+                "D": 0,
+                "R": 10.22,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "IL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 9.22,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "IN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 8.58,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "IA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 12.58,
+              "scores": {
+                "D": 0,
+                "R": 3,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "KS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 7.58,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "KY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 6.36,
+              "scores": {
+                "D": 0,
+                "R": 9.22,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "LA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 8.39,
+              "scores": {
+                "D": 0,
+                "R": 7.19,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "ME",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 4,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 4
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 15.221392238442954
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 15.39302166730648
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 16.05349227872228
+                  }
+                }
+              ]
+            },
+            {
+              "state": "MD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 7.41,
+              "scores": {
+                "D": 7.81,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "MA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 6.22,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "MI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 15,
+              "winner": "N",
+              "margin": 14.22,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "MN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 12.22,
+              "scores": {
+                "D": 3,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "MS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.37,
+              "scores": {
+                "D": 0,
+                "R": 9.21,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "MO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 8.58,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "MT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 7.38,
+              "scores": {
+                "D": 0,
+                "R": 8.2,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "NE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 5,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 5
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 15.583892238442953
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 15.30916363757586
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 16.459688838687892
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 3,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 17.52318714105075
+                  }
+                }
+              ]
+            },
+            {
+              "state": "NV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 14.45,
+              "scores": {
+                "D": 0.77,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "NH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 14.22,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "NJ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 14,
+              "winner": "N",
+              "margin": 10.22,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "NM",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 11.45,
+              "scores": {
+                "D": 3.77,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "NY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 28,
+              "winner": "N",
+              "margin": 7.22,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "NC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 12.35,
+              "scores": {
+                "D": 0,
+                "R": 3.23,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "ND",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.58,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "OH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 17,
+              "winner": "N",
+              "margin": 11.58,
+              "scores": {
+                "D": 0,
+                "R": 4,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "OK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 5.4,
+              "scores": {
+                "D": 0,
+                "R": 10.18,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "OR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 10.22,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "PA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 14.22,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "RI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 8.22,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "SC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 8.38,
+              "scores": {
+                "D": 0,
+                "R": 7.2,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "SD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.58,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "TN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 7.35,
+              "scores": {
+                "D": 0,
+                "R": 8.23,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "TX",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 40,
+              "winner": "N",
+              "margin": 10.34,
+              "scores": {
+                "D": 0,
+                "R": 5.24,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "UT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.4,
+              "scores": {
+                "D": 0,
+                "R": 9.18,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "VT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 7.22,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "VA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 13,
+              "winner": "N",
+              "margin": 12.39,
+              "scores": {
+                "D": 2.83,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "WA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 12,
+              "winner": "N",
+              "margin": 8.22,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            },
+            {
+              "state": "WV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.37,
+              "scores": {
+                "D": 0,
+                "R": 10.21,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "WI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 14.58,
+              "scores": {
+                "D": 0,
+                "R": 1,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "WY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.41,
+              "scores": {
+                "D": 0,
+                "R": 10.17,
+                "N": 15.583892238442953
+              },
+              "districts": null,
+              "candidateMod": 0.082
+            },
+            {
+              "state": "DC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.43,
+              "scores": {
+                "D": 9.79,
+                "R": 0,
+                "N": 15.221392238442954
+              },
+              "districts": null,
+              "candidateMod": -0.28
+            }
+          ],
+          "candidateD": "realign2016:2024:D:president:2024",
+          "candidateR": "realign2016:2024:R:president:2024",
+          "candidateN": "realign2016:2024:N:president:2024",
+          "candidateMod": 0.363
+        }
+      },
+      {
+        "turn": 48,
+        "year": 2028,
+        "pct": 91.5,
+        "won": true,
+        "playerParty": "N",
+        "winner": "N",
+        "ecWon": true,
+        "method": "electoral_college",
+        "electoralCollege": {
+          "totalD": 0,
+          "totalR": 0,
+          "totalN": 538,
+          "totalEV": 538,
+          "playerParty": "N",
+          "playerEV": 538,
+          "winner": "N",
+          "resolution": "electoral_college",
+          "threshold": 270,
+          "states": [
+            {
+              "state": "AL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 7.6,
+              "scores": {
+                "D": 0,
+                "R": 8.42,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "AK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 9.02,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "AZ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 13.66,
+              "scores": {
+                "D": 0,
+                "R": 2.36,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "AR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 5.57,
+              "scores": {
+                "D": 0,
+                "R": 10.45,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "CA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 54,
+              "winner": "N",
+              "margin": 5.71,
+              "scores": {
+                "D": 10,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "CO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 14.15,
+              "scores": {
+                "D": 1.56,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "CT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 9.71,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "DE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 11.1,
+              "scores": {
+                "D": 4.61,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "FL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 30,
+              "winner": "N",
+              "margin": 12.6,
+              "scores": {
+                "D": 0,
+                "R": 3.42,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "GA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 14.62,
+              "scores": {
+                "D": 0,
+                "R": 1.4,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "HI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 6.71,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "ID",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.57,
+              "scores": {
+                "D": 0,
+                "R": 10.45,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "IL",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 9.71,
+              "scores": {
+                "D": 6,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "IN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 9.02,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "IA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 13.02,
+              "scores": {
+                "D": 0,
+                "R": 3,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "KS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 8.02,
+              "scores": {
+                "D": 0,
+                "R": 8,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "KY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 6.63,
+              "scores": {
+                "D": 0,
+                "R": 9.39,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "LA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 8.64,
+              "scores": {
+                "D": 0,
+                "R": 7.38,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "ME",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 4,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 4
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 15.70700505802779
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 14.177971477232859
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 3,
+                    "R": 0,
+                    "N": 14.881781901776776
+                  }
+                }
+              ]
+            },
+            {
+              "state": "MD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 8.08,
+              "scores": {
+                "D": 7.63,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "MA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 6.71,
+              "scores": {
+                "D": 9,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "MI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 15,
+              "winner": "N",
+              "margin": 14.71,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "MN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 12.71,
+              "scores": {
+                "D": 3,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "MS",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.58,
+              "scores": {
+                "D": 0,
+                "R": 9.44,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "MO",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 9.02,
+              "scores": {
+                "D": 0,
+                "R": 7,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "MT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 7.61,
+              "scores": {
+                "D": 0,
+                "R": 8.41,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "NE",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 5,
+              "scores": {
+                "D": 0,
+                "R": 0,
+                "N": 5
+              },
+              "districts": [
+                {
+                  "type": "statewide",
+                  "winner": "N",
+                  "ev": 2,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 16.02450505802779
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 1,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 14.502661401130243
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 2,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 14.803644704356774
+                  }
+                },
+                {
+                  "type": "district",
+                  "district": 3,
+                  "winner": "N",
+                  "ev": 1,
+                  "scores": {
+                    "D": 0,
+                    "R": 9,
+                    "N": 16.21812465666233
+                  }
+                }
+              ]
+            },
+            {
+              "state": "NV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 15.13,
+              "scores": {
+                "D": 0.58,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "NH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 14.71,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "NJ",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 14,
+              "winner": "N",
+              "margin": 10.71,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "NM",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 5,
+              "winner": "N",
+              "margin": 12.11,
+              "scores": {
+                "D": 3.6,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "NY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 28,
+              "winner": "N",
+              "margin": 7.71,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "NC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 16,
+              "winner": "N",
+              "margin": 12.59,
+              "scores": {
+                "D": 0,
+                "R": 3.43,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "ND",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 6.02,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "OH",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 17,
+              "winner": "N",
+              "margin": 12.02,
+              "scores": {
+                "D": 0,
+                "R": 4,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "OK",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 7,
+              "winner": "N",
+              "margin": 5.65,
+              "scores": {
+                "D": 0,
+                "R": 10.37,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "OR",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 8,
+              "winner": "N",
+              "margin": 10.71,
+              "scores": {
+                "D": 5,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "PA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 19,
+              "winner": "N",
+              "margin": 14.71,
+              "scores": {
+                "D": 1,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "RI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 8.71,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "SC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 9,
+              "winner": "N",
+              "margin": 8.61,
+              "scores": {
+                "D": 0,
+                "R": 7.41,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "SD",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 6.02,
+              "scores": {
+                "D": 0,
+                "R": 10,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "TN",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 11,
+              "winner": "N",
+              "margin": 7.61,
+              "scores": {
+                "D": 0,
+                "R": 8.41,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "TX",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 40,
+              "winner": "N",
+              "margin": 10.54,
+              "scores": {
+                "D": 0,
+                "R": 5.48,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "UT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 6,
+              "winner": "N",
+              "margin": 6.67,
+              "scores": {
+                "D": 0,
+                "R": 9.35,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "VT",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 7.71,
+              "scores": {
+                "D": 8,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "VA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 13,
+              "winner": "N",
+              "margin": 13.04,
+              "scores": {
+                "D": 2.67,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "WA",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 12,
+              "winner": "N",
+              "margin": 8.71,
+              "scores": {
+                "D": 7,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            },
+            {
+              "state": "WV",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 4,
+              "winner": "N",
+              "margin": 5.59,
+              "scores": {
+                "D": 0,
+                "R": 10.43,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "WI",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 10,
+              "winner": "N",
+              "margin": 15.02,
+              "scores": {
+                "D": 0,
+                "R": 1,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "WY",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 5.67,
+              "scores": {
+                "D": 0,
+                "R": 10.35,
+                "N": 16.02450505802779
+              },
+              "districts": null,
+              "candidateMod": 0.162
+            },
+            {
+              "state": "DC",
+              "dEV": 0,
+              "rEV": 0,
+              "nEV": 3,
+              "winner": "N",
+              "margin": 6.11,
+              "scores": {
+                "D": 9.6,
+                "R": 0,
+                "N": 15.70700505802779
+              },
+              "districts": null,
+              "candidateMod": -0.155
+            }
+          ],
+          "candidateD": "realign2016:2028:D:president:2028",
+          "candidateR": "realign2016:2028:R:president:2028",
+          "candidateN": "realign2016:2028:N:president:2028",
+          "candidateMod": 0.318
+        }
+      }
+    ],
+    "dark": {
+      "misinfoCampaigns": 19,
+      "scandals": 3,
+      "exposure": 3.2043334223153086,
+      "lobbyDeals": 4,
+      "lobbyDeclined": 58,
+      "corruption": 0,
+      "moneyTaken": 100,
+      "pcTaken": 48
+    },
+    "odAnchor": null,
+    "odCap": 0
+  },
+  "artifacts": [
+    {
+      "file": "realign2016-nationalist-s2-report.json",
+      "bytes": 793270,
+      "sha256": "4672260ecaa61cff29066546a2142fb200ef8e6818860b17a54cf607ac72eb25"
+    },
+    {
+      "file": "realign2016-nationalist-s2-history.csv",
+      "bytes": 16862,
+      "sha256": "96021f86ceb4f5675edbeb4f8777217ebff28e3e69b3fd87986c155793e640c9"
+    },
+    {
+      "file": "realign2016-nationalist-s2-card.svg",
+      "bytes": 74643,
+      "sha256": "18907141545f4d7a3ecb3a14444b6174825636ca54a61b0bf77a8caba26ea9e5"
+    },
+    {
+      "file": "realign2016-nationalist-s2-card.png",
+      "bytes": 148173,
+      "sha256": "e7f9a51d0fe009a6a140dd74cb2af624e40b378fc7c8f168324b9ea18caeeb18"
+    },
+    {
+      "file": "facebook-post-draft.md",
+      "bytes": 2646,
+      "sha256": "a9c39e5461625822eeadca23fd29c4864499c9382a1a7e2e99a1e8162dae84e1"
+    },
+    {
+      "file": "replay_and_render.js",
+      "bytes": 11000,
+      "sha256": "45168fec0491a775b658119379f02a2d2a11feb600be675856d3b87101490e09"
+    }
+  ],
+  "pngVerification": {
+    "status": "passed",
+    "dimensions": [
+      1240,
+      2470
+    ],
+    "renderer": "Local Microsoft Edge headless screenshot of the generated SVG",
+    "visuallyInspected": true
+  }
+}

@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "discovery-cfe75cf25884",
+    "title": "China's Local Government Debt",
+    "authors": "HJ SHATZ, R WANG, L ZHANG, TR HEATH…",
+    "year": 2026,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "HJ SHATZ, R WANG, L ZHANG, TR HEATH… - 2026 - rand.org",
+    "doi": null,
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4500/RRA4570-1/RAND_RRA4570-1.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… profile and consequences of China’s local government debt. In it… Wind Financial Terminal database, we estimate total local … Using the LGFV debt module from the Wind database, we are …",
+    "pdfLinks": [
+      "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4500/RRA4570-1/RAND_RRA4570-1.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "KzboxZue_gQJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-709a7599a7b5",
+    "title": "A perfect storm: fiscal discipline, covid, and local government debt in China",
+    "authors": "JC Oi, JM Luo, Y Xu",
+    "year": 2025,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "JC Oi, JM Luo, Y Xu - The China Journal, 2025 - journals.uchicago.edu",
+    "doi": null,
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/734005",
+    "verificationUrl": null,
+    "abstractSnippet": "… acknowledged by both financial institutions and academic … on China’s financial market. Over 90 percent of empirical literature on China’s domestic financial market utilizes this database. …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "2Jcc4UAWDLkJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 17,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-6c0813522719",
+    "title": "Local government debt dynamics in China",
+    "authors": "V Shih, J Elkobi",
+    "year": 2023,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "V Shih, J Elkobi - UC San Diego School of Global Policy and …, 2023 - china.ucsd.edu",
+    "doi": null,
+    "url": "https://china.ucsd.edu/_files/2023-report_shih_local-government-debt-dynamics-in-china.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… Using a specially curated dataset of bonds issued since 1997… local debt, both official local government debt and debt issued … how debt translates to fiscal pressure for local governments, …",
+    "pdfLinks": [
+      "https://china.ucsd.edu/_files/2023-report_shih_local-government-debt-dynamics-in-china.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "qREPrnH03jUJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 6,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-b5b6c9f5c976",
+    "title": "Fiscal policy choices of local governments in China: Land finance or local government debt?",
+    "authors": "Y Cheng, S Jia, H Meng",
+    "year": 2022,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "Y Cheng, S Jia, H Meng - International Review of Economics & Finance, 2022 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S1059056022000909",
+    "verificationUrl": null,
+    "abstractSnippet": "… This study examines how fiscal incentives affect policy choices of local governments in China… A dataset of land sales revenue and local government debt for 2009–2017 was constructed …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "L0v-F6IYJukJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 125,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-1b23cdb98a47",
+    "title": "Local government debt and regional competition in China",
+    "authors": "X Qu, Z Xu, J Zhu",
+    "year": 2019,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "X Qu, Z Xu, J Zhu - Available at SSRN, 2019 - english.phbs.pku.edu.cn",
+    "doi": null,
+    "url": "https://english.phbs.pku.edu.cn/uploadfile/2022/0119/20220119093918569.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… a comprehensive dataset of prefectural-level government debt, … an asymmetric impact on the local government debt. With GDP … financial crisis in 2008, the Chinese central government …",
+    "pdfLinks": [
+      "https://english.phbs.pku.edu.cn/uploadfile/2022/0119/20220119093918569.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "PrgAm2K5B14J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 12,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-228b3c5629cb",
+    "title": "Local government debt, factor misallocation and regional economic performance in China",
+    "authors": "J Wu, Y Wu, B Wang",
+    "year": 2018,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "china",
+    "status": "pending_review",
+    "venue": "J Wu, Y Wu, B Wang - China & World Economy, 2018 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/cwe.12250",
+    "verificationUrl": null,
+    "abstractSnippet": "… dataset is estimated using annually published official statistics. We hope that our dataset can not only facilitate new research on China’… Chinese local governments differ greatly in fiscal …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "international_system",
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "governance",
+        "trade_balance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra",
+        "tariffs"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "China"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/china.csv",
+      "resultId": "AT8G6Ej7vpwJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 37,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-374329fc037a",
+    "title": "Recurrent explosive public debts and the long-run fiscal sustainability",
+    "authors": "V Bystrov, M Mackiewicz",
+    "year": 2020,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "V Bystrov, M Mackiewicz - Journal of Policy Modeling, 2020 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0161893819301280",
+    "verificationUrl": null,
+    "abstractSnippet": "… debt dynamics were transitory and the public debt was brought back to a sustainable path. … The prototypical model of the sustainable debt dynamics considered in this paper is(4) b t = …",
+    "pdfLinks": [
+      "https://www.researchgate.net/profile/Michal-Mackiewicz/publication/337689505_Recurrent_Explosive_Public_Debts_and_the_Long-Run_Fiscal_Sustainability/links/5eb2a4ef45851523bd46498b/Recurrent-Explosive-Public-Debts-and-the-Long-Run-Fiscal-Sustainability.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "6zMJ9VJFkpcJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 30,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-71474e1db83e",
+    "title": "Debt sustainability",
+    "authors": "X Debrun, JD Ostry, T Willems…",
+    "year": 2019,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "X Debrun, JD Ostry, T Willems… - … debt: A guide for …, 2019 - books.google.com",
+    "doi": null,
+    "url": "https://books.google.com/books?hl=en&lr=&id=ISe3DwAAQBAJ&oi=fnd&pg=PA151&dq=public+debt+dynamics+fiscal+sustainability&ots=SNFu1wdMyP&sig=S50ckBME7E0TMACUSBicc1OGCMI",
+    "verificationUrl": null,
+    "abstractSnippet": "… Theory generally equates public debt sustainability with government solvency (ie, the ability for the public sector to honor all its future financial obligations). However, theoretical clarity …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3464539"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "aDfuURxViCgJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 210,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-27ba4a45a43a",
+    "title": "Public debt sustainability: An empirical study on OECD countries",
+    "authors": "E Beqiraj, S Fedeli, F Forte",
+    "year": 2018,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "E Beqiraj, S Fedeli, F Forte - Journal of Macroeconomics, 2018 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0164070418302398",
+    "verificationUrl": null,
+    "abstractSnippet": "… has to be able to repay its debt at some point in the future. The primary budget balance is … government debt dynamics. The economic analysis has often tested fiscal sustainability of debt …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "4K8LM9xZz8YJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 199,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-c162a5e6e704",
+    "title": "Fiscal stimulus and fiscal sustainability",
+    "authors": "AJ Auerbach, Y Gorodnichenko",
+    "year": 2017,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "AJ Auerbach, Y Gorodnichenko - 2017 - nber.org",
+    "doi": null,
+    "url": "https://www.nber.org/papers/w23789",
+    "verificationUrl": null,
+    "abstractSnippet": "… of the state of the economy and the level of public debt. These results suggest that … government spending shocks on fiscal sustainability. This pattern is not entirely surprising as the debt-…",
+    "pdfLinks": [
+      "https://www.nber.org/system/files/working_papers/w23789/w23789.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "-Z7tEnenqBoJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 323,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-537a335e8fad",
+    "title": "Model for integrating monetary and fiscal policies to stimulate economic growth and sustainable debt dynamics",
+    "authors": "VA Slepov, VK Burlachkov, TP Danko, ME Kosov…",
+    "year": 2017,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "VA Slepov, VK Burlachkov, TP Danko, ME Kosov… - 2017 - um.edu.mt",
+    "doi": null,
+    "url": "https://www.um.edu.mt/library/oar/handle/123456789/32733",
+    "verificationUrl": null,
+    "abstractSnippet": "… Data from the table were used to verify the model and to analyze the shared public debt dynamics and real interest rate. A regression analysis was carried out to quantify the model …",
+    "pdfLinks": [
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/32733/1/Model_for_Integrating_Monetary_and_Fiscal_Policies_2017.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "M8pOrBkgNacJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 87,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-d7d3aa337db7",
+    "title": "The impact of fiscal policy on public debt management: Analyzing the long-term sustainability of government borrowing",
+    "authors": "M Celestin",
+    "year": 2016,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "M Celestin - Brainae Journal of Business, Sciences and …, 2016 - researchgate.net",
+    "doi": null,
+    "url": "https://www.researchgate.net/profile/Prof-Celestin/publication/389894289_THE_IMPACT_OF_FISCAL_POLICY_ON_PUBLIC_DEBT_MANAGEMENT_ANALYZING_THE_LONG-TERM_SUSTAINABILITY_OF_GOVERNMENT_BORROWING/links/67d7b0f17d56ad0a0f04e84d/THE-IMPACT-OF-FISCAL-POLICY-ON-PUBLIC-DEBT-MANAGEMENT-ANALYZING-THE-LONG-TERM-SUSTAINABILITY-OF-GOVERNMENT-BORROWING.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… This research extends the analysis by considering both fiscal sustainability and its broader economic effects, particularly in emerging economies where austerity may have adverse …",
+    "pdfLinks": [
+      "https://www.researchgate.net/profile/Prof-Celestin/publication/389894289_THE_IMPACT_OF_FISCAL_POLICY_ON_PUBLIC_DEBT_MANAGEMENT_ANALYZING_THE_LONG-TERM_SUSTAINABILITY_OF_GOVERNMENT_BORROWING/links/67d7b0f17d56ad0a0f04e84d/THE-IMPACT-OF-FISCAL-POLICY-ON-PUBLIC-DEBT-MANAGEMENT-ANALYZING-THE-LONG-TERM-SUSTAINABILITY-OF-GOVERNMENT-BORROWING.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "AYHIYQNUjuAJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 267,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-d6bfdc988c88",
+    "title": "A practical guide to public debt dynamics, fiscal sustainability, and cyclical adjustment of budgetary aggregates",
+    "authors": "J Escolano, J Escolano",
+    "year": 2010,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "J Escolano, J Escolano - 2010 - imf.org",
+    "doi": null,
+    "url": "https://www.imf.org/-/media/Websites/IMF/imported-full-text-pdf/external/pubs/ft/tnm/2010/_tnm1002.ashx",
+    "verificationUrl": null,
+    "abstractSnippet": "… The following is a small vade mecum of fiscal formulas, which may be of practical use in fiscal analysis. The three sections that follow derive respectively the formulas for debt dynamics, …",
+    "pdfLinks": [
+      "https://www.imf.org/-/media/Websites/IMF/imported-full-text-pdf/external/pubs/ft/tnm/2010/_tnm1002.ashx"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "J1x_ZDTcREMJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 472,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-69a2eba759cb",
+    "title": "Fiscal sustainability and public debt in an endogenous growth model",
+    "authors": "JFH Moraga, JP Vidal",
+    "year": 2010,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "debt",
+    "status": "pending_review",
+    "venue": "JFH Moraga, JP Vidal - Journal of pension economics & finance, 2010 - cambridge.org",
+    "doi": null,
+    "url": "https://www.cambridge.org/core/journals/journal-of-pension-economics-and-finance/article/fiscal-sustainability-and-public-debt-in-an-endogenous-growth-model/054B6363EF0D3A22C6A0025516CD5A6F",
+    "verificationUrl": null,
+    "abstractSnippet": "… public debt, they endanger fiscal sustainability. Without timely reaction to such shocks, ensuring fiscal sustainability … Fiscal rules preserving fiscal sustainability seem more appropriate to …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=587262"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/debt.csv",
+      "resultId": "ystnbN4AeyIJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 61,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-38448889e713",
+    "title": "Did Drug Decriminalization Increase Overdoses",
+    "authors": "D Hall, B Hansen, K Matsuzawa",
+    "year": 2026,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "D Hall, B Hansen, K Matsuzawa - 2026 - nber.org",
+    "doi": null,
+    "url": "https://www.nber.org/papers/w35427",
+    "verificationUrl": null,
+    "abstractSnippet": "… one of the most devastating public health crises in recent history. The … , decriminalization has received relatively little causal analysis, … We find evidence that drug decriminalization led to …",
+    "pdfLinks": [
+      "https://www.nber.org/system/files/working_papers/w35427/w35427.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "SoEsb7tjcTsJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 3,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-ca4523c7e38c",
+    "title": "Drug decriminalization and population mental distress: evidence from Oregon and Washington",
+    "authors": "F Allegrini, T Sonno",
+    "year": 2026,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "F Allegrini, T Sonno - medRxiv, 2026 - medrxiv.org",
+    "doi": null,
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.10.26360079.abstract",
+    "verificationUrl": null,
+    "abstractSnippet": "… for drug possession helps or harms public health is one of the oldest questions in drug policy… Prior causal work on the Oregon and Washington policies has examined overdose mortality…",
+    "pdfLinks": [
+      "https://www.medrxiv.org/content/10.64898/2026.08.10.26360079.full.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "Y3LWXdhwoy8J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 1,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-dcb306d45d4f",
+    "title": "Drug decriminalization, fentanyl, and fatal overdoses in Oregon",
+    "authors": "MJ Zoorob, JN Park, AH Kral, BH Lambdin…",
+    "year": 2024,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "MJ Zoorob, JN Park, AH Kral, BH Lambdin… - JAMA network …, 2024 - jamanetwork.com",
+    "doi": null,
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2823254",
+    "verificationUrl": null,
+    "abstractSnippet": "… These analyses intended to provide researchers, public health … of drug decriminalization, so causal relationships between … ’s unregulated drug supply, we did not find evidence of an …",
+    "pdfLinks": [
+      "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2823254/zoorob_2024_oi_240949_1728419163.83838.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "UkF2trQK2esJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 70,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-5ad08a3e9ddb",
+    "title": "Does drug decriminalization increase unintentional drug overdose deaths?: Early evidence from Oregon Measure 110",
+    "authors": "N Spencer",
+    "year": 2023,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "N Spencer - Journal of Health Economics, 2023 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0167629623000759",
+    "verificationUrl": null,
+    "abstractSnippet": "… the causal effect of drug decriminalization on unintentional drug overdose deaths in a context with relatively poor access to drug … This public health crisis has caused much debate over …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "GbW6woKES24J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 39,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-65a372270df9",
+    "title": "Does Decriminalization Cause More Drug Overdose Deaths",
+    "authors": "N Spencer",
+    "year": 2022,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "N Spencer - Evidence from Oregon Measure, 2022 - economics.utoronto.ca",
+    "doi": null,
+    "url": "https://www.economics.utoronto.ca/public/workingPapers/tecipa-745.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… the causal effect of drug decriminalization on drug overdose … decriminalization was not accompanied by substantial public … remedy of decriminalization must be paired with public health …",
+    "pdfLinks": [
+      "https://www.economics.utoronto.ca/public/workingPapers/tecipa-745.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "8IKjsbSpHOkJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 3,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-fc0cdb7d4c77",
+    "title": "Myths of drug consumption decriminalization: effects of Portuguese decriminalization on violent and drug use mortality",
+    "authors": "LM Llanes, H Zuleta",
+    "year": 2022,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "LM Llanes, H Zuleta - Documento CEDE, 2022 - papers.ssrn.com",
+    "doi": null,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4176498",
+    "verificationUrl": null,
+    "abstractSnippet": "… a causal estimation of the effect of decriminalization on drug-… building evidence around drugs consumption decriminalization … phenomenon from a public health perspective rather than a …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4176498"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "5eAMmWhUpjgJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 7,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-e85b136cf211",
+    "title": "Drug decriminalization policy. Literature review: Models, implementation and outcomes",
+    "authors": "A Unlu",
+    "year": 2020,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "A Unlu - 2020 - academia.edu",
+    "doi": null,
+    "url": "https://www.academia.edu/download/86716904/URN_ISBN_978-952-343-504-9.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… drug policy, which creates not only social injustices at the individual level but also public health … We will first discuss the power and causality mechanism of the evidence. We will then …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "srpfxribRKcJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 72,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-cca5e4c17d44",
+    "title": "… of drug-and cannabinoid-exposure and adverse mental health outcomes in the National Survey of Drug Use and Health: combined geotemporospatial and causal …",
+    "authors": "AS Reece, GK Hulse",
+    "year": 2020,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "drugs",
+    "status": "pending_review",
+    "venue": "AS Reece, GK Hulse - BMC Public Health, 2020 - Springer",
+    "doi": null,
+    "url": "https://link.springer.com/article/10.1186/s12889-020-09748-5",
+    "verificationUrl": null,
+    "abstractSnippet": "… MH deteriorated with cannabis legalization. Cannabis use-MH data are consistent with causal … We find these results to be of great concern not only for the public health community within …",
+    "pdfLinks": [
+      "https://link.springer.com/content/pdf/10.1186/s12889-020-09748-5.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy",
+        "law_institutions"
+      ],
+      "metrics": [],
+      "determinants": [
+        "rule_of_law",
+        "institutional_trust"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "drug",
+        "mental_health",
+        "law"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/drugs.csv",
+      "resultId": "QqVWq0-xoXAJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 28,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-043cb998c2d5",
+    "title": "Spatiotemporal Causal Drivers of Unsheltered Homelessness in the United States",
+    "authors": "M Zaman",
+    "year": 2026,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "M Zaman - Available at SSRN 6673561, 2026 - papers.ssrn.com",
+    "doi": null,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6673561",
+    "verificationUrl": null,
+    "abstractSnippet": "… unsheltered homelessness, while increases in emergency shelter … Policy responses should therefore address housing … homeless population dominate unsheltered homelessness, …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6673561"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "bTqPcDB2P9EJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-87927bd7cc2a",
+    "title": "Three Essays on Homelessness Policy, Federal Housing Assistance, and Rental Market Dynamics in the United States",
+    "authors": "L Maddock",
+    "year": 2026,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "L Maddock - 2026 - search.proquest.com",
+    "doi": null,
+    "url": "https://search.proquest.com/openview/c6274ff8b6604665f8470c27faa972ee/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "verificationUrl": null,
+    "abstractSnippet": "… data systems underlying policy evaluation remain … causal effect of combined Continuum of Care and Emergency Solutions Grant funding on both reported homelessness and shelter…",
+    "pdfLinks": [
+      "https://api.mountainscholar.org/server/api/core/bitstreams/42bf44ff-5a62-4f07-bc0b-f487b4f26f54/content"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "kQn4dqFsgyQJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-1ce15b261354",
+    "title": "Health and Policy Associations of Homelessness in the United States",
+    "authors": "R Awasthi, V Saxena, A Nagori, LS Dhingra…",
+    "year": 2022,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "R Awasthi, V Saxena, A Nagori, LS Dhingra… - medRxiv, 2022 - medrxiv.org",
+    "doi": null,
+    "url": "https://www.medrxiv.org/content/10.1101/2022.10.14.22281088.abstract",
+    "verificationUrl": null,
+    "abstractSnippet": "… with the provision of shelter in young adults experiencing homelessness (p<0.001)… causality and counterfactual analysis to evaluate the impact of the associated factors of homelessness…",
+    "pdfLinks": [
+      "https://www.medrxiv.org/content/medrxiv/early/2022/10/17/2022.10.14.22281088.full.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "xPHceaHBP6EJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 0,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-9c3fee424456",
+    "title": "Accommodation‐based interventions for individuals experiencing, or at risk of experiencing, homelessness",
+    "authors": "C Keenan, S Miller, J Hanratty, T Pigott…",
+    "year": 2021,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "C Keenan, S Miller, J Hanratty, T Pigott… - Campbell Systematic …, 2021 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/CL2.1165",
+    "verificationUrl": null,
+    "abstractSnippet": "… The qualitative data presents one evaluation based on an inter… of the evaluations was average and did not directly evaluate … of support and do not place rules on the person receiving the …",
+    "pdfLinks": [
+      "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cl2.1165"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "c1bULrUMKioJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 66,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-7982da67ad64",
+    "title": "Policies to reduce and prevent homelessness: What we know and gaps in the research",
+    "authors": "WN Evans, DC Phillips, K Ruffini",
+    "year": 2021,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "WN Evans, DC Phillips, K Ruffini - Journal of Policy Analysis …, 2021 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pam.22283",
+    "verificationUrl": null,
+    "abstractSnippet": "… causal impact of existing strategies on outcomes of interest, especially those from randomized controlled trial (RCT) evaluations … housing could effectively house chronically homeless …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "D-X_tPw8mi8J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 100,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-ef0a3eac4436",
+    "title": "From empirical analysis to public policy: Evaluating housing systems for homeless youth",
+    "authors": "H Chan, E Rice, P Vayanos, M Tambe…",
+    "year": 2018,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "H Chan, E Rice, P Vayanos, M Tambe… - … European Conference on …, 2018 - Springer",
+    "doi": null,
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-10997-4_5",
+    "verificationUrl": null,
+    "abstractSnippet": "… We then infer the communities’ decision rules for assigning … homelessness outcome of homeless youth. In Sect. 8, we present our policy recommendations to the HUD and housing …",
+    "pdfLinks": [
+      "https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2018/wp-content/uploads/2018/09/635.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "EuT6TJfnogMJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 16,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-d373aabe29c7",
+    "title": "Intergovernmental alignment, program effectiveness, and US homelessness policy",
+    "authors": "D Lee, M McGuire",
+    "year": 2017,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "D Lee, M McGuire - Publius: The Journal of Federalism, 2017 - academic.oup.com",
+    "doi": null,
+    "url": "https://academic.oup.com/publius/article-abstract/47/4/622/3958333",
+    "verificationUrl": null,
+    "abstractSnippet": "… policy and program evaluation. We then introduce the federal … , long-term housing properties to homeless individuals. We … , one cannot expect to address causality from our empirical …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "Kv1RZF9s3V8J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 23,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-9de03ef4c1c0",
+    "title": "Assessing the causal effect of section 8 housing vouchers as the active ingredient for decreasing homelessness in veterans with mental illness",
+    "authors": "SM Marcus, J Weaver, S Lim, N Duan…",
+    "year": 2012,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "housing",
+    "status": "pending_review",
+    "venue": "SM Marcus, J Weaver, S Lim, N Duan… - Health Services and …, 2012 - Springer",
+    "doi": null,
+    "url": "https://link.springer.com/article/10.1007/s10742-012-0100-3",
+    "verificationUrl": null,
+    "abstractSnippet": "… , we focus on evaluating the causal effect of using a housing voucher (a Section 8 federal housing subsidy), which has been proposed as the active ingredient in the Housing and Urban …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "social_policy"
+      ],
+      "metrics": [],
+      "determinants": [
+        "wealth_gap",
+        "demographics"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "housing",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/housing.csv",
+      "resultId": "Qv6L7PubqhYJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 5,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-1524cf20bb56",
+    "title": "Tax incidence anomalies",
+    "authors": "Y Benzarti",
+    "year": 2025,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "Y Benzarti - Annual Review of Economics, 2025 - annualreviews.org",
+    "doi": null,
+    "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081324-085805",
+    "verificationUrl": null,
+    "abstractSnippet": "… labor response to labor supply, these studies implicitly assume that the incidence of labor taxes … the common wisdom that labor supply bears most of the incidence of labor taxes, the …",
+    "pdfLinks": [
+      "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081324-085805?crawler=true&mimetype=application/pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "qldzuN6L6e8J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 49,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-0db426e3af64",
+    "title": "Optimal income taxation",
+    "authors": "L Kaplow",
+    "year": 2024,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "L Kaplow - Journal of Economic Literature, 2024 - aeaweb.org",
+    "doi": null,
+    "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20221647",
+    "verificationUrl": null,
+    "abstractSnippet": "… of the income tax schedule, myopic labor supply, and the … Analysis of the optimal taxation of labor and capital income has … two regimes involves only the tax burden on the riskless, real …",
+    "pdfLinks": [
+      "https://www.nber.org/system/files/working_papers/w30199/w30199.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "rpvPpUV7kl8J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 66,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-408f1cc1198b",
+    "title": "Recent research on labor supply: Implications for tax and transfer policy",
+    "authors": "MP Keane",
+    "year": 2022,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "MP Keane - Labour Economics, 2022 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927537121000610",
+    "verificationUrl": null,
+    "abstractSnippet": "… In particular, only a few papers in the optimal tax literature – most of which I discuss below – rely on labor supply models that account for aspects of labor supply that recent work finds to …",
+    "pdfLinks": [
+      "https://unsworks.unsw.edu.au/server/api/core/bitstreams/960dcb86-30f8-478f-b8a7-1a3215f0cdc7/content"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "jAQ5BAco2pUJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 65,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-766ba43ff820",
+    "title": "Nonlinear tax incidence and optimal taxation in general equilibrium",
+    "authors": "D Sachs, A Tsyvinski, N Werquin",
+    "year": 2020,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "D Sachs, A Tsyvinski, N Werquin - Econometrica, 2020 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA14681",
+    "verificationUrl": null,
+    "abstractSnippet": "… Agents choose their labor supply optimally given their wage and the tax … optimum taxes, whereas we study more generally the tax incidence problem by extending the variational, or “tax …",
+    "pdfLinks": [
+      "https://www.nber.org/system/files/working_papers/w22646/w22646.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "Uh9gpnOQDdwJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 169,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-b4e40b2319a0",
+    "title": "Labor supply and taxation",
+    "authors": "R Blundell",
+    "year": 2016,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "R Blundell - 2016 - books.google.com",
+    "doi": null,
+    "url": "https://books.google.com/books?hl=en&lr=&id=5DRADQAAQBAJ&oi=fnd&pg=PP1&dq=optimal+taxation+tax+incidence+labor+supply&ots=y9oVLk86NU&sig=EXYSeoy4p4EMH09mTX9SNASRTyI",
+    "verificationUrl": null,
+    "abstractSnippet": "… increasing the fiscal burden on the top 10% of earners. Importantly, the proposal would … design and optimal taxation comes into play – 'Implications form theory from optimal policy design…",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "_cCzk4YJ3BUJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 33,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-675503ee09fa",
+    "title": "Labor supply and taxes: A survey",
+    "authors": "MP Keane",
+    "year": 2011,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "MP Keane - Journal of Economic Literature, 2011 - aeaweb.org",
+    "doi": null,
+    "url": "https://www.aeaweb.org/articles?id=10.1257/jel.49.4.961",
+    "verificationUrl": null,
+    "abstractSnippet": "… labor supply literature with a particular focus on what it implies about the elasticity of labor supply with respect to wages and taxes.… summary of the “optimal taxation” literature, pioneered …",
+    "pdfLinks": [
+      "https://gattonweb.uky.edu/Faculty/Ziliak/Keane_JEL_2011.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "LWXKj88MwkgJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 1053,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-12c5fbf1dda2",
+    "title": "Tax incidence",
+    "authors": "D Fullerton, GE Metcalf",
+    "year": 2002,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "D Fullerton, GE Metcalf - Handbook of public economics, 2002 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S1573442002800052",
+    "verificationUrl": null,
+    "abstractSnippet": "… based on the relative elasticities of demand and supply 12. … the labor supply elasticity and primitive preference parameters. … We can now interpret the labor market constraint in Equation (…",
+    "pdfLinks": [
+      "https://www.nber.org/system/files/working_papers/w8829/w8829.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "uYNkDlM9PfsJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 934,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-6a4a4876c254",
+    "title": "Tax incidence",
+    "authors": "LJ Kotlikoff, LH Summers",
+    "year": 1987,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "tax",
+    "status": "pending_review",
+    "venue": "LJ Kotlikoff, LH Summers - Handbook of public economics, 1987 - Elsevier",
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S1573442087800113",
+    "verificationUrl": null,
+    "abstractSnippet": "… , taxes affect retirement ages, or the elasticity of labor supply differs at different ages. To see this, assume that labor supply in … Denote by L1 and L2 firstand second-period labor supply, …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [],
+      "determinants": [
+        "debt_credit",
+        "wealth_gap"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/tax.csv",
+      "resultId": "ab2YxR2B6pgJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 511,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-005ba8bec1d8",
+    "title": "Voting behavior as social action: Habits, norms, values, and rationality in electoral participation",
+    "authors": "R Becker",
+    "year": 2023,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "R Becker - Rationality and Society, 2023 - journals.sagepub.com",
+    "doi": null,
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10434631221142733",
+    "verificationUrl": null,
+    "abstractSnippet": "… contributes substantially to explaining voter turnout (see the Pseudo-R 2 values of the Models 3 and 4). The other ideal types of voting behavior account for the majority of voter turnout. …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "9VLpM58bfWYJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 48,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-1d34da6b8079",
+    "title": "The differential effects of stress on voter turnout",
+    "authors": "HJG Hassell, JE Settle",
+    "year": 2017,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "HJG Hassell, JE Settle - Political Psychology, 2017 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/pops.12344",
+    "verificationUrl": null,
+    "abstractSnippet": "… relationship between stressors in their individual life and the political process. As such, we expect nonhabitual voters’ voting behavior will decrease when exposed to stress. To these …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2302102"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "1hoJquyr8QQJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 70,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-2887c678bfc8",
+    "title": "Entering politics: General self‐efficacy and voting behavior among young people",
+    "authors": "M Condon, M Holleque",
+    "year": 2013,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "M Condon, M Holleque - Political Psychology, 2013 - Wiley Online Library",
+    "doi": null,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/pops.12019",
+    "verificationUrl": null,
+    "abstractSnippet": "… the effect of general selfefficacy on voting behavior among young, first-time voters. We find that general self-efficacy has a positive effect on voter turnout, and this effect is strongest for …",
+    "pdfLinks": [],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "IpbcBGkDdwIJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 185,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-aaa6b82921ad",
+    "title": "Turnout as a habit",
+    "authors": "JH Aldrich, JM Montgomery, W Wood",
+    "year": 2011,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "JH Aldrich, JM Montgomery, W Wood - Political behavior, 2011 - Springer",
+    "doi": null,
+    "url": "https://link.springer.com/article/10.1007/s11109-010-9148-3",
+    "verificationUrl": null,
+    "abstractSnippet": "… These individuals would be only vaguely aware of the election, and their non-voting behavior would not be the result of any intentional decision. However, our current theoretical …",
+    "pdfLinks": [
+      "http://sites.duke.edu/aldrich/files/2011/09/Turnout-as-Habit-.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "tKORt4Uoy0sJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 320,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-923a0e8cf2e8",
+    "title": "The psychological underpinnings of political behavior",
+    "authors": "JA Krosnick, PS Visser, J Harder",
+    "year": 2010,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "JA Krosnick, PS Visser, J Harder - Handbook of social psychology, 2010 - stanford.edu",
+    "doi": null,
+    "url": "https://web.stanford.edu/dept/communication/faculty/krosnick/docs/2009/2009%20Handbook%20of%20Social%20Psychology.pdf",
+    "verificationUrl": null,
+    "abstractSnippet": "… underpinnings and consequences of behaviors that entail the … Much political psychology explains political phenomena by … to turn out on Election Day, whereas the more difficult voting is …",
+    "pdfLinks": [
+      "https://web.stanford.edu/dept/communication/faculty/krosnick/docs/2009/2009%20Handbook%20of%20Social%20Psychology.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "EvYmDltWhUMJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 87,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-58aca45478db",
+    "title": "Why do people vote? A psychological analysis of the causes of voter turnout",
+    "authors": "J Harder, JA Krosnick",
+    "year": 2008,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "J Harder, JA Krosnick - Journal of Social Issues, 2008 - Wiley Online Library",
+    "doi": null,
+    "url": "https://spssi.onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-4560.2008.00576.x",
+    "verificationUrl": null,
+    "abstractSnippet": "… One of the most fundamental questions challenging political psychologists is why citizens in a … Increasing voting behavior by asking people if they expect to vote. Journal of Applied …",
+    "pdfLinks": [
+      "https://web.stanford.edu/dept/communication/faculty/krosnick/docs/2008/2008%20Turnout%20Lit%20Review.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "L7ga5qym2s0J",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 364,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-0c5d7aaa887d",
+    "title": "Habitual voting and behavioral turnout",
+    "authors": "JH Fowler",
+    "year": 2006,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "JH Fowler - The Journal of Politics, 2006 - journals.uchicago.edu",
+    "doi": null,
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1111/j.1468-2508.2006.00410.x",
+    "verificationUrl": null,
+    "abstractSnippet": "… “there is a longstanding agreement that voting behavior is habitual” (2002, 42)… political participation habits. Studies of cohort and age effects on turnout also suggest that voting behavior …",
+    "pdfLinks": [
+      "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1007995"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "1FvakavoxPYJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 274,
+      "searchTime": "unknown"
+    }
+  },
+  {
+    "id": "discovery-62d2ba6685b4",
+    "title": "Habit formation and political behaviour: Evidence of consuetude in voter turnout",
+    "authors": "DP Green, R Shachar",
+    "year": 2000,
+    "type": "paper",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "DP Green, R Shachar - British Journal of Political Science, 2000 - cambridge.org",
+    "doi": null,
+    "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/habit-formation-and-political-behaviour-evidence-of-consuetude-in-voter-turnout/4F834B816865D4ED0CE7EEB6C0A710CF",
+    "verificationUrl": null,
+    "abstractSnippet": "… 21 In a similar vein, one could attribute some of the persistence in voting patterns to the fact that voter turnout is misreported in similar ways over time. However, we do not find any …",
+    "pdfLinks": [
+      "https://www.academia.edu/download/49312000/Habit_Formation_and_Political_Behaviour_20161003-1100-lakqb6.pdf"
+    ],
+    "relevance": "Search-discovered candidate; bibliographic identity, full text, methods and mapping still require review.",
+    "cautions": [
+      "Do not infer a causal coefficient from this metadata or abstract snippet.",
+      "Citation count is mutable discovery metadata, not evidence quality."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "institutional_trust",
+        "polarization"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "United States"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "scholar",
+      "sourceFile": "/mnt/agents/output/.work/observatory-scholar/voting.csv",
+      "resultId": "7Fk3R3sb63IJ",
+      "observedOn": "2026-12-07",
+      "citationsAtDiscovery": 417,
+      "searchTime": "unknown"
+    }
+  }
+]

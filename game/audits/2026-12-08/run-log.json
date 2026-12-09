@@ -1,0 +1,1748 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "daily-2026-12-08-v083-release",
+  "date": "2026-12-08",
+  "kind": "daily",
+  "status": "complete",
+  "started_at": "2026-12-09T05:25:15.775Z",
+  "finished_at": "2026-12-09T05:56:33.071Z",
+  "timezone": "America/Chicago",
+  "source": {
+    "repository": "pjrny/PoliSim-DBE-Game",
+    "branch": "release/v0.8.3-audit",
+    "commit": null,
+    "dirty": true,
+    "source_root": "game",
+    "candidate_version": "v0.8.3",
+    "matches_audited_candidate": true
+  },
+  "code_hashes": {
+    "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+    "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+    "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+    "game/replay_historical_decisions.js": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+    "game/observatory/run_accuracy.js": "5ee7c2ae61192396ea39aa94117d34dd23effd925e7187eefc80869fa2023b24",
+    "game/observatory/lib/counterfactuals.js": "9251cec76bed4cff69d55e3adaee12e3a5edbcfcb9c00f96e0c321f6f2d179c6",
+    "game/observatory/lib/error_scorer.js": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+    "game/observatory/lib/promotion_gates.js": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+    "game/observatory/scripts/collect_research.py": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+    "game/observatory/scripts/build_deck_data.py": "fc56e556fb2105af6e755eb17492cc45c3219c9a6ad5adf698f829129b410618",
+    "game/package-lock.json": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+    "game/formal/PoliSimDBE/Core.lean": "bc92a6e1c25fda989668f10cc8f8009f59880468fc50682774ecc0a74f27a974",
+    "game/formal/PoliSimDBE.lean": "0fd68ea32ececa99bb4f766391ff8a07780b406290fd3af15d5fecad8eb59601",
+    "game/formal/PrintAxioms.lean": "ab96fdee8e362c1cbbadffe60fda0b3e77ebbab004a288686341d2530be39fc9",
+    "game/formal/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "game/formal/lakefile.lean": "b71c5d06012e3c6e7a2659926dd0eab4af7c619ce5bf063dbe5d2ac56f24b07a",
+    "game/scripts/build_lean_verification.js": "c282991195b37dd77657e0b25cfdcf43df66e149640f87a3327400f438554c2e",
+    "game/formal/lake-manifest.json": "c155576bef016523c1dede49f3c0ea0b2cd778f1154bf5724ea6d17d4645acb8"
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test.txt",
+      "duration_seconds": 49.709
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_time_macro.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_time_macro.txt",
+      "duration_seconds": 0.38
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "fiscal_test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/fiscal_test.txt",
+      "duration_seconds": 0.491
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_finance_corrections.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_finance_corrections.txt",
+      "duration_seconds": 0.736
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_media_outcomes.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_media_outcomes.txt",
+      "duration_seconds": 0.406
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_industrial_dynamics.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_industrial_dynamics.txt",
+      "duration_seconds": 17.375
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_campaign_cadence.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_campaign_cadence.txt",
+      "duration_seconds": 0.977
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_vnext_integration.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_vnext_integration.txt",
+      "duration_seconds": 10.54
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_nightly_rules.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_nightly_rules.txt",
+      "duration_seconds": 12.936
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_ai_isolation.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_ai_isolation.txt",
+      "duration_seconds": 0.674
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_candidate_elections.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_candidate_elections.txt",
+      "duration_seconds": 1.75
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_election_resolution.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_election_resolution.txt",
+      "duration_seconds": 0.743
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_court.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_court.txt",
+      "duration_seconds": 0.702
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "support_vnext_test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/support_vnext_test.txt",
+      "duration_seconds": 0.497
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_theme_static.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_theme_static.txt",
+      "duration_seconds": 0.201
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_vice_balance.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_vice_balance.txt",
+      "duration_seconds": 0.624
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_weekly_events.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_weekly_events.txt",
+      "duration_seconds": 8.122
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "validate.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/validate.txt",
+      "duration_seconds": 0.671
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "observatory/tests/test_accuracy.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/observatory-tests-test_accuracy.txt",
+      "duration_seconds": 11.728
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "test_browser_controls.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/test_browser_controls.txt",
+      "duration_seconds": 55.712
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+        "scripts/validate_research_log.js",
+        "operations/research-log.example.json"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/release-checks/research-log-schema.txt",
+      "duration_seconds": 0.636
+    },
+    {
+      "argv": [
+        "node",
+        "run_nightly.js",
+        "10",
+        "2026-12-08",
+        "reports"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/nightly.txt",
+      "duration_seconds": 47.902
+    },
+    {
+      "argv": [
+        "node",
+        "run_nightly.js",
+        "10",
+        "2026-12-08",
+        ".replay-tmp/reports"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/reproducibility-nightly.txt",
+      "duration_seconds": 97.454
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/observatory-unit-tests.txt",
+      "duration_seconds": 7.522
+    },
+    {
+      "argv": [
+        "node",
+        "run_accuracy.js",
+        "--date",
+        "2026-12-08",
+        "--game-root",
+        ".."
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/accuracy-run.txt",
+      "duration_seconds": 14.734
+    },
+    {
+      "argv": [
+        "python",
+        "scripts/collect_research.py",
+        "--date",
+        "2026-12-08"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/collect-research.txt",
+      "duration_seconds": 7.92
+    },
+    {
+      "argv": [
+        "python",
+        "scripts/build_deck_data.py",
+        "--date",
+        "2026-12-08"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-08/build-deck.txt",
+      "duration_seconds": 4.269
+    }
+  ],
+  "configuration": {
+    "scenarios": [
+      "gfc2008",
+      "realign2016",
+      "dbe2030"
+    ],
+    "personas": [
+      "humanitarian",
+      "statesman",
+      "nationalist",
+      "machine",
+      "machiavelli"
+    ],
+    "seeds": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "cadence": "quarterly",
+    "turns": 60,
+    "counterfactual_decision_turn": 6,
+    "counterfactual_horizon_turns": 12
+  },
+  "artifacts": [
+    {
+      "path": "game/reports/2026-12-08/traces.json",
+      "sha256": "ccd7956fa36a545777354f8f157f6997d45d4f8e8e2afab78ea9fe7ff1184500",
+      "bytes": 11506572,
+      "media_type": "application/json",
+      "role": "nightly-data-of-record-local-not-committed"
+    },
+    {
+      "path": "game/reports/2026-12-08/summary.md",
+      "sha256": "101285529fcb9a2deed2dc17a70b11f3af2ac24ce76790c2499e1eba22a9e150",
+      "bytes": 8144,
+      "media_type": "text/markdown",
+      "role": "nightly-digest"
+    },
+    {
+      "path": "game/reports/2026-12-08/meta.json",
+      "sha256": "904bff833a09f2731157bc015ad51d333465c6817b4d8798f528d519aa0067db",
+      "bytes": 243,
+      "media_type": "application/json",
+      "role": "nightly-metadata"
+    },
+    {
+      "path": "game/reports/2026-12-08/report.html",
+      "sha256": "9a24b31994c793e89131ce3330d9edaadf217ca3c8af7dd6f20efcf8d5037cdc",
+      "bytes": 776888,
+      "media_type": "text/html",
+      "role": "nightly-full-report"
+    },
+    {
+      "path": "game/reports/2026-12-08/report-committed.html",
+      "sha256": "c7aefd4e5b528ca6b44d86b719a6c3c4bf3429338f30124a9e42e37ddc83e7bd",
+      "bytes": 30862,
+      "media_type": "text/html",
+      "role": "nightly-compact-report"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/accuracy.json",
+      "sha256": "2453eded9348ae08058f72a00714002fc2f701364855994ecf81c0fc07ab9fe6",
+      "bytes": 24556,
+      "media_type": "application/json",
+      "role": "historical-replay-scores"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/replay_historical_decisions.json",
+      "sha256": "cdd831200d9587d1a6a5a332e16f83ba320c8c6e39d19ca526986321282b0eb6",
+      "bytes": 212844,
+      "media_type": "application/json",
+      "role": "historical-replay-data"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/counterfactuals.json",
+      "sha256": "43911a49dca010a52c158d9a889d3d5e5bda53de67327f9d486074601c84fe74",
+      "bytes": 141384,
+      "media_type": "application/json",
+      "role": "counterfactual-summary"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/counterfactuals_trajectories.json",
+      "sha256": "dbfae8cc1b50bb4a54625c6abb846dff2d13cbf13aa9fc8aa87f086f1dbe44d5",
+      "bytes": 576223,
+      "media_type": "application/json",
+      "role": "counterfactual-trajectories"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/historical_decision_coverage.json",
+      "sha256": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "bytes": 51312,
+      "media_type": "application/json",
+      "role": "coverage-input-snapshot"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-08/promotion_gate_tests.json",
+      "sha256": "e326f06e45f1f13ab12c1cc956a3012cfd92ba28deed5a45f78e1625490c4f1c",
+      "bytes": 3224,
+      "media_type": "application/json",
+      "role": "promotion-rejection-tests"
+    },
+    {
+      "path": "game/audits/2026-12-08/reproducibility-nightly.txt",
+      "sha256": "d94413f395b3a1df5e1f6d8fb63c30be2e12a8852df35aec5747391cdf7f9ef6",
+      "bytes": 803,
+      "media_type": "text/plain",
+      "role": "same-source-replay-log"
+    },
+    {
+      "path": "game/social/2026-12-08/realign2016-nationalist-s2-card.png",
+      "sha256": "9e06b3ce9bd15212029fdaabbb9c224df9176745e2413f0bf1acfb852a490bf0",
+      "bytes": 150717,
+      "media_type": "image/png",
+      "role": "unpublished-social-image"
+    },
+    {
+      "path": "game/research/papers/2026-12-08/PoliSim-DBE-research-draft.md",
+      "sha256": "5b55a30c591b824e9bcb041af9dd1d1c4b856aee95fbc538fac5bf8089828225",
+      "bytes": 30088,
+      "media_type": "text/markdown",
+      "role": "archived-v0.8.2-methods-draft"
+    },
+    {
+      "path": "game/formal/verification/lean-verification.json",
+      "sha256": "135ea7bfdb8b00d790edbbf01fcea66121f39d1d62ee3b5104504b009a027049",
+      "bytes": 5591,
+      "media_type": "application/json",
+      "role": "lean-verification-record"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-compile.txt",
+      "sha256": "054d8751e7e700b275172e31d6efc98abe2bcbecae8f842426ab331a6092c999",
+      "bytes": 176,
+      "media_type": "text/plain",
+      "role": "lean-compile-build-log"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-axioms.txt",
+      "sha256": "d32f1f3dfcccaf0c7da9f5102c9eedc70c4c16ee09553ff02cf7cef5aefbf226",
+      "bytes": 1019,
+      "media_type": "text/plain",
+      "role": "lean-axiom-audit-log"
+    },
+    {
+      "path": "game/audits/2026-12-08/http-preview.json",
+      "sha256": "86e85168d29a3228ac4bdc0c1380898a34a41620ccab1bdd2d82bb6e5962b834",
+      "bytes": 1366,
+      "media_type": "application/json",
+      "role": "http-preview-and-download-verification"
+    }
+  ],
+  "tests": [
+    {
+      "suite": "test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "d360b64cc4e84f1e759dd2383767922bb76f6fe1701697e7c30b629a75274755"
+    },
+    {
+      "suite": "test_time_macro.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "9a3b11ce1e1bad305a2e0928b4c4ae89a501d7fc0e1e347c075c399c74ac284f"
+    },
+    {
+      "suite": "fiscal_test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "58fd73678b8d8cdc592c1bcd35127fbafe70aaa9886f68cfb9db12387a8e00ac"
+    },
+    {
+      "suite": "test_finance_corrections.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "10b3dbc0c42a9632366d93ae3443879e825ffcf6af597d5da47f50461fed71b0"
+    },
+    {
+      "suite": "test_media_outcomes.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "1c32265b1b7d5973fe42b562ae76f9305540203f97540721d23ad9b2fab700d9"
+    },
+    {
+      "suite": "test_industrial_dynamics.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "6b71417493335501569182658c46b75ac2571550641bca518030ebe86ad3a94b"
+    },
+    {
+      "suite": "test_campaign_cadence.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "8ee6b2009b8a2087a4761a79e03bdb5bf13f5595640e1cc46966a352e04cf7d7"
+    },
+    {
+      "suite": "test_vnext_integration.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "8e6b2714f5bfad1be9deb11ad30832bcbf4cbf159126d260422b02331d519a21"
+    },
+    {
+      "suite": "test_nightly_rules.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "005577560096ec58d8c5e42297f0327edff6f8363ce7828dd1e25f3192a6db1f"
+    },
+    {
+      "suite": "test_ai_isolation.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "9cb0a41f7a91975d1ed2734c5c0b4363a99203a9b6146e2122bf0f470a47aef4"
+    },
+    {
+      "suite": "test_candidate_elections.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "6400da5286f5fb3d32de30115c47e03fc38f2752a7108106a62a5aa78f646bc0"
+    },
+    {
+      "suite": "test_election_resolution.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "2f56c2631ba57520c84e77663d0e45e6b23a61ce3c2725a71c7f7968b5d6f5d2"
+    },
+    {
+      "suite": "test_court.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "bca5aa8d6a29722764563f39f1e2817c84367ad7fb253fa0c9a6bf4a33d95b40"
+    },
+    {
+      "suite": "support_vnext_test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "634ab4ce1caa3f07477bdc9b91769af6a40bae1e60b15881be536100b0e1d2bf"
+    },
+    {
+      "suite": "test_theme_static.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "cd38bd61ba93106400e84eb3aa9bc5e9f5baaeabb5b411581d656d2c0fdfd5a8"
+    },
+    {
+      "suite": "test_vice_balance.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "886dd00c0379f6935f75ac83c811fb1714c86d6a170903595058337f953101a4"
+    },
+    {
+      "suite": "test_weekly_events.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "a6b196ef55d61f8932ef08f620607726661301df642d2549ac41034a359f8209"
+    },
+    {
+      "suite": "validate.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "fcdd767e17f90b0f9d0a91ad548a79fdebb51ea45dc816101dbca483f140c39e"
+    },
+    {
+      "suite": "observatory/tests/test_accuracy.js",
+      "status": "passed",
+      "passed": 1270,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "713a0d50c4151d2d64714a98b9715b3dcc11421223168c88900a10bcff467e2f"
+    },
+    {
+      "suite": "test_browser_controls.js",
+      "status": "passed",
+      "passed": 92,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "1e912382e00ebaed105e4bf81e75d61af7fe6b0c89fd7474b57801778e403c20"
+    },
+    {
+      "suite": "research-log.schema.json + example",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see the complete archived output."
+      ],
+      "log_sha256": "0a46c9cf17ee13db6a47f6e19610f6a31e4fa1df60653f71ebb779c0d4d2e0f6"
+    },
+    {
+      "suite": "observatory Python unittest",
+      "status": "passed",
+      "passed": 9,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed OK from unittest discover."
+      ],
+      "log_sha256": "0f13979c1c1cc406df23a5ea286f6374dc1f0b445fbd95b4c52475d794075047"
+    }
+  ],
+  "metrics": {
+    "run_count": 150,
+    "flags_by_rule": {
+      "B": 1,
+      "C": 150
+    },
+    "noop_debt_gdp_delta_points": {
+      "gfc2008": 49.579386243876,
+      "realign2016": 71.69524602090934,
+      "dbe2030": 98.8151200063619
+    },
+    "replay_errors": [
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:gdp_level",
+        "n": 9,
+        "mae": 149.24330254161558,
+        "rmse": 187.00875578670255,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:gdp_nominal",
+        "n": 9,
+        "mae": 175.9992547403397,
+        "rmse": 229.62696742324823,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:unemployment",
+        "n": 9,
+        "mae": 1.2893129681032773,
+        "rmse": 1.5063016217732084,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:debt_gdp",
+        "n": 9,
+        "mae": 13.895805349893818,
+        "rmse": 14.887853139248822,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:inflation",
+        "n": 9,
+        "mae": 0.7694197050148525,
+        "rmse": 0.9296568456032592,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:revenue_bn",
+        "n": 9,
+        "mae": 119.154253217998,
+        "rmse": 150.14406217901487,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:outlays_bn",
+        "n": 9,
+        "mae": 200.07042764114306,
+        "rmse": 266.88942913694177,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:gdp_level",
+        "n": 8,
+        "mae": 216.36162634446464,
+        "rmse": 273.4167321417219,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:gdp_nominal",
+        "n": 8,
+        "mae": 1232.2042157265773,
+        "rmse": 1557.759517224559,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:unemployment",
+        "n": 8,
+        "mae": 1.7092152947262291,
+        "rmse": 1.7377700975265284,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:debt_gdp",
+        "n": 8,
+        "mae": 20.722772044140598,
+        "rmse": 21.52791338613176,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:inflation",
+        "n": 8,
+        "mae": 1.7195205586029527,
+        "rmse": 2.617043114213285,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:med_income",
+        "n": 8,
+        "mae": 3163.605227294209,
+        "rmse": 3642.2369114484477,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:revenue_bn",
+        "n": 8,
+        "mae": 322.68413955606,
+        "rmse": 431.3677330898282,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:outlays_bn",
+        "n": 8,
+        "mae": 501.0596326440673,
+        "rmse": 557.034587646855,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:homelessness",
+        "n": 9,
+        "mae": 20.85153995038498,
+        "rmse": 23.561412399247285,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:overdoses",
+        "n": 9,
+        "mae": 1896.0559376519684,
+        "rmse": 2301.7283229338227,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:incarcerated",
+        "n": 9,
+        "mae": 0.014657453986796002,
+        "rmse": 0.01738072413315091,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:homelessness",
+        "n": 8,
+        "mae": 46.345419067441455,
+        "rmse": 79.51174986677438,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:overdoses",
+        "n": 8,
+        "mae": 5865.2963817471755,
+        "rmse": 6629.185374385406,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:incarcerated",
+        "n": 8,
+        "mae": 0.11057263949073054,
+        "rmse": 0.14759464228613423,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:med_income",
+        "n": 8,
+        "mae": 3163.605227294209,
+        "rmse": 3642.2369114484477,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:education",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:innovation",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:competitiveness",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:military",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:trade",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:output",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:fincenter",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:reserve_fx",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:education",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 4.911720676097125,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:innovation",
+        "n": 8,
+        "mae": 4.150521571284809,
+        "rmse": 4.219529792489625,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:competitiveness",
+        "n": 8,
+        "mae": 12.674739214357572,
+        "rmse": 12.777661460712693,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:military",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 3.952847075210474,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:trade",
+        "n": 8,
+        "mae": 1.375,
+        "rmse": 1.9685019685029528,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:output",
+        "n": 8,
+        "mae": 24.888991528845068,
+        "rmse": 25.105840118228265,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:fincenter",
+        "n": 8,
+        "mae": 3.95510431425706,
+        "rmse": 4.0417615691892825,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:reserve_fx",
+        "n": 8,
+        "mae": 16.520026078564396,
+        "rmse": 16.644244422645542,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:gdp_level",
+        "n": 9,
+        "mae": 149.24330254161558,
+        "rmse": 187.00875578670255,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:gdp_nominal",
+        "n": 9,
+        "mae": 175.9992547403397,
+        "rmse": 229.62696742324823,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:unemployment",
+        "n": 9,
+        "mae": 1.2893129681032773,
+        "rmse": 1.5063016217732084,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:debt_gdp",
+        "n": 9,
+        "mae": 13.895805349893818,
+        "rmse": 14.887853139248822,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:inflation",
+        "n": 9,
+        "mae": 0.7694197050148525,
+        "rmse": 0.9296568456032592,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:revenue_bn",
+        "n": 9,
+        "mae": 119.154253217998,
+        "rmse": 150.14406217901487,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:outlays_bn",
+        "n": 9,
+        "mae": 200.07042764114306,
+        "rmse": 266.88942913694177,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:gdp_level",
+        "n": 8,
+        "mae": 210.71385667318282,
+        "rmse": 264.8632090946514,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:gdp_nominal",
+        "n": 8,
+        "mae": 1220.794403088145,
+        "rmse": 1538.9820920680365,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:unemployment",
+        "n": 8,
+        "mae": 1.6979903765410116,
+        "rmse": 1.72578757881932,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:debt_gdp",
+        "n": 8,
+        "mae": 20.589846789071963,
+        "rmse": 21.401363355954786,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:inflation",
+        "n": 8,
+        "mae": 1.7155315412028298,
+        "rmse": 2.6135025486897265,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:med_income",
+        "n": 8,
+        "mae": 3148.409092165737,
+        "rmse": 3628.2627906280914,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:revenue_bn",
+        "n": 8,
+        "mae": 318.6550430242273,
+        "rmse": 425.8445678057444,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:outlays_bn",
+        "n": 8,
+        "mae": 470.6380867121718,
+        "rmse": 521.0396765634281,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:homelessness",
+        "n": 9,
+        "mae": 20.85153995038498,
+        "rmse": 23.561412399247285,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:overdoses",
+        "n": 9,
+        "mae": 1896.0559376519684,
+        "rmse": 2301.7283229338227,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:incarcerated",
+        "n": 9,
+        "mae": 0.014657453986796002,
+        "rmse": 0.01738072413315091,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:homelessness",
+        "n": 8,
+        "mae": 46.407643515431374,
+        "rmse": 79.60930237193018,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:overdoses",
+        "n": 8,
+        "mae": 5865.2963817471755,
+        "rmse": 6629.185374385406,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:incarcerated",
+        "n": 8,
+        "mae": 0.11057263949073054,
+        "rmse": 0.14759464228613423,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:med_income",
+        "n": 8,
+        "mae": 3148.409092165737,
+        "rmse": 3628.2627906280914,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:education",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:innovation",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:competitiveness",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:military",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:trade",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:output",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:fincenter",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:reserve_fx",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:education",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 4.911720676097125,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:innovation",
+        "n": 8,
+        "mae": 4.150521571284809,
+        "rmse": 4.219529792489625,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:competitiveness",
+        "n": 8,
+        "mae": 12.674739214357572,
+        "rmse": 12.777661460712693,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:military",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 3.952847075210474,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:trade",
+        "n": 8,
+        "mae": 1.375,
+        "rmse": 1.9685019685029528,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:output",
+        "n": 8,
+        "mae": 24.88932966822592,
+        "rmse": 25.106155973912248,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:fincenter",
+        "n": 8,
+        "mae": 3.95510431425706,
+        "rmse": 4.0417615691892825,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:reserve_fx",
+        "n": 8,
+        "mae": 16.520026078564396,
+        "rmse": 16.644244422645542,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      }
+    ],
+    "counterfactuals": {
+      "branch_count": 33,
+      "all_pre_decision_digests_match": true,
+      "first_divergence_turn": 6,
+      "all_stated_debt_checks_pass": true
+    },
+    "reproducibility": {
+      "compared_runs": 150,
+      "decision_trace_mismatches": 0,
+      "runs_with_scalar_end_state_differences": 0,
+      "largest_absolute_numeric_difference": 0,
+      "largest_relative_numeric_difference": 0
+    }
+  },
+  "research": {
+    "new_pending_review": 0,
+    "metadata_screened_relevant": 0,
+    "approved": 0,
+    "rejected": 0,
+    "duplicates": 16,
+    "query_errors": 0,
+    "deck_records": 133,
+    "source_snapshot_hashes": {
+      "game/observatory/data/foundations.json": "3682a00bc4c4878f9792998747fb54ee180669337947560f81ee7584e1fadeb1",
+      "game/observatory/data/discovered_online.json": "1fb8bd2890b2a9c550908621209e677365f5625cc1898c81eb95a6ca5d8beea8",
+      "game/observatory/data/discovery_state.json": "9e1c568c6b7d19dd96ec7119aa03dbfcdf26b7ae69e8a7641747cd5cda1c0c23",
+      "game/observatory/data/observatory_data.js": "42f32890a658461d9d71da489ff60c860fa5b5d039b572ebf5f3439546cb7876"
+    },
+    "holdout_disclosure": "Annual observations through 2024 were inspected during discovery; corrected GFC growth, early cyclical receipts, social equations and the replay-only overdose driver are calibration targets or fitted reduced-form components, so there is no pristine holdout through 2024 and internal determinism is not empirical accuracy."
+  },
+  "findings": [
+    {
+      "id": "D20261208-C",
+      "severity": "S1",
+      "class": "calibration",
+      "summary": "All 150 nightly runs triggered RULE C; no-op debt/GDP also escalated in every scenario.",
+      "reproduction": "node run_nightly.js 10 2026-12-08 reports; compare each scenario baseline with its exact createGame starting debt/GDP.",
+      "evidence_paths": [
+        "game/reports/2026-12-08/summary.md",
+        "game/reports/2026-12-08/traces.json"
+      ],
+      "disposition": "weekly_candidate"
+    },
+    {
+      "id": "D20261208-B",
+      "severity": "S2",
+      "class": "inference",
+      "summary": "The remaining RULE B window is a diagnostic screen, not an isolated real-world policy effect.",
+      "reproduction": "Inspect the RULE B entry in reports/2026-12-08/summary.md and all trace decisions/events in the stated window before attribution.",
+      "evidence_paths": [
+        "game/reports/2026-12-08/summary.md"
+      ],
+      "disposition": "reproduce"
+    },
+    {
+      "id": "D20261208-HOLDOUT",
+      "severity": "S1",
+      "class": "evidence",
+      "summary": "No pristine empirical holdout exists through 2024; replay scores are in-sample diagnostics.",
+      "reproduction": "Read the calibrationDisclosure in observatory/reports/2026-12-08/accuracy.json.",
+      "evidence_paths": [
+        "game/observatory/reports/2026-12-08/accuracy.json"
+      ],
+      "disposition": "weekly_candidate"
+    },
+    {
+      "id": "D20261208-FD",
+      "severity": "S2",
+      "class": "accounting_contract",
+      "summary": "Freedom Dividend copy now discloses outlays +2.9% GDP, zero automatic added revenue, and no automatic VAT enactment.",
+      "reproduction": "Run test.js section (ii-b); inspect the Act and separate Tax Reform behavior.",
+      "evidence_paths": [
+        "game/test.js",
+        "game/js/data.js"
+      ],
+      "disposition": "resolved"
+    },
+    {
+      "id": "D20261208-CAP",
+      "severity": "S2",
+      "class": "implementation",
+      "summary": "The homelessness floor now precedes realized deltas consumed by immigrant approval and sentiment.",
+      "reproduction": "Run test.js section (ii-b) binding-floor regression.",
+      "evidence_paths": [
+        "game/test.js",
+        "game/js/engine.js"
+      ],
+      "disposition": "resolved"
+    },
+    {
+      "id": "D20261208-PATHS",
+      "severity": "S2",
+      "class": "test_infrastructure",
+      "summary": "Campaign, Observatory, dependency, and browser portability defects were corrected and rerun.",
+      "reproduction": "Run npm run test:release and the archived Observatory Python unittest command.",
+      "evidence_paths": [
+        "game/audits/2026-12-08/release-checks/verification.json",
+        "game/audits/2026-12-08/observatory-unit-tests.txt"
+      ],
+      "disposition": "resolved"
+    },
+    {
+      "id": "D20261208-REFINEMENT",
+      "severity": "S2",
+      "class": "design_limitation",
+      "summary": "Lean real-number invariants do not establish JavaScript floating-point equivalence or empirical policy validity.",
+      "reproduction": "Read formal/PROOF_ROADMAP.md and the recorded Lean verification status.",
+      "evidence_paths": [
+        "game/formal/PROOF_ROADMAP.md"
+      ],
+      "disposition": "document_only"
+    }
+  ],
+  "claims": {
+    "deterministic_replay_observed": true,
+    "pristine_empirical_holdout": false,
+    "causal_identification": false,
+    "lean_machine_checked": true,
+    "github_push_observed": false,
+    "release_download_verified": false,
+    "external_publication_observed": false
+  }
+}

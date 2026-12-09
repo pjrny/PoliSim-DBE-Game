@@ -1,0 +1,13 @@
+# Preserve binary deliverables and prevent text-only whitespace checks on them.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.zip binary
+
+# Markdown hard line breaks and immutable console logs intentionally retain EOL spaces.
+*.md whitespace=-blank-at-eol
+game/audits/**/*.txt whitespace=-blank-at-eol

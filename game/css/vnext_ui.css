@@ -1,0 +1,250 @@
+/* ============================================================================
+   PoliSim-DBE vNext — Campaign tab styles (vnext_ui.css)
+   Dark-theme compatible via existing --ps-* semantic variables.
+   ========================================================================== */
+
+/* ---- tab button ---- */
+#tabs .tab-btn[data-tab="vnext"] { white-space: nowrap; }
+
+/* ---- Campaign pane layout ---- */
+#tab-vnext { padding-bottom: 2rem; }
+#tab-vnext .vnext-subnav {
+  display: flex; flex-wrap: wrap; gap: 0.35rem;
+  margin-bottom: 1rem; padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--ps-border);
+}
+#tab-vnext .vnext-subnav button {
+  font-size: 0.78rem; font-weight: 600; padding: 0.35rem 0.8rem;
+  border-radius: 0.4rem; border: 1px solid var(--ps-border-dark);
+  background: var(--ps-panel); color: var(--ps-text-sub);
+  cursor: pointer; transition: background .15s, border-color .15s, color .15s;
+}
+#tab-vnext .vnext-subnav button:hover {
+  background: var(--ps-accent-soft); border-color: var(--ps-accent);
+  color: var(--ps-accent);
+}
+#tab-vnext .vnext-subnav button:focus-visible {
+  outline: 2px solid var(--ps-accent); outline-offset: 2px;
+}
+#tab-vnext .vnext-subnav button.active {
+  background: var(--ps-accent); border-color: var(--ps-accent);
+  color: #fff;
+}
+
+/* ---- aria-live status region ---- */
+#vnext-status {
+  position: fixed; bottom: 3.5rem; left: 50%; transform: translateX(-50%);
+  z-index: 45; max-width: 32rem; width: calc(100% - 2rem);
+  padding: 0.55rem 1rem; border-radius: 0.5rem; font-size: 0.82rem;
+  background: var(--ps-panel); color: var(--ps-text);
+  border: 1px solid var(--ps-border-dark);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+  transition: opacity .25s, transform .25s;
+}
+#vnext-status.vnext-hidden { opacity: 0; transform: translateX(-50%) translateY(12px); pointer-events: none; }
+#vnext-status.vnext-bad { border-color: var(--ps-negative); color: var(--ps-negative); }
+#vnext-status.vnext-ok { border-color: var(--ps-positive); color: var(--ps-positive); }
+
+/* ---- cards ---- */
+.vnext-card {
+  background: var(--ps-panel); border: 1px solid var(--ps-border);
+  border-radius: 0.75rem; padding: 1rem 1.25rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04); margin-bottom: 1rem;
+}
+.vnext-card h3 {
+  font-weight: 700; font-size: 0.92rem; margin-bottom: 0.5rem;
+  color: var(--ps-text);
+}
+.vnext-card h4 {
+  font-weight: 600; font-size: 0.8rem; margin: 0.75rem 0 0.35rem;
+  color: var(--ps-text-sub);
+}
+.vnext-card p, .vnext-card .vnext-note {
+  font-size: 0.72rem; color: var(--ps-text-sub); line-height: 1.45;
+}
+
+/* ---- campaign instructions ---- */
+.campaign-guide > summary,
+.vnext-view-guide > summary {
+  cursor: pointer; font-weight: 700; color: var(--ps-text);
+  font-size: 0.88rem; margin-bottom: 0.55rem;
+}
+.vnext-guide-list {
+  list-style: decimal; margin: 0.65rem 0 0.9rem; padding-left: 1.35rem;
+  color: var(--ps-text-sub); font-size: 0.74rem; line-height: 1.5;
+}
+.vnext-guide-list li { margin: 0 0 0.55rem; padding-left: 0.2rem; }
+.vnext-guide-list b { color: var(--ps-text); }
+.vnext-view-guide { margin-bottom: 0.8rem; }
+
+/* ---- tables ---- */
+.vnext-table-wrap { overflow-x: auto; }
+.vnext-table {
+  width: 100%; font-size: 0.72rem; border-collapse: collapse;
+  color: var(--ps-text);
+}
+.vnext-table thead th {
+  text-align: left; padding: 0.35rem 0.5rem;
+  border-bottom: 1px solid var(--ps-border-dark);
+  color: var(--ps-text-sub); font-weight: 600; white-space: nowrap;
+}
+.vnext-table tbody td {
+  padding: 0.3rem 0.5rem; border-bottom: 1px solid var(--ps-border);
+  vertical-align: middle;
+}
+.vnext-table tbody tr:hover { background: var(--ps-accent-soft); }
+.vnext-table tbody tr:focus-within { outline: 1px solid var(--ps-accent); }
+
+/* ---- search input ---- */
+.vnext-search {
+  width: 100%; max-width: 20rem; padding: 0.35rem 0.6rem;
+  font-size: 0.78rem; border: 1px solid var(--ps-border-dark);
+  border-radius: 0.4rem; background: var(--ps-panel); color: var(--ps-text);
+  margin-bottom: 0.5rem;
+}
+.vnext-search:focus { outline: 2px solid var(--ps-accent); outline-offset: 1px; }
+
+/* ---- bars (compass + big cycle) ---- */
+.vnext-bar-row {
+  display: grid; grid-template-columns: 8rem 1fr 3rem;
+  align-items: center; gap: 0.5rem; margin-bottom: 0.3rem;
+  font-size: 0.72rem; color: var(--ps-text-sub);
+}
+.vnext-bar-track {
+  position: relative; height: 0.55rem;
+  background: var(--ps-border); border-radius: 9999px; overflow: hidden;
+}
+.vnext-bar-fill {
+  height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, var(--ps-accent), var(--ps-accent-dark));
+  transition: width .4s;
+}
+.vnext-bar-fill.vnext-neg {
+  background: linear-gradient(90deg, #f87171, #b91c1c);
+}
+.vnext-bar-fill.vnext-warn {
+  background: linear-gradient(90deg, #fbbf24, #b45309);
+}
+.vnext-bar-mid {
+  position: absolute; left: 50%; top: -0.1rem; bottom: -0.1rem;
+  width: 1px; background: var(--ps-text-faint);
+}
+.vnext-bar-val { text-align: right; font-weight: 700; color: var(--ps-text-sub); }
+
+/* ---- gauge rows (big cycle 18-dets) ---- */
+.vnext-gauge-row {
+  display: grid; grid-template-columns: 10rem 1fr 2.8rem;
+  align-items: center; gap: 0.5rem; font-size: 0.7rem; margin-bottom: 0.2rem;
+  color: var(--ps-text-sub);
+}
+.vnext-gauge-track {
+  background: var(--ps-border); border-radius: 9999px;
+  height: 0.55rem; overflow: hidden;
+}
+.vnext-gauge-fill {
+  height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, #14b8a6, var(--ps-accent));
+  transition: width .4s;
+}
+.vnext-gauge-fill.vnext-low {
+  background: linear-gradient(90deg, #fbbf24, #b45309);
+}
+.vnext-gauge-fill.vnext-crit {
+  background: linear-gradient(90deg, #f87171, #b91c1c);
+}
+
+/* ---- buttons inside vnext ---- */
+.vnext-btn {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  font-size: 0.72rem; font-weight: 600; padding: 0.35rem 0.7rem;
+  border-radius: 0.4rem; border: 1px solid var(--ps-border-dark);
+  background: var(--ps-panel); color: var(--ps-text-sub);
+  cursor: pointer; transition: all .15s;
+}
+.vnext-btn:hover { background: var(--ps-accent-soft); border-color: var(--ps-accent); color: var(--ps-accent); }
+.vnext-btn:focus-visible { outline: 2px solid var(--ps-accent); outline-offset: 1px; }
+.vnext-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.vnext-btn-primary {
+  background: var(--ps-accent); border-color: var(--ps-accent); color: #fff;
+}
+.vnext-btn-primary:hover { background: var(--ps-accent-dark); border-color: var(--ps-accent-dark); }
+
+/* ---- sliders ---- */
+.vnext-slider-wrap { display: flex; align-items: center; gap: 0.5rem; }
+.vnext-slider-wrap input[type="range"] { flex: 1; accent-color: var(--ps-accent); }
+.vnext-slider-wrap span { font-size: 0.7rem; font-weight: 600; min-width: 3rem; text-align: right; color: var(--ps-text-sub); }
+
+/* ---- grid layouts ---- */
+.vnext-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.vnext-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 767px) {
+  .vnext-grid-2, .vnext-grid-3 { grid-template-columns: 1fr; }
+  .vnext-bar-row { grid-template-columns: 5.5rem 1fr 2.8rem; }
+  .vnext-gauge-row { grid-template-columns: 7rem 1fr 2.4rem; }
+  .vnext-table thead th, .vnext-table tbody td { padding: 0.25rem 0.35rem; font-size: 0.68rem; }
+}
+
+/* ---- chips / badges ---- */
+.vnext-chip {
+  display: inline-block; padding: 0.15rem 0.5rem;
+  border-radius: 9999px; font-size: 0.62rem; font-weight: 700;
+  background: var(--ps-accent-soft); color: var(--ps-accent);
+  border: 1px solid var(--ps-accent); white-space: nowrap;
+}
+.vnext-chip.vnext-warn { background: var(--ps-warning-soft); color: var(--ps-warning); border-color: var(--ps-warning); }
+.vnext-chip.vnext-neg { background: #fef2f2; color: #b91c1c; border-color: #fca5a5; }
+
+/* ---- setup options injection ---- */
+#mode-step .vnext-setup { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px dashed var(--ps-border-dark); }
+#mode-step .vnext-setup label { display: block; font-size: 0.72rem; font-weight: 600; color: var(--ps-text-sub); margin-bottom: 0.2rem; }
+#mode-step .vnext-setup select {
+  width: 100%; padding: 0.35rem 0.5rem; font-size: 0.78rem;
+  border: 1px solid var(--ps-border-dark); border-radius: 0.35rem;
+  background: var(--ps-panel); color: var(--ps-text); margin-bottom: 0.5rem;
+}
+
+/* ---- attribution bars ---- */
+.vnext-attr-bar {
+  display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.2rem; font-size: 0.7rem;
+  color: var(--ps-text-sub);
+}
+.vnext-attr-track { flex: 1; height: 0.5rem; background: var(--ps-border); border-radius: 9999px; overflow: hidden; }
+.vnext-attr-fill { height: 100%; border-radius: 9999px; }
+
+/* ---- log lists ---- */
+.vnext-log { max-height: 14rem; overflow-y: auto; padding-right: 0.25rem; }
+.vnext-log-item { font-size: 0.7rem; padding: 0.2rem 0; border-bottom: 1px solid var(--ps-border); color: var(--ps-text-sub); }
+.vnext-log-item:last-child { border-bottom: none; }
+
+/* ---- playable action forms ---- */
+#tab-vnext .vnext-card, #tab-vnext .vnext-subcard, #tab-vnext .vnext-action { min-width: 0; }
+.vnext-action-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; margin-top: 0.65rem; }
+.vnext-action { padding: 0.7rem; border: 1px solid var(--ps-border); border-radius: 0.55rem; background: var(--ps-bg); }
+.vnext-action h4 { margin-top: 0; }
+.vnext-action p { min-height: 2.1em; }
+.vnext-form-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.65rem; margin: 0.55rem 0; }
+.vnext-form-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem 0.75rem; margin: 0.55rem 0; }
+.vnext-field { display: flex; flex: 1 1 11rem; min-width: 0; flex-direction: column; gap: 0.2rem; margin: 0.35rem 0; color: var(--ps-text-sub); font-size: 0.68rem; font-weight: 600; }
+.vnext-input { width: 100%; min-width: 0; box-sizing: border-box; padding: 0.42rem 0.55rem; border: 1px solid var(--ps-border-dark); border-radius: 0.4rem; background: var(--ps-panel); color: var(--ps-text); font: inherit; font-size: 0.76rem; }
+.vnext-input:focus-visible { outline: 2px solid var(--ps-accent); outline-offset: 1px; }
+.vnext-input:disabled { opacity: 0.55; cursor: not-allowed; }
+.vnext-button-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.55rem 0; }
+.vnext-btn-danger { border-color: var(--ps-negative); color: var(--ps-negative); }
+.vnext-btn-danger:hover { background: var(--ps-negative); border-color: var(--ps-negative); color: #fff; }
+.vnext-subcard { padding: 0.7rem; border: 1px solid var(--ps-border); border-radius: 0.55rem; background: var(--ps-bg); }
+.vnext-tax-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.25rem 0; border-bottom: 1px solid var(--ps-border); color: var(--ps-text-sub); font-size: 0.7rem; }
+.vnext-attr-label { width: 7rem; flex: 0 0 7rem; }
+.vnext-outcome { padding: 0.45rem 0.55rem; margin: 0.35rem 0; border: 1px solid var(--ps-border); border-radius: 0.45rem; background: var(--ps-bg); }
+.vnext-outcome.active { border-color: var(--ps-accent); }
+.vnext-outcome summary, .vnext-disclosure summary { cursor: pointer; color: var(--ps-text); font-size: 0.72rem; }
+.vnext-disclosure { margin: 0.45rem 0 0.75rem; padding: 0.55rem; border: 1px dashed var(--ps-border-dark); border-radius: 0.45rem; }
+.vnext-disclosure summary { margin-bottom: 0.35rem; font-weight: 700; }
+@media (max-width: 767px) {
+  .vnext-action-grid, .vnext-form-grid { grid-template-columns: 1fr; }
+  .vnext-form-row { display: block; }
+  .vnext-attr-label { width: 5.6rem; flex-basis: 5.6rem; }
+  #tab-vnext .vnext-card { padding: 0.85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #vnext-status, .vnext-btn, .vnext-bar-fill, .vnext-gauge-fill { transition: none !important; }
+}

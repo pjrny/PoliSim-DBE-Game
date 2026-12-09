@@ -1,0 +1,4164 @@
+{
+  "meta": {
+    "timestamp": "2026-12-07T04:06:37.963Z",
+    "gameRoot": "/mnt/agents/output/game",
+    "scenarioId": "gfc2008",
+    "cadence": "quarterly",
+    "maxTurns": 12,
+    "decisionTurn": 6,
+    "windowNote": "Counterfactual window: gfc2008 quarterly from turn 1 through 12 (decision applied at turn 6). Pre-decision quarters up to turn 5 are used for digest isolation.",
+    "branchCount": 33,
+    "driverNote": "No replay-only epidemic/exogenous drivers attached. Firewall from replay-only drivers is explicit.",
+    "determinismNote": "Fresh control and fresh treatment per branch; identical pre-decision state digests; exactly one applyPolicy difference; deterministic no-op continuation."
+  },
+  "control": {
+    "label": "control",
+    "preDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+    "preDigestTurn": 5,
+    "decisionTurn": 6,
+    "finalSnapshot": {
+      "gdp_level": 16957.13245656923,
+      "gdp_nominal": 15187.052858761463,
+      "unemployment": 7.002425020748076,
+      "debt_gdp": 78.98688953988646,
+      "inflation": 1.6870491605884783,
+      "med_income": 73396.06606673323,
+      "revenue_bn": 2481.4538977355114,
+      "outlays_bn": 3263.906529095365,
+      "deficit_bn": 782.4526313598535,
+      "homelessness": 618.0950435084039,
+      "overdoses": 39411.601723947984,
+      "incarcerated": 2.255152301811836,
+      "debt_bn": 11995.780665914086
+    }
+  },
+  "branches": [
+    {
+      "id": "infra_step_0.25",
+      "policyId": "infra",
+      "label": "infra_step_0.25",
+      "type": "slider",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": 0,
+      "to": 0.25,
+      "decision": {
+        "executed": true,
+        "msg": "Infrastructure & R&D Act → 0.25% GDP (−5 PC)",
+        "beforePc": 155.2,
+        "afterPc": 150.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "3b7696f8584712e6a1494a6fa0f4909a7e6453e437a0e00a5e911abb9cffbe3b",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16970.237478730916,
+          "delta": 13.105022161686065
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15200.514576858468,
+          "delta": 13.46171809700536
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.9757568027367585,
+          "delta": -0.026668218011317357
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.25414583129148,
+          "delta": 0.26725629140501894
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.698226202019111,
+          "delta": 0.011177041430632695
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73424.93127720286,
+          "delta": 28.865210469637532
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2486.4118174816617,
+          "delta": 4.95791974615031
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3307.4711623088265,
+          "delta": 43.56463321346155
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 821.0593448271648,
+          "delta": 38.60671346731124
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.9502249593344,
+          "delta": -0.14481854906955505
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12047.03798985013,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.25414583129148,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.2541458312915,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16970.237478730916,
+        "gdp_nominal": 15200.514576858468,
+        "unemployment": 6.9757568027367585,
+        "debt_gdp": 79.25414583129148,
+        "inflation": 1.698226202019111,
+        "med_income": 73424.93127720286,
+        "revenue_bn": 2486.4118174816617,
+        "outlays_bn": 3307.4711623088265,
+        "deficit_bn": 821.0593448271648,
+        "homelessness": 617.9502249593344,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12047.03798985013
+      }
+    },
+    {
+      "id": "military_increase",
+      "policyId": "military",
+      "label": "military_increase",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "hold",
+      "to": "increase",
+      "decision": {
+        "executed": true,
+        "msg": "Military Reallocation Act → Increase (−10 PC)",
+        "beforePc": 155.2,
+        "afterPc": 145.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "ccd264ca8e9621588a3a9fa6bea2748a4baf312ec59839c12b57e75475380c4e",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16998.877930714192,
+          "delta": 41.74547414496192
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15229.949157001154,
+          "delta": 42.89629823969153
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.917534900576316,
+          "delta": -0.08489012017176023
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.9835868205958,
+          "delta": 0.9966972807093413
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7225858423835216,
+          "delta": 0.03553668179504332
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73488.00327707191,
+          "delta": 91.93721033868496
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2497.2658321175054,
+          "delta": 15.811934381993979
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3420.257944918573,
+          "delta": 156.35141582320784
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 922.9921128010674,
+          "delta": 140.53948144121387
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.6340164700578,
+          "delta": -0.46102703834617387
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12181.459606722618,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.9835868205958,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.9835868205958,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16998.877930714192,
+        "gdp_nominal": 15229.949157001154,
+        "unemployment": 6.917534900576316,
+        "debt_gdp": 79.9835868205958,
+        "inflation": 1.7225858423835216,
+        "med_income": 73488.00327707191,
+        "revenue_bn": 2497.2658321175054,
+        "outlays_bn": 3420.257944918573,
+        "deficit_bn": 922.9921128010674,
+        "homelessness": 617.6340164700578,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12181.459606722618
+      }
+    },
+    {
+      "id": "military_cut25",
+      "policyId": "military",
+      "label": "military_cut25",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "hold",
+      "to": "cut25",
+      "decision": {
+        "executed": true,
+        "msg": "Military Reallocation Act → Reallocate 25% to R&D, health & cyber (−15 PC)",
+        "beforePc": 155.2,
+        "afterPc": 140.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "fb7a1151b1da6bc707005b6734eea4eb1611cb571bb7daa2692c8311695d28c6",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16992.950883646903,
+          "delta": 35.81842707767282
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15223.401675165802,
+          "delta": 36.34881640433923
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.93564278873531,
+          "delta": -0.06678223201276623
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.69312209847226,
+          "delta": -0.29376744141420374
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.715295194029712,
+          "delta": 0.028246033441233775
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73468.10352943072,
+          "delta": 72.03746269749536
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2494.2773111908523,
+          "delta": 12.82341345534087
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3261.313061230447,
+          "delta": -2.593467864917784
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 767.0357500395949,
+          "delta": -15.416881320258653
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.7326443122303,
+          "delta": -0.3623991961736692
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11979.770067779096,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.69312209847226,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.69312209847227,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16992.950883646903,
+        "gdp_nominal": 15223.401675165802,
+        "unemployment": 6.93564278873531,
+        "debt_gdp": 78.69312209847226,
+        "inflation": 1.715295194029712,
+        "med_income": 73468.10352943072,
+        "revenue_bn": 2494.2773111908523,
+        "outlays_bn": 3261.313061230447,
+        "deficit_bn": 767.0357500395949,
+        "homelessness": 617.7326443122303,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11979.770067779096
+      }
+    },
+    {
+      "id": "military_cut50",
+      "policyId": "military",
+      "label": "military_cut50",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "hold",
+      "to": "cut50",
+      "decision": {
+        "executed": true,
+        "msg": "Military Reallocation Act → Reallocate 50% to R&D, health & cyber (−22 PC)",
+        "beforePc": 155.2,
+        "afterPc": 133.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "cf4f26713cabdb6a4e754a5871a1a8e528057c5e0c5c981ce98458b4338f3baa",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17028.95514316917,
+          "delta": 71.8226865999386
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15259.925668160718,
+          "delta": 72.87280939925586
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.869074386462416,
+          "delta": -0.13335063428565963
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.46982248561665,
+          "delta": -0.5170670542698161
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7434318841387992,
+          "delta": 0.05638272355032092
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73539.95082631905,
+          "delta": 143.8847595858242
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2507.142765210356,
+          "delta": 25.688867474844756
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3267.0471984878677,
+          "delta": 3.1406693925027866
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 759.9044332775115,
+          "delta": -22.54819808234197
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.3713867920076,
+          "delta": -0.7236567163963628
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11974.436583242767,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.46982248561665,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.46982248561665,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17028.95514316917,
+        "gdp_nominal": 15259.925668160718,
+        "unemployment": 6.869074386462416,
+        "debt_gdp": 78.46982248561665,
+        "inflation": 1.7434318841387992,
+        "med_income": 73539.95082631905,
+        "revenue_bn": 2507.142765210356,
+        "outlays_bn": 3267.0471984878677,
+        "deficit_bn": 759.9044332775115,
+        "homelessness": 617.3713867920076,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11974.436583242767
+      }
+    },
+    {
+      "id": "drug_decriminalized",
+      "policyId": "drug",
+      "label": "drug_decriminalized",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "prohibited",
+      "to": "decriminalized",
+      "decision": {
+        "executed": true,
+        "msg": "Drug Policy Act → Decriminalized (−12 PC)",
+        "beforePc": 155.2,
+        "afterPc": 143.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "126b333ea4f8fd61f41bcdf12d651b08581d3a3420ec26441fa40d760ed8967b",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0950435084039,
+          "delta": 0
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 38769.97297463705,
+          "delta": -641.6287493109339
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.207927068566574,
+          "delta": -0.047225233245261844
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 618.0950435084039,
+        "overdoses": 38769.97297463705,
+        "incarcerated": 2.207927068566574,
+        "debt_bn": 11995.780665914086
+      }
+    },
+    {
+      "id": "drug_legal",
+      "policyId": "drug",
+      "label": "drug_legal",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "prohibited",
+      "to": "legal",
+      "decision": {
+        "executed": true,
+        "msg": "Drug Policy Act → Legal + Taxed (−20 PC)",
+        "beforePc": 155.2,
+        "afterPc": 135.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "92718e27e959dfd95e5263e0b24c36f8cdd0e72559460ff579083e647815596d",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.400827272682,
+          "delta": 0.26837070345209213
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.318151209925,
+          "delta": 0.26529244846278743
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.001820408070254,
+          "delta": -0.0006046126778214145
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.7179518119083,
+          "delta": -0.2689377279781553
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6873691444275103,
+          "delta": 0.0003199838390319787
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.65678702688,
+          "delta": 0.59072029365052
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2527.111977224044,
+          "delta": 45.65807948853262
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3261.655267767101,
+          "delta": -2.2512613282638085
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 734.5432905430571,
+          "delta": -47.90934081679643
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0918245216297,
+          "delta": -0.0032189867741863054
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 37052.66775449923,
+          "delta": -2358.933969448757
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.1614897021140527,
+          "delta": -0.09366259969778312
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11955.145783790633,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.7179518119083,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.7179518119083,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.400827272682,
+        "gdp_nominal": 15187.318151209925,
+        "unemployment": 7.001820408070254,
+        "debt_gdp": 78.7179518119083,
+        "inflation": 1.6873691444275103,
+        "med_income": 73396.65678702688,
+        "revenue_bn": 2527.111977224044,
+        "outlays_bn": 3261.655267767101,
+        "deficit_bn": 734.5432905430571,
+        "homelessness": 618.0918245216297,
+        "overdoses": 37052.66775449923,
+        "incarcerated": 2.1614897021140527,
+        "debt_bn": 11955.145783790633
+      }
+    },
+    {
+      "id": "church_property",
+      "policyId": "church",
+      "label": "church_property",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "exempt",
+      "to": "property",
+      "decision": {
+        "executed": true,
+        "msg": "Church Taxation Act → Property tax only (−10 PC)",
+        "beforePc": 155.2,
+        "afterPc": 145.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "55616dcbf4bbc0be9b4c773fea6e9412da23703bccd9122684cf58c1fa777982",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.291663965276,
+          "delta": 0.1592073960455309
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.211886432277,
+          "delta": 0.15902767081388447
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002074788789426,
+          "delta": -0.0003502319586496938
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.87838518321836,
+          "delta": -0.10850435666810654
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.687224536309299,
+          "delta": 0.00017537572082071406
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.41662167467,
+          "delta": 0.3505549414403504
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2492.1434613456054,
+          "delta": 10.689563610093956
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3262.8543375777485,
+          "delta": -1.052191517616393
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 770.7108762321432,
+          "delta": -11.741755127710348
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0931700813117,
+          "delta": -0.0018734270922777796
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11979.427490371572,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.87838518321836,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.87838518321834,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.291663965276,
+        "gdp_nominal": 15187.211886432277,
+        "unemployment": 7.002074788789426,
+        "debt_gdp": 78.87838518321836,
+        "inflation": 1.687224536309299,
+        "med_income": 73396.41662167467,
+        "revenue_bn": 2492.1434613456054,
+        "outlays_bn": 3262.8543375777485,
+        "deficit_bn": 770.7108762321432,
+        "homelessness": 618.0931700813117,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11979.427490371572
+      }
+    },
+    {
+      "id": "church_charity",
+      "policyId": "church",
+      "label": "church_charity",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "exempt",
+      "to": "charity",
+      "decision": {
+        "executed": true,
+        "msg": "Church Taxation Act → Taxed like charity (−16 PC)",
+        "beforePc": 155.2,
+        "afterPc": 139.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "5d0eff03cd57ecddec97ab411f31e05025d503738c551ca83fab8d2ebbd530a0",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.924726591114,
+          "delta": 0.7922700218841783
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.844286941441,
+          "delta": 0.7914281799785385
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.00068240205782,
+          "delta": -0.001742618690255604
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.44452151497427,
+          "delta": -0.5423680249121929
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.687921454896726,
+          "delta": 0.0008722943082477563
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73397.81055043776,
+          "delta": 1.7444837045331951
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2534.902596770449,
+          "delta": 53.44869903493736
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3258.6783116898814,
+          "delta": -5.2282174054835195
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 723.7757149194326,
+          "delta": -58.67691644042088
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0857217899348,
+          "delta": -0.009321718469095686
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11914.031779330568,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.44452151497427,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.44452151497427,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.924726591114,
+        "gdp_nominal": 15187.844286941441,
+        "unemployment": 7.00068240205782,
+        "debt_gdp": 78.44452151497427,
+        "inflation": 1.687921454896726,
+        "med_income": 73397.81055043776,
+        "revenue_bn": 2534.902596770449,
+        "outlays_bn": 3258.6783116898814,
+        "deficit_bn": 723.7757149194326,
+        "homelessness": 618.0857217899348,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11914.031779330568
+      }
+    },
+    {
+      "id": "housing_zoning",
+      "policyId": "housing",
+      "label": "housing_zoning",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "zoning",
+      "decision": {
+        "executed": true,
+        "msg": "Housing Act → Zoning reform (−12 PC)",
+        "beforePc": 155.2,
+        "afterPc": 143.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "597ebe2a479e300a4f394e67d8024d1a35c218644f787e6455af9fb51ceb089a",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.49658475714,
+          "delta": 0.36412818790995516
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.379058255656,
+          "delta": 0.32619949419313343
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002422665288151,
+          "delta": -0.0000023554599248853947
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98521598012417,
+          "delta": -0.0016735597622954401
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.687050489838572,
+          "delta": 0.000001329250093773382
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06830213011,
+          "delta": 0.0022353968815878034
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.507382636781,
+          "delta": 0.05348490126971228
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.965166960951,
+          "delta": 0.05863786558620632
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.45778432417,
+          "delta": 0.005152964316494035
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 602.850053762557,
+          "delta": -15.244989745846965
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.784150883379,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98521598012417,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98521598012418,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.49658475714,
+        "gdp_nominal": 15187.379058255656,
+        "unemployment": 7.002422665288151,
+        "debt_gdp": 78.98521598012417,
+        "inflation": 1.687050489838572,
+        "med_income": 73396.06830213011,
+        "revenue_bn": 2481.507382636781,
+        "outlays_bn": 3263.965166960951,
+        "deficit_bn": 782.45778432417,
+        "homelessness": 602.850053762557,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11995.784150883379
+      }
+    },
+    {
+      "id": "housing_housingfirst",
+      "policyId": "housing",
+      "label": "housing_housingfirst",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "housingfirst",
+      "decision": {
+        "executed": true,
+        "msg": "Housing Act → Housing First funding (−15 PC)",
+        "beforePc": 155.2,
+        "afterPc": 140.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "3f7fb852aa5542511f1df4fa8322648f4e97b0079c99f0485fad0c3ee35a34c8",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16956.653828028844,
+          "delta": -0.4786285403861257
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15186.576621651187,
+          "delta": -0.47623711027517857
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.003487718754608,
+          "delta": 0.0010626980065318037
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.34135339737946,
+          "delta": 0.3544638574930019
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6865059176481343,
+          "delta": -0.0005432429403440242
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73395.01240945082,
+          "delta": -1.0536572824057657
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.2790236337187,
+          "delta": -0.17487410179273866
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3305.2769346452305,
+          "delta": 41.37040554986561
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 823.9979110115119,
+          "delta": 41.54527965165835
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 546.7017966844052,
+          "delta": -71.39324682399877
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12049.235426348081,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.34135339737946,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.34135339737948,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16956.653828028844,
+        "gdp_nominal": 15186.576621651187,
+        "unemployment": 7.003487718754608,
+        "debt_gdp": 79.34135339737946,
+        "inflation": 1.6865059176481343,
+        "med_income": 73395.01240945082,
+        "revenue_bn": 2481.2790236337187,
+        "outlays_bn": 3305.2769346452305,
+        "deficit_bn": 823.9979110115119,
+        "homelessness": 546.7017966844052,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12049.235426348081
+      }
+    },
+    {
+      "id": "housing_rentban",
+      "policyId": "housing",
+      "label": "housing_rentban",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "rentban",
+      "decision": {
+        "executed": true,
+        "msg": "Housing Act → Rental-market ban (radical) (−25 PC)",
+        "beforePc": 155.2,
+        "afterPc": 130.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "08f2e639d6fd50c0f75df5b90007ca6906d656463871e98cec247d61152a39c2",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 772.9036667953343,
+          "delta": 154.80862328693036
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 772.9036667953343,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11995.780665914086
+      }
+    },
+    {
+      "id": "immigration_restrictive",
+      "policyId": "immigration",
+      "label": "immigration_restrictive",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "restrictive",
+      "decision": {
+        "executed": true,
+        "msg": "Immigration Act → Restrictive (−10 PC)",
+        "beforePc": 155.2,
+        "afterPc": 145.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "888a8bdb3f234671167c6de29d49932f1f81e460a0b3d90b7160ab1de7c5b11a",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16934.88687774416,
+          "delta": -22.24557882506997
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15164.299678136524,
+          "delta": -22.753180624938977
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.046796497498673,
+          "delta": 0.04437147675059716
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.12878832736477,
+          "delta": 0.1418987874783113
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6682955751597766,
+          "delta": -0.018753585428701758
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73348.20164832297,
+          "delta": -47.86441841025953
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2473.17808152153,
+          "delta": -8.275816213981216
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3260.365812031661,
+          "delta": -3.540717063704051
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 787.1877305101307,
+          "delta": 4.735099150277165
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.3358423729987,
+          "delta": 0.24079886459480804
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11999.326593639906,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.12878832736477,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.12878832736476,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16934.88687774416,
+        "gdp_nominal": 15164.299678136524,
+        "unemployment": 7.046796497498673,
+        "debt_gdp": 79.12878832736477,
+        "inflation": 1.6682955751597766,
+        "med_income": 73348.20164832297,
+        "revenue_bn": 2473.17808152153,
+        "outlays_bn": 3260.365812031661,
+        "deficit_bn": 787.1877305101307,
+        "homelessness": 618.3358423729987,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11999.326593639906
+      }
+    },
+    {
+      "id": "immigration_reformed",
+      "policyId": "immigration",
+      "label": "immigration_reformed",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "reformed",
+      "decision": {
+        "executed": true,
+        "msg": "Immigration Act → Reformed (easier, strict enforcement) (−15 PC)",
+        "beforePc": 155.2,
+        "afterPc": 140.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "2ac65d8047ef74f2d0758407ea48a6c0079b6d3f249d45084e1934c7c7f84579",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16979.906145909816,
+          "delta": 22.773689340585406
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15210.286734361009,
+          "delta": 23.23387559954608
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.95805133416083,
+          "delta": -0.04437368658724594
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.8429151089923,
+          "delta": -0.1439744308941613
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7058039960722717,
+          "delta": 0.01875483548379342
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73443.94227532993,
+          "delta": 47.87620859670278
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2489.822255159477,
+          "delta": 8.36835742396579
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3267.5357770396554,
+          "delta": 3.629247944290455
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 777.7135218801782,
+          "delta": -4.739109479675335
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.8542329478968,
+          "delta": -0.24081056050715688
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11992.233457806566,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.8429151089923,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.84291510899229,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16979.906145909816,
+        "gdp_nominal": 15210.286734361009,
+        "unemployment": 6.95805133416083,
+        "debt_gdp": 78.8429151089923,
+        "inflation": 1.7058039960722717,
+        "med_income": 73443.94227532993,
+        "revenue_bn": 2489.822255159477,
+        "outlays_bn": 3267.5357770396554,
+        "deficit_bn": 777.7135218801782,
+        "homelessness": 617.8542329478968,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11992.233457806566
+      }
+    },
+    {
+      "id": "immigration_open",
+      "policyId": "immigration",
+      "label": "immigration_open",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "open",
+      "decision": {
+        "executed": true,
+        "msg": "Immigration Act → Open-with-rules (−20 PC)",
+        "beforePc": 155.2,
+        "afterPc": 135.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "32cc9bc34d8405439980edb5a829b69089d06c6f661b3bf6b9cedd2718a72cc8",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17003.988507510294,
+          "delta": 46.856050941063586
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15234.701124013565,
+          "delta": 47.64826525210265
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.9136695627391065,
+          "delta": -0.08875545800896933
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.69331840769898,
+          "delta": -0.29357113218748054
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7245633557829074,
+          "delta": 0.03751419519442911
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73491.83588028152,
+          "delta": 95.76981354829331
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2498.398833833206,
+          "delta": 16.944936097694608
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3271.3766992610554,
+          "delta": 7.470170165690433
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 772.9778654278493,
+          "delta": -9.474765932004175
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.6133795549378,
+          "delta": -0.48166395346618174
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11988.69186398129,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.69331840769898,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.69331840769898,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17003.988507510294,
+        "gdp_nominal": 15234.701124013565,
+        "unemployment": 6.9136695627391065,
+        "debt_gdp": 78.69331840769898,
+        "inflation": 1.7245633557829074,
+        "med_income": 73491.83588028152,
+        "revenue_bn": 2498.398833833206,
+        "outlays_bn": 3271.3766992610554,
+        "deficit_bn": 772.9778654278493,
+        "homelessness": 617.6133795549378,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11988.69186398129
+      }
+    },
+    {
+      "id": "welfare_expanded",
+      "policyId": "welfare",
+      "label": "welfare_expanded",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "expanded",
+      "decision": {
+        "executed": true,
+        "msg": "Welfare Act → Expanded (−12 PC)",
+        "beforePc": 155.2,
+        "afterPc": 143.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "f17ac701c33d8171f42ed230d22bc9cae1289ff443bdfd8f88254ffb16bba3a4",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17042.58843221717,
+          "delta": 85.45597564793934
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15274.826752276744,
+          "delta": 87.77389351528109
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.828358375519368,
+          "delta": -0.17406664522870763
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.56318311760778,
+          "delta": 0.5762935777213158
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.760314937389254,
+          "delta": 0.07326577680077562
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73948.52686469666,
+          "delta": 552.4607979634311
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2513.8468825527566,
+          "delta": 32.39298481724518
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3410.897809731897,
+          "delta": 146.99128063653188
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 897.0509271791402,
+          "delta": 114.5982958192867
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 593.483663223018,
+          "delta": -24.611380285385962
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12153.138379811286,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.56318311760778,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.56318311760778,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17042.58843221717,
+        "gdp_nominal": 15274.826752276744,
+        "unemployment": 6.828358375519368,
+        "debt_gdp": 79.56318311760778,
+        "inflation": 1.760314937389254,
+        "med_income": 73948.52686469666,
+        "revenue_bn": 2513.8468825527566,
+        "outlays_bn": 3410.897809731897,
+        "deficit_bn": 897.0509271791402,
+        "homelessness": 593.483663223018,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12153.138379811286
+      }
+    },
+    {
+      "id": "welfare_cash",
+      "policyId": "welfare",
+      "label": "welfare_cash",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "cash",
+      "decision": {
+        "executed": true,
+        "msg": "Welfare Act → Cash transfers (social score) (−16 PC)",
+        "beforePc": 155.2,
+        "afterPc": 139.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "daa723d4d86c20b7bdb13066d3550792008a04036d6570d7a86f21d664e5199a",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17063.582776559237,
+          "delta": 106.45031999000639
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15296.417826320041,
+          "delta": 109.36496755857843
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.785707688346747,
+          "delta": -0.21671733240132873
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.99010463558277,
+          "delta": 1.003215095696305
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7781882534842814,
+          "delta": 0.09113909289580313
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 74177.16040760424,
+          "delta": 781.0943408710154
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2521.839870982073,
+          "delta": 40.38597324656166
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3481.2777942881125,
+          "delta": 217.37126519274761
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 959.4379233060395,
+          "delta": 176.98529194618595
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 587.4686405547345,
+          "delta": -30.626402953669412
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12235.620624769337,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.99010463558277,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.99010463558277,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17063.582776559237,
+        "gdp_nominal": 15296.417826320041,
+        "unemployment": 6.785707688346747,
+        "debt_gdp": 79.99010463558277,
+        "inflation": 1.7781882534842814,
+        "med_income": 74177.16040760424,
+        "revenue_bn": 2521.839870982073,
+        "outlays_bn": 3481.2777942881125,
+        "deficit_bn": 959.4379233060395,
+        "homelessness": 587.4686405547345,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12235.620624769337
+      }
+    },
+    {
+      "id": "welfare_ubi",
+      "policyId": "welfare",
+      "label": "welfare_ubi",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "ubi",
+      "decision": {
+        "executed": true,
+        "msg": "Welfare Act → UBI (−24 PC)",
+        "beforePc": 155.2,
+        "afterPc": 131.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "4295bae3c0fa4ad7131aece5d5739b47dad5622181340ea8bc1b0cc22b1ed89c",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17125.370806922663,
+          "delta": 168.2383503534329
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15360.037488268577,
+          "delta": 172.98462950711473
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.6605138461444975,
+          "delta": -0.34191117460357834
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 82.11890831393438,
+          "delta": 3.1320187740479213
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.8303914502985095,
+          "delta": 0.14334228971003116
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 74678.67512560837,
+          "delta": 1282.6090588751395
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2545.449482937914,
+          "delta": 63.99558520240271
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3794.783732489121,
+          "delta": 530.8772033937562
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 1249.334249551207,
+          "delta": 466.8816181913535
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 572.5639004271931,
+          "delta": -45.53114308121087
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12613.495101977223,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 82.11890831393438,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 82.1189083139344,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17125.370806922663,
+        "gdp_nominal": 15360.037488268577,
+        "unemployment": 6.6605138461444975,
+        "debt_gdp": 82.11890831393438,
+        "inflation": 1.8303914502985095,
+        "med_income": 74678.67512560837,
+        "revenue_bn": 2545.449482937914,
+        "outlays_bn": 3794.783732489121,
+        "deficit_bn": 1249.334249551207,
+        "homelessness": 572.5639004271931,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12613.495101977223
+      }
+    },
+    {
+      "id": "education_vocational",
+      "policyId": "education",
+      "label": "education_vocational",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "vocational",
+      "decision": {
+        "executed": true,
+        "msg": "Education Act → Vocational boost (−10 PC)",
+        "beforePc": 155.2,
+        "afterPc": 145.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "df01174f71ca08f74a22a3e53dab5bcef13a8f585c500147a77aa9312cb9237f",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16958.02272897099,
+          "delta": 0.8902724017607397
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.831675213327,
+          "delta": 0.7788164518642589
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002873347877972,
+          "delta": 0.0004483271298960645
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.18371717897075,
+          "delta": 0.19682763908429024
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6868120602063243,
+          "delta": -0.00023710038215396523
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73436.64223548453,
+          "delta": 40.57616875130043
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.541974943182,
+          "delta": 0.08807720767072169
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3300.023974426313,
+          "delta": 36.11744533094816
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 818.481999483131,
+          "delta": 36.029368123277436
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0974305689457,
+          "delta": 0.0023870605417641855
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12026.289679319058,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.18371717897075,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.18371717897075,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16958.02272897099,
+        "gdp_nominal": 15187.831675213327,
+        "unemployment": 7.002873347877972,
+        "debt_gdp": 79.18371717897075,
+        "inflation": 1.6868120602063243,
+        "med_income": 73436.64223548453,
+        "revenue_bn": 2481.541974943182,
+        "outlays_bn": 3300.023974426313,
+        "deficit_bn": 818.481999483131,
+        "homelessness": 618.0974305689457,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12026.289679319058
+      }
+    },
+    {
+      "id": "education_yearround",
+      "policyId": "education",
+      "label": "education_yearround",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "yearround",
+      "decision": {
+        "executed": true,
+        "msg": "Education Act → Year-round + apprenticeships (−14 PC)",
+        "beforePc": 155.2,
+        "afterPc": 141.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "47032fbae963b9e30401f068ebb0caf136c756be8ebc3c25f871d4302b4437d3",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16958.706884300333,
+          "delta": 1.5744277311023325
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15188.432053900973,
+          "delta": 1.379195139510557
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.003172538549762,
+          "delta": 0.0007475178016864703
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.31452522393425,
+          "delta": 0.32763568404779164
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6866538170255332,
+          "delta": -0.0003953435629451274
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73477.36688861076,
+          "delta": 81.30082187753578
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.6139299177307,
+          "delta": 0.16003218221931093
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3324.123689633265,
+          "delta": 60.21716053789987
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 842.5097597155341,
+          "delta": 60.05712835568056
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0990235597033,
+          "delta": 0.00398005129932244
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12046.632772511402,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.31452522393425,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.31452522393425,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16958.706884300333,
+        "gdp_nominal": 15188.432053900973,
+        "unemployment": 7.003172538549762,
+        "debt_gdp": 79.31452522393425,
+        "inflation": 1.6866538170255332,
+        "med_income": 73477.36688861076,
+        "revenue_bn": 2481.6139299177307,
+        "outlays_bn": 3324.123689633265,
+        "deficit_bn": 842.5097597155341,
+        "homelessness": 618.0990235597033,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12046.632772511402
+      }
+    },
+    {
+      "id": "education_full",
+      "policyId": "education",
+      "label": "education_full",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "full",
+      "decision": {
+        "executed": true,
+        "msg": "Education Act → Full reform + R&D universities (−20 PC)",
+        "beforePc": 155.2,
+        "afterPc": 135.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "70cf7aefbc22242d56a28698883fd3396bd3104676ed98b2e2a14fdae0f47db9",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16959.824187446477,
+          "delta": 2.6917308772463002
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15189.401583749643,
+          "delta": 2.348724988180038
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.003927534767326,
+          "delta": 0.0015025140192506115
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.64430448182901,
+          "delta": 0.6574149419425481
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6862542337714357,
+          "delta": -0.0007949268170426294
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73497.1387873382,
+          "delta": 101.0727206049778
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.7064333527214,
+          "delta": 0.2525356172100146
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3384.297499339367,
+          "delta": 120.39097024400189
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 902.5910659866454,
+          "delta": 120.13843462679188
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.1030431910388,
+          "delta": 0.007999682634817873
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12097.493246329324,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.64430448182901,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.64430448182902,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16959.824187446477,
+        "gdp_nominal": 15189.401583749643,
+        "unemployment": 7.003927534767326,
+        "debt_gdp": 79.64430448182901,
+        "inflation": 1.6862542337714357,
+        "med_income": 73497.1387873382,
+        "revenue_bn": 2481.7064333527214,
+        "outlays_bn": 3384.297499339367,
+        "deficit_bn": 902.5910659866454,
+        "homelessness": 618.1030431910388,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12097.493246329324
+      }
+    },
+    {
+      "id": "healthcare_public",
+      "policyId": "healthcare",
+      "label": "healthcare_public",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "public",
+      "decision": {
+        "executed": true,
+        "msg": "Healthcare Act → Public option (−14 PC)",
+        "beforePc": 155.2,
+        "afterPc": 141.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "7c7885420bc05179283d4bf67315ef605f423effe15c4df23a7afe5a62af9c4a",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16956.014109468008,
+          "delta": -1.1183471012227528
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15185.943736153757,
+          "delta": -1.1091226077060128
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.0049269427220855,
+          "delta": 0.0025019219740096688
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.8873471661639,
+          "delta": 0.9004576262774435
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6857477982100677,
+          "delta": -0.0013013623784106088
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73393.60432804079,
+          "delta": -2.4617386924364837
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.0482164918303,
+          "delta": -0.4056812436811015
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3378.7407721229856,
+          "delta": 114.83424302762069
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 897.6925556311553,
+          "delta": 115.23992427130179
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.1083823172002,
+          "delta": 0.013338808796220292
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 37748.11850508044,
+          "delta": -1663.4832188675427
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12131.647592959474,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.8873471661639,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.88734716616392,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16956.014109468008,
+        "gdp_nominal": 15185.943736153757,
+        "unemployment": 7.0049269427220855,
+        "debt_gdp": 79.8873471661639,
+        "inflation": 1.6857477982100677,
+        "med_income": 73393.60432804079,
+        "revenue_bn": 2481.0482164918303,
+        "outlays_bn": 3378.7407721229856,
+        "deficit_bn": 897.6925556311553,
+        "homelessness": 618.1083823172002,
+        "overdoses": 37748.11850508044,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12131.647592959474
+      }
+    },
+    {
+      "id": "healthcare_universal",
+      "policyId": "healthcare",
+      "label": "healthcare_universal",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "universal",
+      "decision": {
+        "executed": true,
+        "msg": "Healthcare Act → Universal (−22 PC)",
+        "beforePc": 155.2,
+        "afterPc": 133.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "319d4e1796232affab9b28eb8d8280248572427bbf3bc1947000df9ee26c3958",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16953.548501596324,
+          "delta": -3.583954972906213
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15183.499437991686,
+          "delta": -3.553420769776494
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.010447434935225,
+          "delta": 0.008022414187148996
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 81.8197191232802,
+          "delta": 2.832829583393732
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6828706188214673,
+          "delta": -0.004178541767011046
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73388.17704580505,
+          "delta": -7.889020928181708
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2480.1549799554946,
+          "delta": -1.2989177800168363
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3625.454321443704,
+          "delta": 361.54779234833904
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 1145.2993414882094,
+          "delta": 362.8467101283559
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 604.4233457354565,
+          "delta": -13.671697772947482
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 37748.11850508044,
+          "delta": -1663.4832188675427
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12423.096593249624,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 81.8197191232802,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 81.8197191232802,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16953.548501596324,
+        "gdp_nominal": 15183.499437991686,
+        "unemployment": 7.010447434935225,
+        "debt_gdp": 81.8197191232802,
+        "inflation": 1.6828706188214673,
+        "med_income": 73388.17704580505,
+        "revenue_bn": 2480.1549799554946,
+        "outlays_bn": 3625.454321443704,
+        "deficit_bn": 1145.2993414882094,
+        "homelessness": 604.4233457354565,
+        "overdoses": 37748.11850508044,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12423.096593249624
+      }
+    },
+    {
+      "id": "law_community",
+      "policyId": "law",
+      "label": "law_community",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "community",
+      "decision": {
+        "executed": true,
+        "msg": "Law Enforcement Act → Community policing (−10 PC)",
+        "beforePc": 155.2,
+        "afterPc": 145.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "2307547f7058597a4deca7bc9ce44a25dab7e9f2b0bcb3af2b5485ddb9235b6e",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0950435084039,
+          "delta": 0
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.2180380642236526,
+          "delta": -0.03711423758818322
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 618.0950435084039,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.2180380642236526,
+        "debt_bn": 11995.780665914086
+      }
+    },
+    {
+      "id": "law_reform",
+      "policyId": "law",
+      "label": "law_reform",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "reform",
+      "decision": {
+        "executed": true,
+        "msg": "Law Enforcement Act → Reform + harsh heinous penalties (−15 PC)",
+        "beforePc": 155.2,
+        "afterPc": 140.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "a36eef0634913824d9125618311490d9e294201d11517f49ca5c6c8e297c84ad",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0950435084039,
+          "delta": 0
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.1573035233563407,
+          "delta": -0.09784877845549511
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 618.0950435084039,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.1573035233563407,
+        "debt_bn": 11995.780665914086
+      }
+    },
+    {
+      "id": "law_tough",
+      "policyId": "law",
+      "label": "law_tough",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "statusquo",
+      "to": "tough",
+      "decision": {
+        "executed": true,
+        "msg": "Law Enforcement Act → Tough-on-crime (−12 PC)",
+        "beforePc": 155.2,
+        "afterPc": 143.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "a7d5ff05f3e249af17f3d886d59fe4870e2e8dc6ad87a57f663a6a92145db9f0",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0950435084039,
+          "delta": 0
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.3825948118486666,
+          "delta": 0.12744251003683083
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 618.0950435084039,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.3825948118486666,
+        "debt_bn": 11995.780665914086
+      }
+    },
+    {
+      "id": "green_energy_enact",
+      "policyId": "green_energy",
+      "label": "green_energy_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Green Energy Transition Act → Enact transition program (−18 PC)",
+        "beforePc": 155.2,
+        "afterPc": 137.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "d190bbf48b11584537a0871c6aa54bca7f32bbefe4a5a0630ab2070a76d03dca",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16995.54539767368,
+          "delta": 38.41294110444869
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15225.754345863881,
+          "delta": 38.70148710241847
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.927658866194518,
+          "delta": -0.07476615455355784
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98248989624318,
+          "delta": -0.004399643643282047
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.7208034125779619,
+          "delta": 0.033754251989483564
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73474.42850190382,
+          "delta": 78.36243517059484
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2495.311069904168,
+          "delta": 13.857172168656689
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3302.7319000917028,
+          "delta": 38.825370996337824
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 807.4208301875346,
+          "delta": 24.968198827681135
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 617.6915772875305,
+          "delta": -0.40346622087338346
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12025.679887848748,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98248989624318,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.9824898962432,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16995.54539767368,
+        "gdp_nominal": 15225.754345863881,
+        "unemployment": 6.927658866194518,
+        "debt_gdp": 78.98248989624318,
+        "inflation": 1.7208034125779619,
+        "med_income": 73474.42850190382,
+        "revenue_bn": 2495.311069904168,
+        "outlays_bn": 3302.7319000917028,
+        "deficit_bn": 807.4208301875346,
+        "homelessness": 617.6915772875305,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12025.679887848748
+      }
+    },
+    {
+      "id": "universal_prek_enact",
+      "policyId": "universal_prek",
+      "label": "universal_prek_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Universal Pre-K Act → Enact universal pre-K (−16 PC)",
+        "beforePc": 155.2,
+        "afterPc": 139.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "e07a2d178019f8fcff3c5756c1643d516f279c278d4cccb501f535e24d8a79c0",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16958.93980567599,
+          "delta": 1.8073491067589202
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15188.65947339444,
+          "delta": 1.606614632977653
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.0027158497473065,
+          "delta": 0.0002908289992307189
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.11244490743185,
+          "delta": 0.1255553675453882
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6868956410309095,
+          "delta": -0.0001535195575688153
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73395.78160155281,
+          "delta": -0.28446518041891977
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.690924963128,
+          "delta": 0.23702722761663608
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3288.1333136339745,
+          "delta": 24.226784538609536
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 806.4423886708464,
+          "delta": 23.9897573109929
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0965922322815,
+          "delta": 0.0015487238775904189
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12016.119858066606,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.11244490743185,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.11244490743185,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16958.93980567599,
+        "gdp_nominal": 15188.65947339444,
+        "unemployment": 7.0027158497473065,
+        "debt_gdp": 79.11244490743185,
+        "inflation": 1.6868956410309095,
+        "med_income": 73395.78160155281,
+        "revenue_bn": 2481.690924963128,
+        "outlays_bn": 3288.1333136339745,
+        "deficit_bn": 806.4423886708464,
+        "homelessness": 618.0965922322815,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12016.119858066606
+      }
+    },
+    {
+      "id": "mental_health_enact",
+      "policyId": "mental_health",
+      "label": "mental_health_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Mental Health Expansion Act → Expand treatment capacity (−14 PC)",
+        "beforePc": 155.2,
+        "afterPc": 141.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "7c6694efa9c89bfac8130e1b60f8ca99971be52b1b1cdd72845f1a6dd1010bdf",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.00181536962,
+          "delta": -0.1306411996120005
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15186.923578462649,
+          "delta": -0.12928029881368275
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002718695947548,
+          "delta": 0.0002936751994724318
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.10237579572382,
+          "delta": 0.11548625583735372
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.686894619575603,
+          "delta": -0.00015454101287537547
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73395.77850461508,
+          "delta": -0.2875621181447059
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.406839978898,
+          "delta": -0.047057756613412494
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3280.148448494322,
+          "delta": 16.24191939895718
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 798.7416085154241,
+          "delta": 16.288977155570592
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0966077342864,
+          "delta": 0.0015642258824755118
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 38894.614170524495,
+          "delta": -516.9875534234889
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12013.217360844912,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.10237579572382,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.10237579572382,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.00181536962,
+        "gdp_nominal": 15186.923578462649,
+        "unemployment": 7.002718695947548,
+        "debt_gdp": 79.10237579572382,
+        "inflation": 1.686894619575603,
+        "med_income": 73395.77850461508,
+        "revenue_bn": 2481.406839978898,
+        "outlays_bn": 3280.148448494322,
+        "deficit_bn": 798.7416085154241,
+        "homelessness": 618.0966077342864,
+        "overdoses": 38894.614170524495,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12013.217360844912
+      }
+    },
+    {
+      "id": "broadband_enact",
+      "policyId": "broadband",
+      "label": "broadband_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Rural Broadband Act → Build rural broadband (−12 PC)",
+        "beforePc": 155.2,
+        "afterPc": 143.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "84b7e526b200399a08e48d93e74ebcdc19f5355061aec29193d5f8d5015031fd",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16959.667652024036,
+          "delta": 2.535195454805944
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15189.315999873052,
+          "delta": 2.2631411115889932
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002602107794597,
+          "delta": 0.00017708704652097396
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.05685709748427,
+          "delta": 0.06996755759780626
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6869560139695845,
+          "delta": -0.00009314661889381348
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73395.89258997323,
+          "delta": -0.17347675999917556
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.808083753,
+          "delta": 0.3541860174887006
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3277.2032966959605,
+          "delta": 13.296767600595558
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 795.3952129429604,
+          "delta": 12.942581583106858
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0959868130544,
+          "delta": 0.0009433046504909726
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12008.19584410495,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.05685709748427,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.05685709748425,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16959.667652024036,
+        "gdp_nominal": 15189.315999873052,
+        "unemployment": 7.002602107794597,
+        "debt_gdp": 79.05685709748427,
+        "inflation": 1.6869560139695845,
+        "med_income": 73395.89258997323,
+        "revenue_bn": 2481.808083753,
+        "outlays_bn": 3277.2032966959605,
+        "deficit_bn": 795.3952129429604,
+        "homelessness": 618.0959868130544,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12008.19584410495
+      }
+    },
+    {
+      "id": "ubi_dividend",
+      "policyId": "ubi",
+      "label": "ubi_dividend",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "dividend",
+      "decision": {
+        "executed": true,
+        "msg": "Freedom Dividend Act → Enact $1,000/mo dividend (−30 PC)",
+        "beforePc": 155.2,
+        "afterPc": 125.19999999999999
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "f97effe6362956c2d659be14ac92dc36e940d8a2e1d0da3b28538bc5a779362b",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 17212.87080354898,
+          "delta": 255.73834697974962
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15450.050095434086,
+          "delta": 262.99723667262333
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 6.48250768364376,
+          "delta": -0.5199173371043155
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 81.4192137058545,
+          "delta": 2.4323241659680406
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.9056754947640013,
+          "delta": 0.21862633417552302
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 74414.8749934926,
+          "delta": 1018.808926759375
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2578.989816041904,
+          "delta": 97.53591830639243
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3794.2306623142704,
+          "delta": 530.3241332189054
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 1215.2408462723665,
+          "delta": 432.788214912513
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 557.7154156183241,
+          "delta": -60.37962789007986
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12579.309304863056,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 81.4192137058545,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 81.4192137058545,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 17212.87080354898,
+        "gdp_nominal": 15450.050095434086,
+        "unemployment": 6.48250768364376,
+        "debt_gdp": 81.4192137058545,
+        "inflation": 1.9056754947640013,
+        "med_income": 74414.8749934926,
+        "revenue_bn": 2578.989816041904,
+        "outlays_bn": 3794.2306623142704,
+        "deficit_bn": 1215.2408462723665,
+        "homelessness": 557.7154156183241,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12579.309304863056
+      }
+    },
+    {
+      "id": "lvt_enact",
+      "policyId": "lvt",
+      "label": "lvt_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Land Value Tax Act → Enact LVT (−22 PC)",
+        "beforePc": 155.2,
+        "afterPc": 133.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "2f34b64a7bcd25f62ca0ad45fde4df8eb3256ebda0b1e6a096734a6d04c01b5f",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16958.71279857558,
+          "delta": 1.5803420063493832
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15188.51734885801,
+          "delta": 1.4644900965467968
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.001250227944335,
+          "delta": -0.0011747928037406652
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.52020668522123,
+          "delta": -0.46668285466523685
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6876673747966482,
+          "delta": 0.000618214208169876
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73397.21640120151,
+          "delta": 1.1503344682860188
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2542.551009348149,
+          "delta": 61.09711161263749
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3259.8887664840768,
+          "delta": -4.017762611288163
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 717.3377571359279,
+          "delta": -65.11487422392565
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 598.4351971333812,
+          "delta": -19.659846375022767
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11926.05521474399,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.52020668522123,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.52020668522121,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 1.4210854715202004e-14,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16958.71279857558,
+        "gdp_nominal": 15188.51734885801,
+        "unemployment": 7.001250227944335,
+        "debt_gdp": 78.52020668522123,
+        "inflation": 1.6876673747966482,
+        "med_income": 73397.21640120151,
+        "revenue_bn": 2542.551009348149,
+        "outlays_bn": 3259.8887664840768,
+        "deficit_bn": 717.3377571359279,
+        "homelessness": 598.4351971333812,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11926.05521474399
+      }
+    },
+    {
+      "id": "media_enact",
+      "policyId": "media",
+      "label": "media_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Public Journalism Fund Act → Enact journalism fund (−14 PC)",
+        "beforePc": 155.2,
+        "afterPc": 141.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "cf349e5c353086e25f12386336a951098b170b1915547c0008071d1cd2f50649",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.075211115825,
+          "delta": -0.057245453404902946
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15186.995896713508,
+          "delta": -0.056962047954584705
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002552110278703,
+          "delta": 0.00012708953062734452
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 79.02941745932426,
+          "delta": 0.0425279194378021
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.686984208798568,
+          "delta": -0.00006495178991028361
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73395.94004587474,
+          "delta": -0.1260208584862994
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4329793685342,
+          "delta": -0.020918366977184633
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3268.86932874294,
+          "delta": 4.962799647575139
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 787.4363493744058,
+          "delta": 4.983718014552323
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0957220933129,
+          "delta": 0.0006785849089965268
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 12002.194386744164,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 79.02941745932426,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 79.02941745932426,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.075211115825,
+        "gdp_nominal": 15186.995896713508,
+        "unemployment": 7.002552110278703,
+        "debt_gdp": 79.02941745932426,
+        "inflation": 1.686984208798568,
+        "med_income": 73395.94004587474,
+        "revenue_bn": 2481.4329793685342,
+        "outlays_bn": 3268.86932874294,
+        "deficit_bn": 787.4363493744058,
+        "homelessness": 618.0957220933129,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 12002.194386744164
+      }
+    },
+    {
+      "id": "democracy_enact",
+      "policyId": "democracy",
+      "label": "democracy_enact",
+      "type": "select",
+      "decisionTurn": 6,
+      "decisionDate": {
+        "year": 2009,
+        "quarter": 2
+      },
+      "from": "off",
+      "to": "enact",
+      "decision": {
+        "executed": true,
+        "msg": "Democracy Dollars + RCV Act → Enact vouchers + RCV (−18 PC)",
+        "beforePc": 155.2,
+        "afterPc": 137.2
+      },
+      "isolation": {
+        "preDigestMatch": true,
+        "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+        "firstDigestDiffTurn": 6
+      },
+      "deterministicHash": "49f90e06287a95068c3292014ea46bb4a04db3f5a8da3a3e68ed20ea7a08f752",
+      "endpointDeltas": {
+        "gdp_level": {
+          "control": 16957.13245656923,
+          "treatment": 16957.13245656923,
+          "delta": 0
+        },
+        "gdp_nominal": {
+          "control": 15187.052858761463,
+          "treatment": 15187.052858761463,
+          "delta": 0
+        },
+        "unemployment": {
+          "control": 7.002425020748076,
+          "treatment": 7.002425020748076,
+          "delta": 0
+        },
+        "debt_gdp": {
+          "control": 78.98688953988646,
+          "treatment": 78.98688953988646,
+          "delta": 0
+        },
+        "inflation": {
+          "control": 1.6870491605884783,
+          "treatment": 1.6870491605884783,
+          "delta": 0
+        },
+        "med_income": {
+          "control": 73396.06606673323,
+          "treatment": 73396.06606673323,
+          "delta": 0
+        },
+        "revenue_bn": {
+          "control": 2481.4538977355114,
+          "treatment": 2481.4538977355114,
+          "delta": 0
+        },
+        "outlays_bn": {
+          "control": 3263.906529095365,
+          "treatment": 3263.906529095365,
+          "delta": 0
+        },
+        "deficit_bn": {
+          "control": 782.4526313598535,
+          "treatment": 782.4526313598535,
+          "delta": 0
+        },
+        "homelessness": {
+          "control": 618.0950435084039,
+          "treatment": 618.0950435084039,
+          "delta": 0
+        },
+        "overdoses": {
+          "control": 39411.601723947984,
+          "treatment": 39411.601723947984,
+          "delta": 0
+        },
+        "incarcerated": {
+          "control": 2.255152301811836,
+          "treatment": 2.255152301811836,
+          "delta": 0
+        },
+        "_debtIdentity": {
+          "controlDebtBn": 11995.780665914086,
+          "treatmentDebtBn": 11995.780665914086,
+          "controlDebtGdp": 78.98688953988646,
+          "treatmentDebtGdp": 78.98688953988646,
+          "controlComputedDebtGdp": 78.98688953988646,
+          "treatmentComputedDebtGdp": 78.98688953988646,
+          "controlDiscrepancy": 0,
+          "treatmentDiscrepancy": 0,
+          "tolerance": 0.5,
+          "controlPass": true,
+          "treatmentPass": true,
+          "bothPass": true,
+          "note": "Debt identity: debt_gdp should equal debt_bn / gdp_nominal * 100 within 0.5 percentage points (nightly Rule F)."
+        }
+      },
+      "finalSnapshot": {
+        "gdp_level": 16957.13245656923,
+        "gdp_nominal": 15187.052858761463,
+        "unemployment": 7.002425020748076,
+        "debt_gdp": 78.98688953988646,
+        "inflation": 1.6870491605884783,
+        "med_income": 73396.06606673323,
+        "revenue_bn": 2481.4538977355114,
+        "outlays_bn": 3263.906529095365,
+        "deficit_bn": 782.4526313598535,
+        "homelessness": 618.0950435084039,
+        "overdoses": 39411.601723947984,
+        "incarcerated": 2.255152301811836,
+        "debt_bn": 11995.780665914086
+      }
+    }
+  ],
+  "isolationAudit": [
+    {
+      "branch": "infra_step_0.25",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "military_increase",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "military_cut25",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "military_cut50",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "drug_decriminalized",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "drug_legal",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "church_property",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "church_charity",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "housing_zoning",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "housing_housingfirst",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "housing_rentban",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "immigration_restrictive",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "immigration_reformed",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "immigration_open",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "welfare_expanded",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "welfare_cash",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "welfare_ubi",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "education_vocational",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "education_yearround",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "education_full",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "healthcare_public",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "healthcare_universal",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "law_community",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "law_reform",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "law_tough",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "green_energy_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "universal_prek_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "mental_health_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "broadband_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "ubi_dividend",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "lvt_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "media_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    },
+    {
+      "branch": "democracy_enact",
+      "preDigestMatch": true,
+      "controlPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "treatmentPreDigest": "13fc3f719d3afba558dd91c6190b4de05b71d47e4107e20e275e259bc7f489c0",
+      "firstDigestDiffTurn": 6
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+$ lake env lean PoliSimDBE/Core.lean
+PoliSimDBE/Core.lean:26:4: error: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', and it does not have executable code
+PoliSimDBE/Core.lean:30:4: error: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', and it does not have executable code
+PoliSimDBE/Core.lean:34:4: error: failed to compile definition, compiler IR check failed at 'PoliSimDBE.effectiveAnnualRate'. Error: depends on declaration 'PoliSimDBE.logistic', which has no executable code; consider marking definition as 'noncomputable'
+PoliSimDBE/Core.lean:38:4: error: failed to compile definition, compiler IR check failed at 'PoliSimDBE.debtGrowthDrag'. Error: depends on declaration 'PoliSimDBE.logistic', which has no executable code; consider marking definition as 'noncomputable'
+lean_exit=1

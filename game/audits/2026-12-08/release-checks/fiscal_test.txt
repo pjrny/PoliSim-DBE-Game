@@ -1,0 +1,37 @@
+=== PoliSim-DBE vNext Fiscal/Finance Tests ===
+
+(F1) Tax instruments initialized: individual_income, corporate_income, social_security, medicare_payroll, estate_gift, excise, vice, sales_tax, vat, property
+(F2) VAT @10% on $25T GDP: gross=1375.0 net=1141.3 lost=238.9 transition=416.7 netChange=485.7
+(F3) Ledger entry + repeal: OK
+(F4) Five-account system: OK
+(F5) Conversion cooldowns & capacity: OK (uses this period: 6)
+(F6) SWF returns: unrealized=3.56 annual=14.22%
+(F7) Acquisition: green_energy acquired via Market Purchase for $250M (compensation ×1). | cash flow=5.00
+(F8) Super PAC firewall: OK
+(F9) Corruption tick: exposureRisk=44.22% heat=3.56 corruption=5.95
+(F10) Inflation-indexed donor pool @2024: 260.00
+(F11) Engine fiscal integration: OK
+(F12) advanceTurn fiscal tick: OK (SWF returnsHistory=1)
+(F13) Illegal conversion corruption: corruption+0.36 exposure+0.29
+(F14) No unrestricted Treasury→campaign: enforced by action layer
+(F15) VAT repeal reversibility: before=1175.7 after=1938.1 restored=1175.7
+(F16) Annual capacity calendar-year invariant across cadences: OK
+(F17) Funds/account bridge sync: OK
+(F18) Special credit kinds: OK
+(F19) Valid mutation: OK
+(F20) Invalid values & unknown fields: OK
+(F21) No partial mutation: OK
+(F22) Opposition gating: OK
+(F23) Elimination / re-enable: OK
+(F24) Zero-baseline enable rejection: OK
+(F25) VAT replacementShare & revenue integrity: OK
+(F26) Game-over rejection: OK
+(F27) Log bounds: OK (len=100)
+(F28) Multi-field atomic change: OK
+(F29) Avoidance/compliance bounds: OK
+(F30) Executive API opposition gates: OK
+(F31) Super PAC creation atomicity: OK
+(F32) Monetary input validation: OK
+
+=== Fiscal/Finance Test Summary ===
+All fiscal/finance checks passed ✔

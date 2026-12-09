@@ -12,7 +12,8 @@ window.GLOSSARY = {
       "Gross Domestic Product: the total value of everything the economy produces in a year. In 2008 the US economy was about $14.7 trillion (nominal).",
       "The game grows real GDP each quarter from a baseline path, plus or minus policy effects: stimulus adds demand, tariffs and shocks subtract. Inflation is layered on top to get nominal dollars.",
       "GDP is the scoreboard almost everything hangs on: tax revenue, debt ratios and jobs all scale with it. Watch the growth rate, not just the level - compounding is the whole game."
-    ]
+    ],
+    sources: ["FRED GDPC1 (Q4 value)", "FRED GDP (Q4)"]
   },
   metric_unemployment: {
     title: "Unemployment",
@@ -20,7 +21,8 @@ window.GLOSSARY = {
       "The share of the labor force that wants work but cannot find it. It was about 5% when the game starts (early 2008) and peaked at 10.0% in October 2009 in real history.",
       "The game links unemployment to growth through Okun's law: roughly 2 points of lost growth translates into about 1 point of extra unemployment. Recession shocks and weak demand push it up; stimulus pulls it down.",
       "Unemployment is the metric voters feel first. High joblessness crushes approval, widens deficits (less tax, more benefits) and scars workers for years."
-    ]
+    ],
+    sources: ["FRED UNRATE (annual avg)"]
   },
   metric_debt: {
     title: "Federal Debt (% of GDP)",
@@ -28,7 +30,8 @@ window.GLOSSARY = {
       "The accumulated IOUs of the federal government, shown as a share of GDP. It was about 68% of GDP in early 2008 - before the crisis bailouts and recession deficits.",
       "Each quarter the game adds the deficit (spending minus revenue) to the debt. Then debt dynamics kick in: debt grows with the interest rate r and shrinks relative to GDP when the economy grows (g).",
       "Debt itself is not the villain; unpayable debt is. When r stays above g for years, interest eats the budget - that line item is called budget_interest, and it crowds out everything else."
-    ]
+    ],
+    sources: ["FRED GFDEGDQ188S (Q4)"]
   },
   metric_inflation: {
     title: "Inflation",
@@ -36,15 +39,17 @@ window.GLOSSARY = {
       "The pace at which prices rise, roughly 2-3% a year in a healthy modern economy. In 2008 it briefly spiked near 5% on oil, then went near zero (deflation risk) in the crisis.",
       "The game nudges inflation up when stimulus outruns the economy's capacity (a hot output gap) and down when demand collapses. The Fed's rate posture matters too.",
       "Moderate inflation quietly shrinks debt ratios; high inflation destroys median purchasing power and voter patience; deflation is worse - debts get heavier while incomes fall."
-    ]
+    ],
+    sources: ["FRED CPIAUCSL (Dec)"]
   },
   metric_med_income: {
     title: "Median Household Income",
     slides: [
-      "The income of the household exactly in the middle - half earn more, half less. Around $52-74k depending on measure at game start; the sim tracks a real (inflation-adjusted) figure.",
-      "It drifts with real growth and gets boosts from wage-friendly policies (welfare expansion, education investment, worker bargaining power) and drags from unemployment and inflation.",
-      "GDP can rise while the median household treads water - that divergence is the story of the 2010s. If you grow the pie but the middle shrinks, expect angry voters and falling legitimacy."
-    ]
+      "The income of the household exactly in the middle - half earn more, half less. The sim tracks a real (inflation-adjusted) figure; the bundled historical comparator is FRED MEHOINUSA672N.",
+      "Annual real growth = 0.95% + 0.5 x (real GDP growth - potential growth) + the worker-policy bonus. It compounds over elapsed years: income1 = income0 x (1 + annualGrowth/100)^dt. Annual growth is bounded to [-95%, 200%], the level to [$30,000, $200,000], and the worker bonus uses the exact period-average Act ramp.",
+      "The 0.95 and 0.5 coefficients were evaluated locally against bundled references through 2024; they are not causal estimates or holdout validation. GDP can rise while the median household treads water, so distribution still matters to voters and legitimacy."
+    ],
+    sources: ["FRED MEHOINUSA672N"]
   },
   metric_homelessness: {
     title: "Homelessness (PIT count)",
@@ -52,15 +57,17 @@ window.GLOSSARY = {
       "People without stable shelter, measured by HUD's Point-in-Time count - a one-night January census. About 664,000 in 2008; HUD's AHAR reports are the source of record.",
       "The sim moves the count a few percent per quarter with housing policy (Housing First cuts it hard), welfare cash, rents and health coverage. A rental-market ban shocks it upward before any relief.",
       "Homelessness is the visible tip of affordability failure. It is also the metric where cash and housing policies show results fastest - within a few quarters, not decades."
-    ]
+    ],
+    sources: ["HUD AHAR"]
   },
   metric_overdoses: {
     title: "Overdose Deaths",
     slides: [
-      "Annual drug-poisoning deaths, tracked by CDC/NCHS. About 36,000 in 2008; the real curve exploded past 50,000 by 2015 and 100,000+ by 2021 as fentanyl spread.",
-      "Drug policy and treatment funding steer the sim's trajectory: decriminalization with treatment and broader healthcare bend it down; prohibition alone does not. Effects lag several quarters.",
-      "The opioid crisis is the era's deadliest policy failure. Portugal's 2001 decriminalization-plus-treatment is the famous natural experiment - deaths and HIV fell sharply (Cato 2009)."
-    ]
+      "Annual drug-poisoning deaths, not a cumulative count of people. CDC/NCHS is the historical source of record; the metric is a flow rate for a year even though the simulation carries its current level between periods.",
+      "The ordinary SIM trajectory mean-reverts toward T = 36,000 + 2,500 x (year - 2008), with kappa = 0.80. Policy enters jointly as r = 4 ln(max(0.05, 1 + odPct/100)); the exact update uses gap = kappa - r, effective equilibrium = kappa x T/gap, and exponential adjustment over dt. The policy channel uses its period-average Act ramp.",
+      "Senior approval responds to the realized quarter-equivalent change after integration and caps, including natural trends. Replay-only epidemic drivers calibrate historical experiments and never enter ordinary SIM or Realignment play; they are reduced-form fits through 2024, not causal evidence or holdout validation. Portugal's decriminalization-plus-treatment experience is contextual evidence, not the source of the fitted equation."
+    ],
+    sources: ["CDC/NCHS National Vital Statistics", "Cato 2009"]
   },
   metric_incarcerated: {
     title: "Incarcerated Population",
@@ -68,7 +75,8 @@ window.GLOSSARY = {
       "People held in prisons and jails: about 2.3 million in 2008, the highest rate on Earth per BJS. The US locks up roughly 1% of its adults at any moment.",
       "Sentencing doctrine (law policy) and drug policy move it a percent or two per quarter. Tough-on-crime grows it; reform and decriminalization shrink it.",
       "Prisons cost real money (~$80B/yr across all levels of government) and destroy labor supply. NIJ's deterrence review: certainty of catching criminals deters, not sentence severity."
-    ]
+    ],
+    sources: ["BJS total correctional custody, approx", "NIJ's deterrence review"]
   },
   metric_taxtake: {
     title: "Tax Take",
@@ -76,7 +84,8 @@ window.GLOSSARY = {
       "Federal revenue collected per year, roughly 17-18% of GDP in normal times. It is not a dial - it is an outcome of the tax code you set and the economy you get.",
       "The game computes revenue from base rates times nominal GDP, plus revenue effects from your tax slider (VAT share), tariffs, legalized drugs, church taxation and growth itself.",
       "Revenue is the only honest way to pay for the budget. Booms swell it automatically (2007), crashes gut it (2009). Every deficit quarter adds to the debt - no free lunch."
-    ]
+    ],
+    sources: ["FRED FGRECPT, Q4 SAAR (NIPA basis)", "Urban-Brookings TPC"]
   },
   metric_sentiment: {
     title: "Public Sentiment",
@@ -92,7 +101,8 @@ window.GLOSSARY = {
       "Whether people believe the system itself is fair and worth obeying - trust in elections, courts and agencies. In Dalio's framework, eroding legitimacy is the heartbeat of internal disorder.",
       "It rises with good outcomes and fair process, falls with perceived capture (money in politics), chaos (shutdowns, riots) and hypocrisy. Slow to build, fast to burn.",
       "Low legitimacy is the gateway to the decline phases of the Big Cycle: rule-bending, polarization, and eventually the reset nobody wants. Guard it like a reserve currency."
-    ]
+    ],
+    sources: ["Dalio's framework"]
   },
   metric_pc: {
     title: "Political Capital",
@@ -108,7 +118,8 @@ window.GLOSSARY = {
       "Money available for elections and courting voter blocs. Real campaigns run on this; so does your party in the game.",
       "Funds accumulate from donors aligned with your record and are spent during campaign windows (see party_court). Some reforms (Democracy Dollars) deliberately weaken big-money advantage.",
       "Funds buy attention, not love. Overspending with bad approval still loses - ask any incumbent who outspent a challenger and lost a wave midterm."
-    ]
+    ],
+    sources: ["FEC"]
   },
   /* ---------------- Determinants ---------------- */
   det_education: {
@@ -482,6 +493,15 @@ window.GLOSSARY = {
       "The eight Acts in Force (Social Security, UI, the GI Bill, the Interstate Highways, Civil Rights, Medicare & Medicaid, SNAP, the Clean Air Act) are woven into the baseline - while they stand, nothing changes. Each can now be PERMANENTLY repealed from its evidence panel: the mapped federal budget lines shrink by the researched share of their current size, the remaining removal effects (demand, health, homelessness, determinants, voter groups) unwind over 4 quarters, and earmarked revenue (payroll taxes, the gas tax) ends with its mandate - so Social Security's headline 'savings' mostly cancel against its lost payroll taxes.",
       "Devolution is the core mechanic: when Washington exits a function, states and cities pick up a researched share of it (states already administer UI and SNAP, own the interstates, co-run Medicaid - those devolve well; national risk-pooling like pensions devolves badly). The realized service loss is the full removal delta multiplied by (1 - share x efficiency): 25% pickup at 60% efficiency means only 15% of the damage is offset. The devolved share is funded OUTSIDE the federal budget, so the federal line drops regardless - and lines that lost their mandate show a devolved badge.",
       "Expect politics: repeal costs heavy Political Capital (the third rails cost 40), beneficiary groups backlash over the 4-quarter unwind, and a short disruption shock (demand + sentiment) decays over the first quarters. Repeal is one-way - there is no re-enact - and you cannot devolve a function a player-enacted Act is already carrying (repeal that Act first). Every removal lands in the Report tab's Structural Repeals ledger."
+    ]
+  };
+  // WS-N2: dark tactics — misinformation campaigns & lobbying quid-pro-quo
+  G.mech_darktactics = {
+    title: "Dark Tactics — Misinformation & Lobbying",
+    slides: [
+      "Misinformation campaigns (Party tab, 🌀) buy approval with borrowed truth: 8 PC + $10M funds gets a national blast (+6 to every bloc) or a targeted hit on one voter group (+10), plus a +2 sentiment bump for 2 turns - effects shrink ×0.9 per repeat and grow ×1.5 in campaign windows. The catch is exposure: every campaign adds heat (more for targeted hits), the press digs harder each turn the more you have run, and heat only decays ~0.5/turn while you stay clean. Cross the hidden threshold (12-20 campaigns' worth, fixed per scenario) and the network is exposed: a scandal costing legitimacy -10..-15, every bloc -4..-8, education -1 and competitiveness -0.5. Every campaign also permanently erodes the education determinant by 0.05 - the misinformed-electorate tax that quietly drags long-run growth.",
+      "Lobby offers (Party tab, 🤝) are quid-pro-quo loans against the future. From the second quarter, 0-2 industries per turn offer cash and PC now - the fossil coalition's $25M + 15 PC is typical - in exchange for drift you carry for the next 3-5 turns: inflation +0.02..+0.05/turn, determinant sags like trade -0.3/turn, and a one-time bloc hit on acceptance. Money lands above the war-chest cap if it must (regen simply pauses until you spend back under it). Offers expire after 3 turns; the full ledger lands in the Report tab.",
+      "Every accepted deal adds +0.3 to a hidden corruption ledger (0-10). Past 5, legitimacy bleeds -0.2/turn and the financial-center determinant sags -0.05/turn; the ledger only cools (-0.1/turn) while no obligations are being serviced, and a dirty ledger makes any misinformation scandal worse (+1 legitimacy hit per 2 corruption). Neither tactic is free money: campaigns win elections short-run but scandal and education erosion punish spam, and lobbying is a loan against the future. Honest governance - Acts, budgets, statements - beats both on long-run power score and legitimacy."
     ]
   };
   G.mech_links = {

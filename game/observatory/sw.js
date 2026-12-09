@@ -1,5 +1,5 @@
 /* PoliSim Evidence Observatory Service Worker */
-const CACHE_VERSION = 'v3';
+const CACHE_VERSION = 'v2';
 const STATIC_CACHE = 'polisim-obs-static-' + CACHE_VERSION;
 const NAVIGATION_FALLBACK = './index.html';
 
@@ -43,16 +43,12 @@ self.addEventListener('fetch', function (event) {
   var req = event.request;
   var url = new URL(req.url);
 
-  // Navigation requests: network-first, never cache-first. Cache ONLY a
-  // successful response for the real deck (/observatory/index.html) as the
-  // offline fallback — the static host serves the GAME shell for unknown
-  // directory-style paths like /observatory/ (navigation-accept fallback),
-  // and that shell must never poison the observatory fallback cache.
+  // Navigation requests: network-first, never cache-first. Cache only the
+  // successful network response as an offline fallback; HTML is not precached.
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req).then(function (networkRes) {
-        if (networkRes && networkRes.status === 200 && networkRes.type === 'basic'
-            && url.pathname.replace(/\/+$/, '').endsWith('/index.html')) {
+        if (networkRes && networkRes.status === 200 && networkRes.type === 'basic') {
           var clone = networkRes.clone();
           caches.open(STATIC_CACHE).then(function (cache) {
             cache.put(NAVIGATION_FALLBACK, clone);

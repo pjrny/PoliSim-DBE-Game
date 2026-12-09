@@ -1,0 +1,15 @@
+{
+  "output": "C:\\Users\\oscar\\OneDrive\\Documents\\kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game\\observatory\\data\\observatory_data.js",
+  "records": 133,
+  "rawCounts": {
+    "foundations": 35,
+    "discoveries": 78,
+    "datasets": 17,
+    "repositories": 3
+  },
+  "duplicatesRemoved": 0,
+  "accuracyDirectory": "C:\\Users\\oscar\\OneDrive\\Documents\\kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game\\observatory\\reports\\2026-12-08",
+  "accuracyRun": true,
+  "counterfactualRun": true,
+  "productionHashesMatch": true
+}

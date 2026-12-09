@@ -1,0 +1,8 @@
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+$ lake update
+info: polisim_dbe: no previous manifest, creating one from scratch
+$ lake update (retry after incomplete checkout)
+info: polisim_dbe: no previous manifest, creating one from scratch
+error: .\.\.lake\packages\mathlib: could not resolve 'HEAD' to a commit; the repository may be corrupt, so you may need to remove it and try again
+exit=1

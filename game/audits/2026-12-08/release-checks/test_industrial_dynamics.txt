@@ -1,0 +1,62 @@
+
+=== TEST 1: groupQueue final partial period prorating ===
+  [diag] groupQueue quarterly: expected=1.0000 actual=1.0000
+  [diag] groupQueue monthly: expected=1.0000 actual=1.0000
+
+=== TEST 2: eventFx final partial period prorating ===
+  [diag] eventFx quarterly: qs=0.9966 expected=0.2509 actual=0.2509
+  [diag] eventFx monthly: qs=0.3395 expected=0.7364 actual=0.7364
+
+=== TEST 3: stmtFx partial period prorating ===
+  [diag] stmtFx quarterly: qs=0.9966 expected=1.5051 actual=1.5051
+  [diag] stmtFx monthly: qs=0.3395 expected=4.4183 actual=4.4183
+
+=== TEST 4: eventFx cadence consumption timing ===
+  [diag] eventFx quarterly: qs=0.9966 consumedAt=2
+  [diag] eventFx monthly: qs=0.3395 consumedAt=4
+  [diag] eventFx weekly: qs=0.0767 consumedAt=13
+
+=== TEST 5: Debt accounting identity ===
+  [diag] Debt identity verified over 8 quarterly turns
+
+=== TEST 6: Deterministic full-state continuation ===
+  [diag] Full-state deterministic continuation verified through driver-active 2013–2015
+
+=== TEST 7: Boundedness and finiteness ===
+  [diag] 20-year bounds: homelessness [377.3962, 664.0000] | overdoses 76094.8585 | incarcerated 1.92
+
+=== TEST 8: Diagnostic benchmark (4-year no-policy) ===
+  [diag] quarterly 4-year: gdp=17393.4832 u=6.47 debt=80.50 inf=1.90 med=74085.8901 homeless=605.2945 od=41661.9882 incar=2.24
+  [diag] monthly 4-year: gdp=17391.8588 u=6.48 debt=80.29 inf=1.90 med=74079.7213 homeless=605.1948 od=41661.9882 incar=2.24
+  [diag] weekly 4-year: gdp=17391.6202 u=6.48 debt=80.19 inf=1.91 med=74077.9369 homeless=605.1546 od=41661.9882 incar=2.24
+
+=== TEST 9: Long-run structural cadence invariance ===
+  [diag] long-run cadence ranges: GDP=0.0945% U=0.0136pp debt=0.9073pp homelessness=0.0369% overdoses=0.0000% med_income=0.0307% seniors=0.0000 points
+  [diag] replay-driver cadence ranges: overdoses=0.0000% seniors=0.0651 points
+
+=== TEST 10: Cyclical receipts mechanics ===
+  [diag] cyclical receipts: U4=1.0954pp U8=-1.8257pp caps=[-3.00,1.50]
+
+=== TEST 11: Bounded homelessness policy integration ===
+  [diag] quarterly homelessness control/HF/ban/zoning/UBI/custom=595.558/445.587/696.785/531.697/498.000/528.829
+  [diag] monthly homelessness control/HF/ban/zoning/UBI/custom=595.479/449.388/696.549/533.246/498.000/530.569
+  [diag] weekly homelessness control/HF/ban/zoning/UBI/custom=595.447/450.837/696.441/533.835/498.000/531.230
+
+=== TEST 12: Binding overdose caps and repeal recovery ===
+  [diag] binding cap path: 30000 -> 27900 -> 25500 -> post-repeal 30861.746
+
+=== TEST 13: Treated overdose policy and voter response ===
+  [diag] treated overdose-reduction cadence spread=0.02094%
+
+=== TEST 14: Treated median-income cadence ===
+  [diag] UBI median-income deltas Q/M/W=3766.026/3741.908/3732.820 | spread=0.88172%
+  [diag] UBI fiscal/macro delta spreads: outlay=0.52389% debt=2.15069% GDP=3.46843%
+
+=== TEST 15: Social calibration exposure and replay firewall ===
+
+=== TEST 16: Linked-Act cadence and fiscal non-regression ===
+  [diag] universal+mental cadence spreads={"outlayDelta":1.8001281787761767,"debtDelta":2.65757424825709,"gdpDelta":0.5278223571055792,"odDelta":0.03213145014318127,"miDelta":0.5095706966231499}
+  [diag] education+prek cadence spreads={"outlayDelta":1.1416682353396883,"debtDelta":3.829288796716643,"gdpDelta":0.4906917849659338,"odDelta":0,"miDelta":0.030284042420390726}
+
+=== SUMMARY ===
+All tests PASSED. (27 diagnostics)

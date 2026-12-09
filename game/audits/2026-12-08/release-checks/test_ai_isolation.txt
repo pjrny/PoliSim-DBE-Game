@@ -1,0 +1,6 @@
+=== Direct rival action cannot debit or rewrite player ===
+=== Active and inactive rivals leave player simulation identical ===
+=== Save/import retains independent rival and deterministic continuation ===
+
+=== Rival isolation summary ===
+All rival isolation checks passed (16 assertions).

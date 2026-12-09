@@ -1,0 +1,51 @@
+start power score S = 68.4 → phase: The Top
+homelessness @t16 — Housing First: 467 | rental ban: 718
+cut50: growth t4 -8.16 vs baseline -8.47 | deficit Δ $bn 14.8
+drug.legal min overdose ratio vs enactment: 0.891 (cap −15% with public option)
+budget delete science: outlays 3031 → 3006
+endless: reached turn 60 | over: false | midterms: 4 | elections: 3
+upkeep: pc Δ with Housing First 8.21 vs clean turn 11.20
+  note (turn 27): Not enough Political Capital (need 22, have 10).
+  note (turn 31): Not enough Political Capital (need 14, have 7).
+  note (turn 35): Not enough Political Capital (need 18, have 11).
+  note (turn 36): Not enough campaign funds (need $15M, have $5M).
+
+=== PoliSim-DBE self-test (v0.3) ===
+turns simulated : 44 | over: false | (running)
+elections       : [{"turn":20,"year":2012,"pct":72.9,"won":true},{"turn":36,"year":2016,"pct":78.1,"won":true}]
+midterms        : [[12,258],[28,294],[44,312]]
+final year      : Q4 2018
+--- final metrics (simulated) ---
+real GDP $bn    : 24329.9  nominal $bn: 26380.8
+growth %        : 4.69  inflation %: 2.49
+unemployment %  : 3.63
+debt/GDP %      : 119.3  deficit $bn: 3504  revenue $bn: 5412
+med income $    : 90855
+homelessness k  : 305  overdoses: 47933  incarcerated m: 1.47
+sentiment       : 46.2  legitimacy: 47.4
+power score S   : 53.3 → Early Decline
+weighted apprv  : 77.3%
+party           : {"house":312,"senate":71,"governors":36,"president":true}
+determinants    : {"education":"71.0","innovation":"100.0","competitiveness":"68.5","military":"47.5","trade":"69.3","output":"100.0","fincenter":"91.5","reserve_fx":"90.2"}
+overdoses t8 — medicaid cut + universal health: 35450 | cut alone: 38665
+profiles: admin, bob, carol | admin hash: 4f7eafef | eventCaps ok
+event queue model: major-first ok, hooks ok, engine 1:1 contract ok (2-event turn T4)
+game modes: gfc incumbent T0=49.6 T20=44.8 T72=45.5 | realign T16=44.2 T36=44.3 | challenge win→govern ok, loss→keeps racing ok
+legacy repeal: SS line → 10% · savings $558bn/yr vs revenue lost $618bn/yr · mitigation 0.85 · unwind 4 turns · disruption 3.0034018494561834→2.0068036989123668→0.9992539203405959→0 · baseline 12-turn bit-for-bit unchanged
+dark tactics baseline regression: 30-turn end-state bit-for-bit identical (S=65.0, leg=39.8)
+misinformation: threshold 14 · scandal T15 after 15 campaigns (legit −10, blocs −7) · spam-run leg 38.3 vs honest 36.6
+lobby offers: 13 offered over 40 turns, max 2/turn, deterministic schedule
+corruption: no decay under obligations · >5 bleeds legitimacy −0.2/turn & fincenter −0.05/turn · cools 0.1/turn clean · caps at 10
+personas: 5 presets × 12 turns legal on replay · determinism per seed ✓ · baseline driver matches (xxv-b) capture within numeric tolerance · hum welfareActs 4/dark 0 vs mach welfareActs 0/dark 8 · od hum 37271 < base 39412 < mach 40033 · worst 60t run 238ms
+nightly: 2-seed batch → report.html + report-committed.html (30KB) + summary.md + traces.json + 30 ledger entries · traces.json sha256 9981269a63ae reproducible ✓
+vNext determinism: same-seed games produce identical state/opposition/SCOTUS ✓
+vNext campaign state: schema v2, boundaries=3, transition OK ✓
+vNext opposition: activate/deactivate/actions OK, returnPath momentum=30 ✓
+vNext states: 51 states, CA EV=54, DC EV=3, aggregation OK ✓
+vNext EC: total=538, House=435, ME/NE districts, Senate classes OK ✓
+vNext candidates: celeb pres=0.44 vs expert pres=0.36, celeb sen=0.27 vs expert sen=0.43 ✓
+vNext SCOTUS: 9 seats, ideology=0.50, appointment+retirement OK ✓
+vNext AI rival: persona=machiavelli, fairness=true ✓
+vNext legacy acts: 16 acts, SS resistance=92, decay schedules OK ✓
+
+All checks passed ✔

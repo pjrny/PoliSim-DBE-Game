@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-09T05:52:22.189Z",
+  "machine_checked": true,
+  "lean": {
+    "version": "4.19.0",
+    "commit": "6caaee842e9495688c1567e78c0e68dbb96942aa",
+    "lake_version": "5.0.0-6caaee8",
+    "platform": "x86_64-w64-windows-gnu"
+  },
+  "mathlib": {
+    "tag": "v4.19.0",
+    "commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "commands": [
+    {
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "PoliSimDBE/Core.lean"
+      ],
+      "cwd": "game/formal",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "lake",
+        "build"
+      ],
+      "cwd": "game/formal",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "PrintAxioms.lean"
+      ],
+      "cwd": "game/formal",
+      "exit_code": 0
+    }
+  ],
+  "declarations": [
+    {
+      "name": "PoliSimDBE.totalDeficit_eq_primaryDeficit_add_interest",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.nextDebt_eq_primary_plus_interest",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.nextDebt_ge_of_deficit_nonneg",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.nextDebt_le_of_deficit_nonpos",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.debtToGDP_nonneg",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.debtToGDP_pos",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.logistic_pos",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.logistic_lt_one",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.effectiveAnnualRate_bounds",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "PoliSimDBE.debtGrowthDrag_bounds",
+      "kernel_accepted": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "standard_foundational_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "custom_axioms_added": false,
+  "placeholders_or_unsafe_declarations": [],
+  "noncomputable_definitions": [
+    "debtToGDP",
+    "logistic",
+    "effectiveAnnualRate",
+    "debtGrowthDrag"
+  ],
+  "source_files": [
+    {
+      "path": "game/formal/PoliSimDBE/Core.lean",
+      "bytes": 4535,
+      "sha256": "bc92a6e1c25fda989668f10cc8f8009f59880468fc50682774ecc0a74f27a974"
+    },
+    {
+      "path": "game/formal/PoliSimDBE.lean",
+      "bytes": 23,
+      "sha256": "0fd68ea32ececa99bb4f766391ff8a07780b406290fd3af15d5fecad8eb59601"
+    },
+    {
+      "path": "game/formal/PrintAxioms.lean",
+      "bytes": 588,
+      "sha256": "ab96fdee8e362c1cbbadffe60fda0b3e77ebbab004a288686341d2530be39fc9"
+    },
+    {
+      "path": "game/formal/lean-toolchain",
+      "bytes": 25,
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    },
+    {
+      "path": "game/formal/lakefile.lean",
+      "bytes": 257,
+      "sha256": "b71c5d06012e3c6e7a2659926dd0eab4af7c619ce5bf063dbe5d2ac56f24b07a"
+    },
+    {
+      "path": "game/formal/lake-manifest.json",
+      "bytes": 3103,
+      "sha256": "c155576bef016523c1dede49f3c0ea0b2cd778f1154bf5724ea6d17d4645acb8"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "game/audits/2026-12-08/lean-compile.txt",
+      "bytes": 176,
+      "sha256": "054d8751e7e700b275172e31d6efc98abe2bcbecae8f842426ab331a6092c999"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-environment.txt",
+      "bytes": 166,
+      "sha256": "b009ac95a55bc22bd5df5818feecdfbb9429a2719156744e0661c0734ec5ed73"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-axioms.txt",
+      "bytes": 1019,
+      "sha256": "d32f1f3dfcccaf0c7da9f5102c9eedc70c4c16ee09553ff02cf7cef5aefbf226"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-compile-attempt1.txt",
+      "bytes": 59359,
+      "sha256": "e38c57ae151e8e8374b2b1145ce74b0fa1ea53989b7c34963ef3459840d2351e"
+    },
+    {
+      "path": "game/audits/2026-12-08/lean-compile-attempt2.txt",
+      "bytes": 930,
+      "sha256": "88f91fcf41f65f19d054dd54572f239b1b5c9c217fec0dfc0a74e5020fa07190"
+    }
+  ],
+  "scope": [
+    "Exact real-number deficit and debt-stock identities.",
+    "Monotonicity of the debt update under signed deficit and nonnegative-duration assumptions.",
+    "Debt/GDP nonnegativity and positivity under explicit sign assumptions.",
+    "Strict logistic, effective-interest-rate, and growth-drag bounds."
+  ],
+  "not_proven": [
+    "JavaScript floating-point or runtime equivalence.",
+    "Empirical calibration or forecast accuracy.",
+    "Economic elasticities, causal policy effects, or election behavior.",
+    "Consistency of every policy, event, and report with the formal subset."
+  ]
+}

@@ -1,0 +1,1 @@
+VALID JSON Schema 2020-12 with date/date-time formats: operations/research-log.example.json

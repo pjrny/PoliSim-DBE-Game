@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "foundation-leontief-1936-input-output",
+    "title": "Quantitative Input and Output Relations in the Economic Systems of the United States",
+    "authors": "Wassily W. Leontief",
+    "year": 1936,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "The Review of Economics and Statistics 18(3): 105",
+    "doi": "10.2307/1927837",
+    "url": "https://doi.org/10.2307/1927837",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1927837",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational interindustry accounting; useful for downstream production-flow logic and accounting consistency, not automatic multiplier transfer.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "national_accounts",
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "nominal_gdp",
+        "real_gdp_level",
+        "outlays"
+      ],
+      "determinants": [
+        "infrastructure",
+        "trade_balance"
+      ],
+      "voterBlocs": [
+        "workers"
+      ],
+      "acts": [
+        "infra",
+        "tariffs",
+        "green_energy"
+      ],
+      "decisions": [
+        "spending_composition",
+        "tariff_change"
+      ],
+      "downstreamEffects": [
+        "supply_chain_output",
+        "prices",
+        "employment"
+      ],
+      "geography": [
+        "United States"
+      ],
+      "methods": [
+        "input_output_accounts"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1927837",
+      "resolvedDoi": "10.2307/1927837",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-keynes-1936-general-theory",
+    "title": "The General Theory of Employment, Interest and Money",
+    "authors": "John Maynard Keynes",
+    "year": 1936,
+    "type": "book",
+    "domain": "debt_accounts",
+    "venue": "Macmillan and Co., Ltd., London; xii + 403 pp.",
+    "url": null,
+    "verificationUrl": "https://www.nature.com/articles/137761a0.pdf",
+    "relevance": "Foundational macroeconomic framework for employment, interest and aggregate demand; modern reduced-form mappings require independent review.",
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [
+        "real_gdp_level",
+        "unemployment",
+        "debt_gdp"
+      ],
+      "determinants": [
+        "debt_credit",
+        "market_depth"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "infra",
+        "welfare",
+        "tax"
+      ],
+      "decisions": [
+        "fiscal_stance",
+        "monetary_fiscal_response"
+      ],
+      "downstreamEffects": [
+        "aggregate_demand",
+        "unemployment",
+        "interest_rates"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "macroeconomic_theory"
+      ]
+    },
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted for this original monograph.",
+      "Bibliographic identity is checked against contemporaneous scholarly, university, publisher or library sources; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Contemporaneous scholarly, university, publisher or library source",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true,
+      "editionNote": "First London edition 1936; US Harcourt, Brace edition also 1936. Contemporaneous Nature review checked."
+    }
+  },
+  {
+    "id": "foundation-domar-1944-debt-income",
+    "title": "The “Burden of the Debt” and the National Income",
+    "authors": "Evsey D. Domar",
+    "year": 1944,
+    "domain": "debt_accounts",
+    "venue": "American Economic Review 34(4): 798–827",
+    "url": "https://www.jstor.org/stable/1807397",
+    "verificationUrl": "https://www.jstor.org/stable/i331340",
+    "relevance": "Foundational debt-dynamics analysis connecting growth, interest and debt burden; accounting conventions and model assumptions require exact review.",
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted. The JSTOR identifier is a stable source identifier, not represented as a registered DOI.",
+      "Bibliographic identity is checked; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Authoritative stable original source or original scan",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true
+    },
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "debt_gdp",
+        "nominal_gdp",
+        "outlays"
+      ],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [
+        "debt_sustainability_rule"
+      ],
+      "downstreamEffects": [
+        "debt_gdp",
+        "interest_outlays",
+        "nominal_gdp"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "analytical_dynamic_model"
+      ]
+    }
+  },
+  {
+    "id": "foundation-samuelson-1954-public-expenditure",
+    "title": "The Pure Theory of Public Expenditure",
+    "authors": "Paul A. Samuelson",
+    "year": 1954,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "The Review of Economics and Statistics 36(4): 387",
+    "doi": "10.2307/1925895",
+    "url": "https://doi.org/10.2307/1925895",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1925895",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Defines pure public-good conditions; supports review of spending categorization rather than assuming all outlays have one multiplier.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [
+        "outlays",
+        "nominal_gdp"
+      ],
+      "determinants": [
+        "governance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "infra",
+        "education",
+        "healthcare",
+        "welfare"
+      ],
+      "decisions": [
+        "public_spending_composition"
+      ],
+      "downstreamEffects": [
+        "public_goods",
+        "outlays",
+        "welfare"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "welfare_economics"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1925895",
+      "resolvedDoi": "10.2307/1925895",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-diamond-1965-national-debt",
+    "title": "National Debt in a Neoclassical Growth Model",
+    "authors": "Peter A. Diamond",
+    "year": 1965,
+    "domain": "debt_accounts",
+    "venue": "American Economic Review 55(5): 1126–1150",
+    "url": "https://www.jstor.org/stable/1809231",
+    "verificationUrl": "https://www.aeaweb.org/aer/top20/55.5.1126-1150.pdf",
+    "relevance": "Foundational overlapping-generations analysis of internal/external debt and dynamic efficiency; assumptions must remain visible.",
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted. The JSTOR identifier is a stable source identifier, not represented as a registered DOI.",
+      "Bibliographic identity is checked; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Authoritative stable original source or original scan",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true
+    },
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "debt_gdp",
+        "real_gdp_level",
+        "receipts",
+        "outlays"
+      ],
+      "determinants": [
+        "debt_credit",
+        "demographics"
+      ],
+      "voterBlocs": [
+        "workers",
+        "seniors",
+        "capitalists"
+      ],
+      "acts": [
+        "tax",
+        "welfare"
+      ],
+      "decisions": [
+        "debt_finance",
+        "intergenerational_policy"
+      ],
+      "downstreamEffects": [
+        "saving",
+        "capital_stock",
+        "interest_rates",
+        "debt_gdp"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "overlapping_generations",
+        "growth_model"
+      ]
+    }
+  },
+  {
+    "id": "foundation-barro-1974-bonds-net-wealth",
+    "title": "Are Government Bonds Net Wealth?",
+    "authors": "Robert J. Barro",
+    "year": 1974,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "Journal of Political Economy 82(6): 1095-1117",
+    "doi": "10.1086/260266",
+    "url": "https://doi.org/10.1086/260266",
+    "verificationUrl": "https://api.crossref.org/works/10.1086%2F260266",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational debt-neutrality model and assumptions; a mechanism hypothesis to test, not a rule that debt never affects behavior.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "debt_gdp",
+        "receipts",
+        "outlays"
+      ],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [
+        "capitalists",
+        "workers",
+        "seniors"
+      ],
+      "acts": [
+        "tax",
+        "welfare"
+      ],
+      "decisions": [
+        "debt_finance",
+        "tax_finance"
+      ],
+      "downstreamEffects": [
+        "saving",
+        "interest_rates",
+        "debt_gdp"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "overlapping_generations",
+        "theoretical_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1086/260266",
+      "resolvedDoi": "10.1086/260266",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-bohn-1998-public-debt",
+    "title": "The Behavior of U. S. Public Debt and Deficits",
+    "authors": "H. Bohn",
+    "year": 1998,
+    "type": "journal-article",
+    "evidenceClass": "causal_empirical",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "The Quarterly Journal of Economics 113(3): 949-963",
+    "doi": "10.1162/003355398555793",
+    "url": "https://doi.org/10.1162/003355398555793",
+    "verificationUrl": "https://api.crossref.org/works/10.1162%2F003355398555793",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Empirical fiscal-response reference for reviewing primary-balance feedback to debt; period, specification and fiscal-rule transportability matter.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "debt_gdp",
+        "receipts",
+        "outlays"
+      ],
+      "determinants": [
+        "debt_credit",
+        "governance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "welfare",
+        "infra"
+      ],
+      "decisions": [
+        "fiscal_response_rule"
+      ],
+      "downstreamEffects": [
+        "primary_balance",
+        "debt_gdp"
+      ],
+      "geography": [
+        "United States"
+      ],
+      "methods": [
+        "time_series",
+        "fiscal_response"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1162/003355398555793",
+      "resolvedDoi": "10.1162/003355398555793",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-auerbach-gorodnichenko-2012-fiscal-responses",
+    "title": "Measuring the Output Responses to Fiscal Policy",
+    "authors": "Alan J Auerbach; Yuriy Gorodnichenko",
+    "year": 2012,
+    "type": "journal-article",
+    "evidenceClass": "causal_empirical",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "American Economic Journal: Economic Policy 4(2): 1-27",
+    "doi": "10.1257/pol.4.2.1",
+    "url": "https://doi.org/10.1257/pol.4.2.1",
+    "verificationUrl": "https://api.crossref.org/works/10.1257%2Fpol.4.2.1",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "State-contingent fiscal-response evidence; relevant to regime-dependent multipliers but not transferable as one fixed production coefficient.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "policy_evaluation"
+      ],
+      "metrics": [
+        "real_gdp_level",
+        "outlays",
+        "receipts"
+      ],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [
+        "workers"
+      ],
+      "acts": [
+        "infra",
+        "welfare",
+        "tax"
+      ],
+      "decisions": [
+        "fiscal_stance",
+        "spending_change"
+      ],
+      "downstreamEffects": [
+        "real_gdp_level",
+        "unemployment",
+        "debt_gdp"
+      ],
+      "geography": [
+        "United States"
+      ],
+      "methods": [
+        "time_series",
+        "state_dependent_response"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1257/pol.4.2.1",
+      "resolvedDoi": "10.1257/pol.4.2.1",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-herndon-ash-pollin-2014-debt-critique",
+    "title": "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff",
+    "authors": "T. Herndon; M. Ash; R. Pollin",
+    "year": 2014,
+    "type": "journal-article",
+    "evidenceClass": "causal_empirical",
+    "domain": "debt_accounts",
+    "status": "verified_exact",
+    "venue": "Cambridge Journal of Economics 38(2): 257-279",
+    "doi": "10.1093/cje/bet075",
+    "url": "https://doi.org/10.1093/cje/bet075",
+    "verificationUrl": "https://api.crossref.org/works/10.1093%2Fcje%2Fbet075",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Replication critique demonstrating why spreadsheet, coding, weighting and selective-data decisions require inspection before debt-growth mechanisms are used.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "policy_evaluation"
+      ],
+      "metrics": [
+        "debt_gdp",
+        "real_gdp_level"
+      ],
+      "determinants": [
+        "debt_credit"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "tax",
+        "infra"
+      ],
+      "decisions": [
+        "debt_growth_candidate_review"
+      ],
+      "downstreamEffects": [
+        "real_gdp_growth",
+        "debt_gdp"
+      ],
+      "geography": [
+        "Cross-national"
+      ],
+      "methods": [
+        "replication",
+        "sensitivity_analysis"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1093/cje/bet075",
+      "resolvedDoi": "10.1093/cje/bet075",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    },
+    "publicationNote": "Crossref print issue: 2014, 38(2), 257–279; online publication history is earlier. Preserve this distinction."
+  },
+  {
+    "id": "foundation-kuznets-1955-growth-inequality",
+    "title": "Economic Growth and Income Inequality",
+    "authors": "Simon Kuznets",
+    "year": 1955,
+    "domain": "growth_income",
+    "venue": "American Economic Review 45(1): 1–28",
+    "url": "https://www.jstor.org/stable/1811581",
+    "verificationUrl": "https://www.jstor.org/stable/1811581",
+    "relevance": "Foundational historical hypothesis on growth and inequality; not a universal law or an automatic median-income response.",
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted. The JSTOR identifier is a stable source identifier, not represented as a registered DOI.",
+      "Bibliographic identity is checked; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Authoritative stable original source or original scan",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true
+    },
+    "tags": {
+      "pillars": [
+        "income_distribution",
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "median_income",
+        "real_gdp_level"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax",
+        "education",
+        "welfare"
+      ],
+      "decisions": [
+        "development_distribution_candidate"
+      ],
+      "downstreamEffects": [
+        "inequality",
+        "median_income"
+      ],
+      "geography": [
+        "Cross-national"
+      ],
+      "methods": [
+        "historical_synthesis",
+        "hypothesis"
+      ]
+    }
+  },
+  {
+    "id": "foundation-solow-1956-growth",
+    "title": "A Contribution to the Theory of Economic Growth",
+    "authors": "Robert M. Solow",
+    "year": 1956,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "growth_income",
+    "status": "verified_exact",
+    "venue": "The Quarterly Journal of Economics 70(1): 65",
+    "doi": "10.2307/1884513",
+    "url": "https://doi.org/10.2307/1884513",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1884513",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational capital-accumulation and growth-accounting baseline; production, saving and technological-assumption mappings require explicit review.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "national_accounts"
+      ],
+      "metrics": [
+        "real_gdp_level",
+        "median_income"
+      ],
+      "determinants": [
+        "innovation",
+        "infrastructure",
+        "demographics"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "infra",
+        "education",
+        "green_energy"
+      ],
+      "decisions": [
+        "capital_accumulation",
+        "investment_policy"
+      ],
+      "downstreamEffects": [
+        "real_gdp_level",
+        "productivity",
+        "median_income"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "growth_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1884513",
+      "resolvedDoi": "10.2307/1884513",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-atkinson-1970-inequality",
+    "title": "On the measurement of inequality",
+    "authors": "Anthony B Atkinson",
+    "year": 1970,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "growth_income",
+    "status": "verified_exact",
+    "venue": "Journal of Economic Theory 2(3): 244-263",
+    "doi": "10.1016/0022-0531(70)90039-6",
+    "url": "https://doi.org/10.1016/0022-0531(70)90039-6",
+    "verificationUrl": "https://api.crossref.org/works/10.1016%2F0022-0531%2870%2990039-6",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational social-welfare basis for inequality measurement; helps separate positive income distributions from normative welfare weights.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "income_distribution",
+        "policy_evaluation"
+      ],
+      "metrics": [
+        "median_income"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [
+        "inequality_metric_choice",
+        "redistribution"
+      ],
+      "downstreamEffects": [
+        "welfare",
+        "distribution"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "measurement_theory",
+        "welfare_economics"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1016/0022-0531(70)90039-6",
+      "resolvedDoi": "10.1016/0022-0531(70)90039-6",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-akerlof-1970-lemons",
+    "title": "The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism",
+    "authors": "George A. Akerlof",
+    "year": 1970,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "growth_income",
+    "status": "verified_exact",
+    "venue": "The Quarterly Journal of Economics 84(3): 488",
+    "doi": "10.2307/1879431",
+    "url": "https://doi.org/10.2307/1879431",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1879431",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational asymmetric-information mechanism; relevant to market and administrative-program assumptions, not a direct fiscal coefficient.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "law_institutions",
+        "policy_evaluation"
+      ],
+      "metrics": [
+        "nominal_gdp"
+      ],
+      "determinants": [
+        "market_depth",
+        "governance"
+      ],
+      "voterBlocs": [
+        "capitalists",
+        "workers"
+      ],
+      "acts": [
+        "healthcare",
+        "housing",
+        "lvt"
+      ],
+      "decisions": [
+        "market_regulation"
+      ],
+      "downstreamEffects": [
+        "market_participation",
+        "prices"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "information_economics",
+        "analytical_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1879431",
+      "resolvedDoi": "10.2307/1879431",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-piketty-2014-capital-english",
+    "title": "Capital in the Twenty-First Century",
+    "authors": "Thomas Piketty",
+    "year": 2014,
+    "type": "edited-book",
+    "evidenceClass": "foundational",
+    "domain": "growth_income",
+    "status": "verified_exact",
+    "venue": "Harvard University Press",
+    "doi": "10.4159/9780674369542",
+    "url": "https://doi.org/10.4159/9780674369542",
+    "verificationUrl": "https://api.crossref.org/works/10.4159%2F9780674369542",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Historical-distributional synthesis for reviewing capital-income and wealth-gap constructs; edition and data-vintage distinctions are essential.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "income_distribution",
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "median_income",
+        "nominal_gdp"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "capitalists",
+        "workers"
+      ],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [
+        "wealth_tax",
+        "capital_income_tax"
+      ],
+      "downstreamEffects": [
+        "wealth_gap",
+        "receipts"
+      ],
+      "geography": [
+        "Cross-national"
+      ],
+      "methods": [
+        "historical_synthesis",
+        "distributional_accounts"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.4159/9780674369542",
+      "resolvedDoi": "10.4159/9780674369542",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    },
+    "edition": "English translation by Arthur Goldhammer; original French edition published in 2013."
+  },
+  {
+    "id": "foundation-simon-1955-bounded-rationality",
+    "title": "A Behavioral Model of Rational Choice",
+    "authors": "Herbert A. Simon",
+    "year": 1955,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "judgment",
+    "status": "verified_exact",
+    "venue": "The Quarterly Journal of Economics 69(1): 99",
+    "doi": "10.2307/1884852",
+    "url": "https://doi.org/10.2307/1884852",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1884852",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational bounded-rationality model; motivates satisficing and information-limit alternatives to omniscient persona optimization.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "judgment_decision",
+        "electoral_behavior"
+      ],
+      "metrics": [],
+      "determinants": [
+        "governance"
+      ],
+      "voterBlocs": [
+        "technocrats",
+        "workers",
+        "youth",
+        "seniors"
+      ],
+      "acts": [],
+      "decisions": [
+        "persona_decision_gate",
+        "information_constraint"
+      ],
+      "downstreamEffects": [
+        "policy_choice",
+        "decision_consistency"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "bounded_rationality",
+        "analytical_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1884852",
+      "resolvedDoi": "10.2307/1884852",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-tversky-kahneman-1974-heuristics",
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "authors": "Amos Tversky; Daniel Kahneman",
+    "year": 1974,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "judgment",
+    "status": "verified_exact",
+    "venue": "Science 185(4157): 1124-1131",
+    "doi": "10.1126/science.185.4157.1124",
+    "url": "https://doi.org/10.1126/science.185.4157.1124",
+    "verificationUrl": "https://api.crossref.org/works/10.1126%2Fscience.185.4157.1124",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational evidence program on heuristics; motivates explicit decision-bias hypotheses rather than universal voter irrationality.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "judgment_decision",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [
+        "youth",
+        "seniors",
+        "workers",
+        "capitalists",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [],
+      "decisions": [
+        "persona_decision_gate",
+        "information_response"
+      ],
+      "downstreamEffects": [
+        "approval_bias",
+        "decision_error"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "experiments",
+        "heuristics"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1126/science.185.4157.1124",
+      "resolvedDoi": "10.1126/science.185.4157.1124",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-kahneman-tversky-1979-prospect-theory",
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "authors": "Daniel Kahneman; Amos Tversky",
+    "year": 1979,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "judgment",
+    "status": "verified_exact",
+    "venue": "Econometrica 47(2): 263",
+    "doi": "10.2307/1914185",
+    "url": "https://doi.org/10.2307/1914185",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1914185",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational reference-dependent choice model; supports candidate decision gates for gains, losses and probability weighting with population review.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "judgment_decision",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors"
+      ],
+      "acts": [],
+      "decisions": [
+        "risk_decision_gate",
+        "loss_framing"
+      ],
+      "downstreamEffects": [
+        "approval_response",
+        "policy_choice"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "experimental_theory",
+        "behavioral_decision_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1914185",
+      "resolvedDoi": "10.2307/1914185",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-pissarides-1985-unemployment-vacancies",
+    "title": "Short-Run Equilibrium Dynamics of Unemployment, Vacancies, and Real Wages",
+    "authors": "Christopher A. Pissarides",
+    "year": 1985,
+    "domain": "labor",
+    "venue": "American Economic Review 75(4): 676–690",
+    "url": "https://www.jstor.org/stable/1821347",
+    "verificationUrl": "https://www.jstor.org/stable/1821347",
+    "relevance": "Foundational short-run matching dynamics; relevant to labor-market lags and unemployment propagation, subject to mapping review.",
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted. The JSTOR identifier is a stable source identifier, not represented as a registered DOI.",
+      "Bibliographic identity is checked; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Authoritative stable original source or original scan",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true
+    },
+    "tags": {
+      "pillars": [
+        "labor"
+      ],
+      "metrics": [
+        "unemployment",
+        "median_income"
+      ],
+      "determinants": [
+        "demographics"
+      ],
+      "voterBlocs": [
+        "workers",
+        "youth"
+      ],
+      "acts": [
+        "welfare",
+        "education",
+        "ubi"
+      ],
+      "decisions": [
+        "labor_market_response"
+      ],
+      "downstreamEffects": [
+        "unemployment",
+        "vacancies",
+        "wages"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "search_and_matching",
+        "dynamic_model"
+      ]
+    }
+  },
+  {
+    "id": "foundation-mortensen-pissarides-1994-unemployment",
+    "title": "Job Creation and Job Destruction in the Theory of Unemployment",
+    "authors": "D. T. Mortensen; C. A. Pissarides",
+    "year": 1994,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "labor",
+    "status": "verified_exact",
+    "venue": "The Review of Economic Studies 61(3): 397-415",
+    "doi": "10.2307/2297896",
+    "url": "https://doi.org/10.2307/2297896",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F2297896",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational search-and-matching dynamics for job creation, destruction and unemployment timing.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "labor",
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "unemployment",
+        "median_income"
+      ],
+      "determinants": [
+        "demographics"
+      ],
+      "voterBlocs": [
+        "workers",
+        "youth"
+      ],
+      "acts": [
+        "welfare",
+        "education",
+        "ubi"
+      ],
+      "decisions": [
+        "labor_policy",
+        "hiring_response"
+      ],
+      "downstreamEffects": [
+        "unemployment",
+        "wages",
+        "vacancies"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "search_and_matching",
+        "dynamic_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/2297896",
+      "resolvedDoi": "10.2307/2297896",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-coase-1960-social-cost",
+    "title": "The Problem of Social Cost",
+    "authors": "R. H. Coase",
+    "year": 1960,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "law",
+    "status": "verified_exact",
+    "venue": "The Journal of Law and Economics 3: 1-44",
+    "doi": "10.1086/466560",
+    "url": "https://doi.org/10.1086/466560",
+    "verificationUrl": "https://api.crossref.org/works/10.1086%2F466560",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational analysis of externalities, transaction costs and legal allocation; relevant to policy institutional-assumption review.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "law_institutions",
+        "policy_evaluation"
+      ],
+      "metrics": [
+        "nominal_gdp"
+      ],
+      "determinants": [
+        "rule_of_law",
+        "governance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "law",
+        "green_energy",
+        "housing"
+      ],
+      "decisions": [
+        "liability_rules",
+        "regulatory_design"
+      ],
+      "downstreamEffects": [
+        "externality",
+        "transaction_cost"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "conceptual_legal_economic_analysis"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1086/466560",
+      "resolvedDoi": "10.1086/466560",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-olson-1965-collective-action",
+    "title": "The Logic of Collective Action: Public Goods and the Theory of Groups",
+    "authors": "Mancur Olson, Jr.",
+    "year": 1965,
+    "type": "book",
+    "domain": "law",
+    "venue": "Harvard University Press, Cambridge, Massachusetts; Harvard Economic Studies 124; x + 176 pp.",
+    "url": "https://www.hup.harvard.edu/catalog.php?isbn=9780674537514",
+    "verificationUrl": "https://lib.ugent.be/en/catalog/rug01:000015133",
+    "relevance": "Foundational group-action mechanism for organization, lobbying and free riding; bloc size alone must not be equated with political power.",
+    "tags": {
+      "pillars": [
+        "law_institutions",
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "governance",
+        "institutional_trust"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "democracy",
+        "church",
+        "media"
+      ],
+      "decisions": [
+        "collective_action_gate",
+        "lobbying_response"
+      ],
+      "downstreamEffects": [
+        "organization",
+        "policy_influence"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "collective_action_theory"
+      ]
+    },
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted for this original monograph.",
+      "Bibliographic identity is checked against contemporaneous scholarly, university, publisher or library sources; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Contemporaneous scholarly, university, publisher or library source",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true,
+      "editionNote": "First edition 1965 distinguished from the 1971 second edition."
+    }
+  },
+  {
+    "id": "foundation-becker-1968-crime-punishment",
+    "title": "Crime and Punishment: An Economic Approach",
+    "authors": "Gary S. Becker",
+    "year": 1968,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "law",
+    "status": "verified_exact",
+    "venue": "Journal of Political Economy 76(2): 169-217",
+    "doi": "10.1086/259394",
+    "url": "https://doi.org/10.1086/259394",
+    "verificationUrl": "https://api.crossref.org/works/10.1086%2F259394",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational deterrence model; useful as a hypothesis about sanctions and expected costs, not a calibrated incarceration elasticity.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "law_institutions",
+        "social_policy"
+      ],
+      "metrics": [
+        "incarcerated_millions"
+      ],
+      "determinants": [
+        "rule_of_law"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "law",
+        "drug"
+      ],
+      "decisions": [
+        "sanction_design",
+        "drug_enforcement"
+      ],
+      "downstreamEffects": [
+        "offending",
+        "incarceration",
+        "outlays"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "rational_choice_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1086/259394",
+      "resolvedDoi": "10.1086/259394",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-north-1990-institutions",
+    "title": "Institutions, Institutional Change and Economic Performance",
+    "authors": "Douglass C. North",
+    "year": 1990,
+    "type": "monograph",
+    "evidenceClass": "foundational",
+    "domain": "law",
+    "status": "verified_exact",
+    "venue": "Cambridge University Press",
+    "doi": "10.1017/cbo9780511808678",
+    "url": "https://doi.org/10.1017/cbo9780511808678",
+    "verificationUrl": "https://api.crossref.org/works/10.1017%2Fcbo9780511808678",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Institutional-change framework for rules, enforcement and path dependence; does not supply a universal institutional-trust coefficient.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "law_institutions",
+        "international_system"
+      ],
+      "metrics": [
+        "nominal_gdp"
+      ],
+      "determinants": [
+        "institutional_trust",
+        "rule_of_law",
+        "governance"
+      ],
+      "voterBlocs": [],
+      "acts": [
+        "law",
+        "democracy"
+      ],
+      "decisions": [
+        "institutional_reform"
+      ],
+      "downstreamEffects": [
+        "institutional_trust",
+        "governance",
+        "growth"
+      ],
+      "geography": [
+        "Cross-national"
+      ],
+      "methods": [
+        "institutional_analysis",
+        "historical_synthesis"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1017/CBO9780511808678",
+      "resolvedDoi": "10.1017/cbo9780511808678",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-rubin-1974-causal-effects",
+    "title": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+    "authors": "Donald B. Rubin",
+    "year": 1974,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "synthesis",
+    "status": "verified_exact",
+    "venue": "Journal of Educational Psychology 66(5): 688-701",
+    "doi": "10.1037/h0037350",
+    "url": "https://doi.org/10.1037/h0037350",
+    "verificationUrl": "https://api.crossref.org/works/10.1037%2Fh0037350",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational potential-outcomes framing for independent one-decision counterfactuals and causal-estimand discipline.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [
+        "counterfactual_design",
+        "candidate_evaluation"
+      ],
+      "downstreamEffects": [
+        "causal_effect_identification"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "potential_outcomes",
+        "experimental_design"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1037/h0037350",
+      "resolvedDoi": "10.1037/h0037350",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-ramsey-1927-taxation",
+    "title": "A Contribution to the Theory of Taxation",
+    "authors": "F. P. Ramsey",
+    "year": 1927,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "taxation",
+    "status": "verified_exact",
+    "venue": "The Economic Journal 37(145): 47",
+    "doi": "10.2307/2222721",
+    "url": "https://doi.org/10.2307/2222721",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F2222721",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational optimal-commodity-tax framework; useful for reviewing tax distortion logic, not for importing modern statutory rates.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "receipts"
+      ],
+      "determinants": [],
+      "voterBlocs": [
+        "capitalists",
+        "workers"
+      ],
+      "acts": [
+        "tax"
+      ],
+      "decisions": [
+        "tax_schedule",
+        "budget_balance"
+      ],
+      "downstreamEffects": [
+        "deadweight_loss",
+        "receipts"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "analytical_welfare_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/2222721",
+      "resolvedDoi": "10.2307/2222721",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-harberger-1962-corporate-tax-incidence",
+    "title": "The Incidence of the Corporation Income Tax",
+    "authors": "Arnold C. Harberger",
+    "year": 1962,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "taxation",
+    "status": "verified_exact",
+    "venue": "Journal of Political Economy 70(3): 215-240",
+    "doi": "10.1086/258636",
+    "url": "https://doi.org/10.1086/258636",
+    "verificationUrl": "https://api.crossref.org/works/10.1086%2F258636",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational general-equilibrium tax-incidence analysis; warns against assigning corporate tax burden entirely to one bloc.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [
+        "receipts",
+        "median_income"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax"
+      ],
+      "decisions": [
+        "corporate_tax_change"
+      ],
+      "downstreamEffects": [
+        "wages",
+        "capital_returns",
+        "prices",
+        "receipts"
+      ],
+      "geography": [
+        "United States"
+      ],
+      "methods": [
+        "general_equilibrium_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1086/258636",
+      "resolvedDoi": "10.1086/258636",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-mirrlees-1971-optimal-income-tax",
+    "title": "An Exploration in the Theory of Optimum Income Taxation",
+    "authors": "J. A. Mirrlees",
+    "year": 1971,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "taxation",
+    "status": "verified_exact",
+    "venue": "The Review of Economic Studies 38(2): 175",
+    "doi": "10.2307/2296779",
+    "url": "https://doi.org/10.2307/2296779",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F2296779",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational nonlinear income-tax and incentive model; informs mechanism review of labor response and redistribution.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution",
+        "labor"
+      ],
+      "metrics": [
+        "receipts",
+        "median_income"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax"
+      ],
+      "decisions": [
+        "income_tax_schedule",
+        "redistribution"
+      ],
+      "downstreamEffects": [
+        "labor_supply",
+        "receipts",
+        "median_income"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "optimal_taxation",
+        "mechanism_design"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/2296779",
+      "resolvedDoi": "10.2307/2296779",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-fullerton-metcalf-2002-tax-incidence",
+    "title": "Chapter 26 Tax incidence",
+    "authors": "Don Fullerton; Gilbert E. Metcalf",
+    "year": 2002,
+    "type": "book-chapter",
+    "evidenceClass": "review",
+    "domain": "taxation",
+    "status": "verified_exact",
+    "venue": "Handbook of Public Economics: 1787-1872",
+    "doi": "10.1016/s1573-4420(02)80005-2",
+    "url": "https://doi.org/10.1016/s1573-4420(02)80005-2",
+    "verificationUrl": "https://api.crossref.org/works/10.1016%2Fs1573-4420%2802%2980005-2",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Substantial synthesis of tax-incidence theory and evidence; a review map, not a coefficient-extraction shortcut.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "macro_fiscal",
+        "income_distribution"
+      ],
+      "metrics": [
+        "receipts",
+        "median_income"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax",
+        "lvt"
+      ],
+      "decisions": [
+        "tax_incidence_review"
+      ],
+      "downstreamEffects": [
+        "wages",
+        "prices",
+        "capital_returns",
+        "receipts"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "handbook_review"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1016/S1573-4420(02)80005-2",
+      "resolvedDoi": "10.1016/s1573-4420(02)80005-2",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-campbell-converse-miller-stokes-1960-american-voter",
+    "title": "The American Voter",
+    "authors": "Angus Campbell; Philip E. Converse; Warren E. Miller; Donald E. Stokes",
+    "year": 1960,
+    "type": "book",
+    "domain": "voter_blocs",
+    "venue": "John Wiley & Sons, New York/London; viii + 573 pp.",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/A/bo24047989.html",
+    "verificationUrl": "https://www.cambridge.org/core/journals/american-political-science-review/article/american-voter-by-a-campbell-p-converse-w-miller-and-d-stokes-new-york-john-wiley-sons-inc-1960-pp-viii-573-850/69AAAF432EAB1A6C2BDC2EA3C89BC47A",
+    "relevance": "Foundational survey-based account of partisan identification and vote choice; historical electorates cannot be transported directly to modern blocs.",
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "polarization",
+        "institutional_trust"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [
+        "partisanship_update",
+        "vote_choice"
+      ],
+      "downstreamEffects": [
+        "turnout",
+        "approval",
+        "party_attachment"
+      ],
+      "geography": [
+        "United States"
+      ],
+      "methods": [
+        "survey_research",
+        "panel_analysis"
+      ]
+    },
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted for this original monograph.",
+      "Bibliographic identity is checked against contemporaneous scholarly, university, publisher or library sources; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Contemporaneous scholarly, university, publisher or library source",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true,
+      "editionNote": "Original 1960 Wiley edition distinguished from later Chicago reprints."
+    }
+  },
+  {
+    "id": "foundation-manski-1993-reflection",
+    "title": "Identification of Endogenous Social Effects: The Reflection Problem",
+    "authors": "Charles F. Manski",
+    "year": 1993,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "voter_blocs",
+    "status": "verified_exact",
+    "venue": "The Review of Economic Studies 60(3): 531",
+    "doi": "10.2307/2298123",
+    "url": "https://doi.org/10.2307/2298123",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F2298123",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Identification warning for endogenous social effects; directly relevant before attributing bloc opinion to peer contagion.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "policy_evaluation",
+        "political_psychology",
+        "electoral_behavior"
+      ],
+      "metrics": [],
+      "determinants": [
+        "polarization"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "media",
+        "church"
+      ],
+      "decisions": [
+        "social_contagion_candidate"
+      ],
+      "downstreamEffects": [
+        "approval",
+        "polarization",
+        "vote_choice"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "identification_theory"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/2298123",
+      "resolvedDoi": "10.2307/2298123",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-hotelling-1929-spatial-competition",
+    "title": "Stability in Competition",
+    "authors": "Harold Hotelling",
+    "year": 1929,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "voting",
+    "status": "verified_exact",
+    "venue": "The Economic Journal 39(153): 41",
+    "doi": "10.2307/2224214",
+    "url": "https://doi.org/10.2307/2224214",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F2224214",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational spatial-competition model; a baseline for platform logic with strong assumptions that must not be treated as a complete voter model.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "polarization"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "media",
+        "democracy"
+      ],
+      "decisions": [
+        "platform_positioning"
+      ],
+      "downstreamEffects": [
+        "polarization",
+        "vote_choice"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "spatial_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/2224214",
+      "resolvedDoi": "10.2307/2224214",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-arrow-1951-social-choice",
+    "title": "Social Choice and Individual Values",
+    "authors": "Kenneth J. Arrow",
+    "year": 1951,
+    "type": "book",
+    "domain": "voting",
+    "venue": "Cowles Commission Monograph No. 12; John Wiley & Sons / Chapman & Hall; xi + 99 pp.",
+    "url": "https://cowles.yale.edu/sites/default/files/2022-09/m15-all.pdf",
+    "verificationUrl": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp56070",
+    "relevance": "Foundational social-choice result; warns against assuming that aggregated voter preferences automatically form a coherent policy objective.",
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "law_institutions",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "governance",
+        "polarization"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "democracy"
+      ],
+      "decisions": [
+        "preference_aggregation",
+        "coalition_decision"
+      ],
+      "downstreamEffects": [
+        "policy_consistency",
+        "representation"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "axiomatic_social_choice"
+      ]
+    },
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted for this original monograph.",
+      "Bibliographic identity is checked against contemporaneous scholarly, university, publisher or library sources; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Contemporaneous scholarly, university, publisher or library source",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true,
+      "editionNote": "First edition 1951; later editions must not be silently substituted."
+    }
+  },
+  {
+    "id": "foundation-downs-1957-economic-democracy",
+    "title": "An Economic Theory of Democracy",
+    "authors": "Anthony Downs",
+    "year": 1957,
+    "type": "book",
+    "domain": "voting",
+    "venue": "Harper & Brothers, New York; viii + 310 pp.",
+    "url": "https://www.jstor.org/stable/1809781",
+    "verificationUrl": "https://www.jstor.org/stable/1809781",
+    "relevance": "Foundational spatial voting, information and party-competition framework; its rational-choice assumptions require behavioral qualification.",
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [
+        "polarization"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "democracy",
+        "media"
+      ],
+      "decisions": [
+        "platform_positioning",
+        "information_acquisition"
+      ],
+      "downstreamEffects": [
+        "vote_choice",
+        "turnout",
+        "polarization"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "formal_political_economy"
+      ]
+    },
+    "evidenceClass": "foundational",
+    "status": "verified_original_no_doi",
+    "doi": null,
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "cautions": [
+      "No DOI is asserted for this original monograph.",
+      "Bibliographic identity is checked against contemporaneous scholarly, university, publisher or library sources; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes."
+    ],
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Contemporaneous scholarly, university, publisher or library source",
+      "observedOn": "2026-12-07",
+      "exactTitleMatch": true,
+      "editionNote": "Original publisher Harper & Brothers; later Harper & Row citations are not treated as the original imprint."
+    }
+  },
+  {
+    "id": "foundation-riker-ordeshook-1968-calculus-voting",
+    "title": "A Theory of the Calculus of Voting",
+    "authors": "William H. Riker; Peter C. Ordeshook",
+    "year": 1968,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "voting",
+    "status": "verified_exact",
+    "venue": "American Political Science Review 62(1): 25-42",
+    "doi": "10.2307/1953324",
+    "url": "https://doi.org/10.2307/1953324",
+    "verificationUrl": "https://api.crossref.org/works/10.2307%2F1953324",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational instrumental turnout calculus; a baseline requiring expressive, habit, social and institutional mechanisms before use as a complete turnout model.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "judgment_decision"
+      ],
+      "metrics": [],
+      "determinants": [
+        "polarization"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists",
+        "youth",
+        "seniors",
+        "religious",
+        "immigrants",
+        "technocrats"
+      ],
+      "acts": [
+        "democracy"
+      ],
+      "decisions": [
+        "turnout_decision",
+        "franchise_cost"
+      ],
+      "downstreamEffects": [
+        "turnout",
+        "vote_choice"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "formal_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.2307/1953324",
+      "resolvedDoi": "10.2307/1953324",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  },
+  {
+    "id": "foundation-meltzer-richard-1981-government-size",
+    "title": "A Rational Theory of the Size of Government",
+    "authors": "Allan H. Meltzer; Scott F. Richard",
+    "year": 1981,
+    "type": "journal-article",
+    "evidenceClass": "foundational",
+    "domain": "voting",
+    "status": "verified_exact",
+    "venue": "Journal of Political Economy 89(5): 914-927",
+    "doi": "10.1086/261013",
+    "url": "https://doi.org/10.1086/261013",
+    "verificationUrl": "https://api.crossref.org/works/10.1086%2F261013",
+    "abstractSnippet": null,
+    "pdfLinks": [],
+    "relevance": "Foundational political-economy model linking distribution, voting and government size; requires testing against nonmedian and identity-based behavior.",
+    "cautions": [
+      "Bibliographic identity is verified; methodology and simulation mapping remain unreviewed.",
+      "No coefficient, sign, lag or voter delta may be extracted until full-text methodological and mapping review passes.",
+      "Foundational status describes influence on a research program, not automatic validity in the simulation setting."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "income_distribution",
+        "macro_fiscal"
+      ],
+      "metrics": [
+        "receipts",
+        "outlays",
+        "median_income"
+      ],
+      "determinants": [
+        "wealth_gap"
+      ],
+      "voterBlocs": [
+        "workers",
+        "capitalists"
+      ],
+      "acts": [
+        "tax",
+        "welfare",
+        "ubi"
+      ],
+      "decisions": [
+        "redistribution_vote",
+        "tax_vote"
+      ],
+      "downstreamEffects": [
+        "outlays",
+        "receipts",
+        "vote_choice"
+      ],
+      "geography": [
+        "General"
+      ],
+      "methods": [
+        "median_voter_model"
+      ]
+    },
+    "qualityTier": "U",
+    "quality": {
+      "provenance": 3,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": true,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "provenance": {
+      "registry": "Crossref",
+      "queriedDoi": "10.1086/261013",
+      "resolvedDoi": "10.1086/261013",
+      "exactTitleMatch": true,
+      "observedOn": "2026-12-07"
+    }
+  }
+]

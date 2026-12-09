@@ -1,0 +1,9 @@
+opposition: cadence cooldown ✓, oversight→AI legit ✓, tick decay ✓, AI proposals ✓
+states: hazard ✓, leg elections ✓, 3 decisions ✓, aggregateNational ✓
+media: heat decay ✓, memory expiry ✓
+delayed: dates ✓, effectAt ✓, export/import ✓
+attribution: period dates ✓, _lastExternalFx preferred ✓
+ai: action log ✓, elapsed ✓, fairness audit ✓
+
+=== vNext Support Tests ===
+All vNext support checks passed ✔

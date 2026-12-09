@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "mode": "foundation",
+  "domain": "growth_income",
+  "queries": [
+    {
+      "query": "economic growth capital accumulation foundational model",
+      "returned": 8,
+      "new": 0,
+      "relevantNew": 0,
+      "duplicates": 8,
+      "screenedOut": 0
+    },
+    {
+      "query": "income distribution national income measurement foundational",
+      "returned": 8,
+      "new": 0,
+      "relevantNew": 0,
+      "duplicates": 8,
+      "screenedOut": 0
+    }
+  ],
+  "newRecords": 0,
+  "relevantNewRecords": 0,
+  "duplicates": 16,
+  "screenedOut": 0,
+  "errors": [],
+  "yieldEvaluation": "low yield: no new exact-title or methodologically relevant review candidate",
+  "lowYieldRuns": 1,
+  "domainStopped": false
+}

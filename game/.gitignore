@@ -1,0 +1,9 @@
+node_modules/
+formal/.lake/
+formal/.elan/
+formal/verification/toolchain/
+*.log
+.replay-tmp/
+browser-test-*.png
+observatory/reports/.replay-tmp/
+reports/**/traces.json

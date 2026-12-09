@@ -1,0 +1,34 @@
+
+=== TEST 1: Deterministic nominees ===
+  deterministic idempotency ✓
+
+=== TEST 2: Pure preview, no state mutation ===
+  pure preview ✓, live persistence ✓, idempotent ✓
+
+=== TEST 3: Candidate modifiers change outcomes ===
+  presidential: EV=124 mod=-0.67 diff=false
+  house: total=435 D=219 R=216 mod=0.167
+  senate: class=I D=41 R=59 mod=-0.425
+  governor: 11 races in 2008, first mod=0.625
+
+=== TEST 4: One election per statutory date ===
+  quarterly: pres=1 house=3 senate=3 gov=5 leg=3
+  monthly: pres=1 house=3 senate=3 gov=5 leg=3
+  weekly: pres=1 house=3 senate=3 gov=5 leg=3
+
+=== TEST 5: Governor/legislature deduplication at weekly cadence ===
+  weekly: govEvents=1 legEvents=1 govRaces=0 legRaces=0 dupGov=false dupLeg=false
+
+=== TEST 6: EV 538 + House 435 invariants ===
+  quarterly: EV=538 House=435
+  monthly: EV=538 House=435
+  weekly: EV=538 House=435
+
+=== TEST 7: Candidate effect flips close state ===
+  EC flip: no=D yes=R mod=-0.67
+
+=== TEST 8: Candidate IDs recorded in all 4 offices ===
+  president=yes house=yes senate=yes gov=yes
+
+=== Candidate Election Tests Summary ===
+All candidate election tests PASSED ✔

@@ -1,0 +1,8 @@
+{
+  "svg": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game\\social\\2026-12-08\\realign2016-nationalist-s2-card.svg",
+  "png": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game\\social\\2026-12-08\\realign2016-nationalist-s2-card.png",
+  "bytes": 150717,
+  "width": 1240,
+  "height": 2470,
+  "errors": []
+}

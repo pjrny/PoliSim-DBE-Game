@@ -1,0 +1,7 @@
+$ lake env lean PoliSimDBE/Core.lean
+lean_exit=0
+$ lake build
+✔ [6653/6655] Built PoliSimDBE.Core
+✔ [6654/6655] Built PoliSimDBE
+Build completed successfully.
+build_exit=0

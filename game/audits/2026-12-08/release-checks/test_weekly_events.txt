@@ -1,0 +1,6 @@
+=== Weekly event unit contracts ===
+=== Response effects are queued, bounded, and atomic ===
+=== Full 2008–2030 weekly coverage ===
+  turns=1145 generated=1143 historical=37 focuses=6 states=50 eventLog=1180
+
+All weekly-event checks passed ✔

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pjrny/PoliSim-DBE-Game/game/audits/research-log.schema.json",
+  "title": "PoliSim-DBE auditable run log",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "run_id", "date", "kind", "status", "started_at", "finished_at",
+    "timezone", "source", "code_hashes", "commands", "configuration", "artifacts",
+    "tests", "metrics", "research", "findings", "claims"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "run_id": { "type": "string", "pattern": "^[A-Za-z0-9._-]+$" },
+    "date": { "type": "string", "format": "date" },
+    "kind": { "enum": ["daily", "weekly", "audit", "historical-replay", "counterfactual", "release"] },
+    "status": { "enum": ["complete", "complete_with_failures", "blocked", "cancelled"] },
+    "started_at": { "type": "string", "format": "date-time" },
+    "finished_at": { "type": "string", "format": "date-time" },
+    "timezone": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "branch", "commit", "dirty", "source_root", "candidate_version", "matches_audited_candidate"],
+      "properties": {
+        "repository": { "type": "string" },
+        "branch": { "type": "string" },
+        "commit": { "type": ["string", "null"], "pattern": "^[0-9a-f]{40}$" },
+        "dirty": { "type": "boolean" },
+        "source_root": { "type": "string" },
+        "candidate_version": { "type": "string" },
+        "matches_audited_candidate": { "type": "boolean" }
+      }
+    },
+    "code_hashes": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/hash64" }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["argv", "cwd", "exit_code", "log_path", "duration_seconds"],
+        "properties": {
+          "argv": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "cwd": { "type": "string" },
+          "exit_code": { "type": ["integer", "null"] },
+          "log_path": { "type": "string" },
+          "duration_seconds": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scenarios", "personas", "seeds", "cadence", "turns", "counterfactual_decision_turn", "counterfactual_horizon_turns"],
+      "properties": {
+        "scenarios": { "type": "array", "items": { "type": "string" } },
+        "personas": { "type": "array", "items": { "type": "string" } },
+        "seeds": { "type": "array", "items": { "type": "string" } },
+        "cadence": { "enum": ["quarterly", "monthly", "weekly", "mixed"] },
+        "turns": { "type": "integer", "minimum": 0 },
+        "counterfactual_decision_turn": { "type": ["integer", "null"], "minimum": 0 },
+        "counterfactual_horizon_turns": { "type": ["integer", "null"], "minimum": 0 }
+      }
+    },
+    "artifacts": { "type": "array", "items": { "$ref": "#/$defs/artifact" } },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["suite", "status", "passed", "failed", "not_run", "messages", "log_sha256"],
+        "properties": {
+          "suite": { "type": "string" },
+          "status": { "enum": ["passed", "failed", "not_run", "blocked"] },
+          "passed": { "type": ["integer", "null"], "minimum": 0 },
+          "failed": { "type": ["integer", "null"], "minimum": 0 },
+          "not_run": { "type": ["integer", "null"], "minimum": 0 },
+          "messages": { "type": "array", "items": { "type": "string" } },
+          "log_sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_count", "flags_by_rule", "noop_debt_gdp_delta_points", "replay_errors", "counterfactuals", "reproducibility"],
+      "properties": {
+        "run_count": { "type": "integer", "minimum": 0 },
+        "flags_by_rule": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+        "noop_debt_gdp_delta_points": { "type": "object", "additionalProperties": { "type": "number" } },
+        "replay_errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["arm", "era", "metric", "n", "mae", "rmse", "unit", "reference_class", "comparable"],
+            "properties": {
+              "arm": { "type": "string" }, "era": { "type": "string" }, "metric": { "type": "string" },
+              "n": { "type": "integer", "minimum": 0 }, "mae": { "type": ["number", "null"] },
+              "rmse": { "type": ["number", "null"] }, "unit": { "type": "string" },
+              "reference_class": { "type": "string" }, "comparable": { "type": "boolean" }
+            }
+          }
+        },
+        "counterfactuals": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["branch_count", "all_pre_decision_digests_match", "first_divergence_turn", "all_stated_debt_checks_pass"],
+          "properties": {
+            "branch_count": { "type": "integer", "minimum": 0 },
+            "all_pre_decision_digests_match": { "type": "boolean" },
+            "first_divergence_turn": { "type": ["integer", "null"], "minimum": 0 },
+            "all_stated_debt_checks_pass": { "type": "boolean" }
+          }
+        },
+        "reproducibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["compared_runs", "decision_trace_mismatches", "runs_with_scalar_end_state_differences", "largest_absolute_numeric_difference", "largest_relative_numeric_difference"],
+          "properties": {
+            "compared_runs": { "type": "integer", "minimum": 0 },
+            "decision_trace_mismatches": { "type": "integer", "minimum": 0 },
+            "runs_with_scalar_end_state_differences": { "type": "integer", "minimum": 0 },
+            "largest_absolute_numeric_difference": { "type": "number", "minimum": 0 },
+            "largest_relative_numeric_difference": { "type": "number", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["new_pending_review", "metadata_screened_relevant", "approved", "rejected", "duplicates", "query_errors", "deck_records", "source_snapshot_hashes", "holdout_disclosure"],
+      "properties": {
+        "new_pending_review": { "type": "integer", "minimum": 0 },
+        "metadata_screened_relevant": { "type": "integer", "minimum": 0 },
+        "approved": { "type": "integer", "minimum": 0 },
+        "rejected": { "type": "integer", "minimum": 0 },
+        "duplicates": { "type": "integer", "minimum": 0 },
+        "query_errors": { "type": "integer", "minimum": 0 },
+        "deck_records": { "type": "integer", "minimum": 0 },
+        "source_snapshot_hashes": { "type": "object", "additionalProperties": { "$ref": "#/$defs/hash64" } },
+        "holdout_disclosure": { "type": "string", "minLength": 20 }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "severity", "class", "summary", "reproduction", "evidence_paths", "disposition"],
+        "properties": {
+          "id": { "type": "string" },
+          "severity": { "enum": ["S0", "S1", "S2", "S3"] },
+          "class": { "enum": ["implementation", "accounting_contract", "calibration", "inference", "evidence", "test_infrastructure", "distribution", "design_limitation"] },
+          "summary": { "type": "string" },
+          "reproduction": { "type": "string" },
+          "evidence_paths": { "type": "array", "items": { "type": "string" } },
+          "disposition": { "enum": ["daily_monitor", "reproduce", "weekly_candidate", "release_blocker", "document_only", "resolved"] }
+        }
+      }
+    },
+    "claims": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deterministic_replay_observed", "pristine_empirical_holdout", "causal_identification", "lean_machine_checked", "github_push_observed", "release_download_verified", "external_publication_observed"],
+      "properties": {
+        "deterministic_replay_observed": { "type": "boolean" },
+        "pristine_empirical_holdout": { "type": "boolean" },
+        "causal_identification": { "type": "boolean" },
+        "lean_machine_checked": { "type": "boolean" },
+        "github_push_observed": { "type": "boolean" },
+        "release_download_verified": { "type": "boolean" },
+        "external_publication_observed": { "type": "boolean" }
+      }
+    }
+  },
+  "$defs": {
+    "hash64": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes", "media_type", "role"],
+      "properties": {
+        "path": { "type": "string" },
+        "sha256": { "$ref": "#/$defs/hash64" },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "media_type": { "type": "string" },
+        "role": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+Cloning into 'formal/.lake/packages/mathlib'...
+Note: switching to 'c44e0c8ee63ca166450922a373c7409c5d26b00b'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files:   2% (186/6816)Updating files:   3% (205/6816)Updating files:   4% (273/6816)Updating files:   5% (341/6816)Updating files:   6% (409/6816)Updating files:   6% (412/6816)Updating files:   7% (478/6816)Updating files:   8% (546/6816)Updating files:   9% (614/6816)Updating files:  10% (682/6816)Updating files:  10% (738/6816)Updating files:  11% (750/6816)Updating files:  12% (818/6816)Updating files:  13% (887/6816)Updating files:  13% (903/6816)Updating files:  14% (955/6816)Updating files:  15% (1023/6816)Updating files:  15% (1066/6816)Updating files:  16% (1091/6816)Updating files:  17% (1159/6816)Updating files:  17% (1194/6816)Updating files:  18% (1227/6816)Updating files:  19% (1296/6816)Updating files:  19% (1347/6816)Updating files:  20% (1364/6816)Updating files:  21% (1432/6816)Updating files:  22% (1500/6816)Updating files:  22% (1532/6816)Updating files:  23% (1568/6816)Updating files:  24% (1636/6816)Updating files:  25% (1704/6816)Updating files:  25% (1716/6816)Updating files:  26% (1773/6816)Updating files:  27% (1841/6816)Updating files:  27% (1884/6816)Updating files:  28% (1909/6816)Updating files:  29% (1977/6816)Updating files:  30% (2045/6816)Updating files:  30% (2078/6816)Updating files:  31% (2113/6816)Updating files:  32% (2182/6816)Updating files:  33% (2250/6816)Updating files:  33% (2252/6816)Updating files:  34% (2318/6816)Updating files:  35% (2386/6816)Updating files:  35% (2417/6816)Updating files:  36% (2454/6816)Updating files:  37% (2522/6816)Updating files:  37% (2551/6816)Updating files:  38% (2591/6816)Updating files:  39% (2659/6816)Updating files:  39% (2705/6816)Updating files:  40% (2727/6816)Updating files:  41% (2795/6816)Updating files:  41% (2814/6816)Updating files:  42% (2863/6816)Updating files:  43% (2931/6816)Updating files:  43% (2992/6816)Updating files:  44% (3000/6816)Updating files:  45% (3068/6816)Updating files:  45% (3114/6816)Updating files:  46% (3136/6816)Updating files:  47% (3204/6816)Updating files:  47% (3268/6816)Updating files:  48% (3272/6816)Updating files:  49% (3340/6816)Updating files:  49% (3407/6816)Updating files:  50% (3408/6816)Updating files:  51% (3477/6816)Updating files:  52% (3545/6816)Updating files:  52% (3550/6816)Updating files:  53% (3613/6816)Updating files:  54% (3681/6816)Updating files:  54% (3704/6816)Updating files:  55% (3749/6816)Updating files:  56% (3817/6816)Updating files:  56% (3820/6816)Updating files:  57% (3886/6816)Updating files:  57% (3951/6816)Updating files:  58% (3954/6816)Updating files:  59% (4022/6816)Updating files:  60% (4090/6816)Updating files:  61% (4158/6816)Updating files:  62% (4226/6816)Updating files:  62% (4253/6816)Updating files:  63% (4295/6816)Updating files:  64% (4363/6816)Updating files:  65% (4431/6816)Updating files:  65% (4436/6816)Updating files:  66% (4499/6816)Updating files:  67% (4567/6816)Updating files:  67% (4584/6816)Updating files:  68% (4635/6816)Updating files:  69% (4704/6816)Updating files:  69% (4729/6816)Updating files:  70% (4772/6816)Updating files:  71% (4840/6816)Updating files:  71% (4902/6816)Updating files:  72% (4908/6816)Updating files:  73% (4976/6816)Updating files:  74% (5044/6816)Updating files:  74% (5085/6816)Updating files:  75% (5112/6816)Updating files:  76% (5181/6816)Updating files:  76% (5238/6816)Updating files:  77% (5249/6816)Updating files:  78% (5317/6816)Updating files:  78% (5371/6816)Updating files:  79% (5385/6816)Updating files:  80% (5453/6816)Updating files:  81% (5521/6816)Updating files:  81% (5522/6816)Updating files:  82% (5590/6816)Updating files:  83% (5658/6816)Updating files:  83% (5691/6816)Updating files:  84% (5726/6816)Updating files:  85% (5794/6816)Updating files:  85% (5831/6816)Updating files:  86% (5862/6816)Updating files:  87% (5930/6816)Updating files:  87% (5936/6816)Updating files:  88% (5999/6816)Updating files:  89% (6067/6816)Updating files:  89% (6070/6816)Updating files:  90% (6135/6816)Updating files:  90% (6186/6816)Updating files:  91% (6203/6816)Updating files:  92% (6271/6816)Updating files:  92% (6310/6816)Updating files:  93% (6339/6816)Updating files:  94% (6408/6816)Updating files:  94% (6446/6816)Updating files:  95% (6476/6816)Updating files:  96% (6544/6816)Updating files:  96% (6611/6816)Updating files:  97% (6612/6816)Updating files:  98% (6680/6816)Updating files:  99% (6748/6816)Updating files:  99% (6776/6816)Updating files: 100% (6816/6816)Updating files: 100% (6816/6816), done.
+info: polisim_dbe: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '77e08eddc486491d7b9e470926b3dbe50319451a'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '25078369972d295301f5a1e53c3e5850cf6d9d4c'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'c4919189477c3221e6a204008998b0d724f49904'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '5d50b08dedd7d69b3d9b3176e0d58a23af228884'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'f5d04a9c4973d401c8c92500711518f7c656f034'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '02dbd02bc00ec4916e99b04b2245b30200e200d0'
+info: mathlib: running post-update hooks
+✔ [2/12] Built Cache.Lean
+✔ [3/12] Built Cache.Lean:c.o
+✔ [4/12] Built Cache.IO
+✔ [5/12] Built Cache.Hashing
+✔ [6/12] Built Cache.IO:c.o
+✔ [7/12] Built Cache.Hashing:c.o
+✔ [8/12] Built Cache.Requests
+✔ [9/12] Built Cache.Requests:c.o
+✔ [10/12] Built Cache.Main
+✔ [11/12] Built Cache.Main:c.o
+✔ [12/12] Built cache

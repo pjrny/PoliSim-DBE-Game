@@ -1,0 +1,21 @@
+--- RULE E: cadence equivalence ---
+  good fixture: 0 E flags
+  bad fixture:  6 E flags (injected +5000 gdp_level on quarterly)
+--- RULE F: fiscal identities ---
+  good fixture: 0 F flags
+  bad fixture:  3 F flags (injected debt_bn*2)
+--- RULE G: statutory elections ---
+  good fixture: 0 G flags
+  bad fixture:  3 G flags (injected totalEV=537)
+--- RULE H: save/import and era continuity ---
+  good fixture: 0 H flags
+  bad fixture:  9 H flags (injected importJSON gdp_level+1000)
+--- RULE I: court and AI rival ---
+  good fixture: 0 I flags
+  bad fixture:  3 I flags (deleted liberalVotes on case[0])
+--- RULE J: finite long-run / bounds ---
+  good fixture: 0 J flags
+  bad fixture:  3 J flags (injected gdp_level=Infinity)
+
+=== SUMMARY ===
+All nightly rule tests PASSED

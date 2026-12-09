@@ -1,0 +1,47 @@
+Bootstrapped read-only replay coverage input: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\replay-results\historical-decision-coverage.json
+Running replay harness: node C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\replay_historical_decisions.js C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game --out-dir C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\.replay-tmp
+Running arm: control ...
+Running arm: bounded_decisions ...
+Wrote JSON: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\.replay-tmp\replay_historical_decisions.json
+Wrote markdown: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\.replay-tmp\replay_historical_decisions.md
+
+=== IIJA DECISION LOG ===
+Executed: YES at 2021 Q4
+
+=== IIJA ENDPOINT REFERENCE-ERROR IMPACT (2024 Q4) ===
+Metric                       Control       Bounded         DeltaAssessment
+gdp_level                 23248.5257    23282.0473       33.5216closer to observed reference
+gdp_nominal               27052.7554    27099.3355       46.5801closer to observed reference
+unemployment                  5.7837        5.7446       -0.0391closer to observed reference
+debt_gdp                    100.7736      101.3244        0.5508closer to observed reference
+inflation                     1.8364        1.8476        0.0111closer to observed reference
+med_income                81384.6729    81444.2197       59.5467closer to observed reference
+revenue_bn                 4679.2276     4694.8936       15.6660closer to observed reference
+outlays_bn                 6404.5458     6498.0366       93.4907closer to observed reference
+homelessness                566.4279      566.2063       -0.2216farther from authored reference
+overdoses                 83798.1564    83798.1564        0.0000unchanged absolute error vs authored reference
+incarcerated                  2.0160        2.0160        0.0000unchanged absolute error vs authored reference
+education                    55.0000       55.0000        0.0000diagnostic only (semantic/scale comparability unverified)
+innovation                   86.8010       86.8010        0.0000diagnostic only (semantic/scale comparability unverified)
+competitiveness              65.4005       65.4005        0.0000diagnostic only (semantic/scale comparability unverified)
+military                     85.0000       85.0000        0.0000diagnostic only (semantic/scale comparability unverified)
+trade                        68.0000       68.0000        0.0000diagnostic only (semantic/scale comparability unverified)
+output                       99.9999      100.0000        0.0001diagnostic only (semantic/scale comparability unverified)
+fincenter                    93.3602       93.3602        0.0000diagnostic only (semantic/scale comparability unverified)
+reserve_fx                   90.3400       90.3400        0.0000diagnostic only (semantic/scale comparability unverified)
+
+=== ASSERTIONS ===
+Passed: true
+
+Done.
+
+Wrote matched replay provenance: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\replay_historical_decisions.json
+Wrote coverage input snapshot: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\historical_decision_coverage.json
+Wrote accuracy.json: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\accuracy.json
+Running counterfactuals (maxTurns=12, decisionTurn=6)...
+Note: This is a diagnostic 12-turn window for speed. Full replay uses 68 turns (2008 Q1 through 2024 Q4).
+Wrote counterfactuals.json: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\counterfactuals.json
+Wrote counterfactuals_trajectories.json: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\counterfactuals_trajectories.json
+Wrote promotion_gate_tests.json: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\promotion_gate_tests.json
+Wrote accuracy.md: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08\accuracy.md
+Accuracy laboratory run complete. Report directory: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\observatory\reports\2026-12-08

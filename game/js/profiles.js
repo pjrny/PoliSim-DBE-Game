@@ -35,11 +35,12 @@
     { key: 'defaultScenario', label: 'Default scenario (highlighted at boot)', opts: [['gfc2008', 'Global Financial Crisis 2008'], ['realign2016', 'The Realignment 2016'], ['dbe2030', 'Dimensions Beyond Energy 2030']] },
     { key: 'eventsFreq', label: 'World-event frequency', opts: [['calm', 'Calm (max 1/turn)'], ['normal', 'Normal (all)'], ['frequent', 'Frequent (up to 2 majors)']] },
     { key: 'worldChart', label: 'World Big-Cycle chart (Network tab)', opts: [['on', 'On'], ['off', 'Off']] },
-    { key: 'reduceMotion', label: 'Reduce motion (no pulse / marquee)', type: 'bool' }
+    { key: 'reduceMotion', label: 'Reduce motion (no pulse / marquee)', type: 'bool' },
+    { key: 'theme', label: 'Theme', opts: [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']] }
   ];
-  var DEFAULTS = { gameSpeed: 'standard', complexity: 'standard', defaultScenario: 'gfc2008', eventsFreq: 'normal', worldChart: 'on', reduceMotion: false };
+  var DEFAULTS = { gameSpeed: 'standard', complexity: 'standard', defaultScenario: 'gfc2008', eventsFreq: 'normal', worldChart: 'on', reduceMotion: false, theme: 'system' };
   // Admin: "full settings on load" — every setting at its most permissive/enabled value.
-  var ADMIN_DEFAULTS = { gameSpeed: 'relaxed', complexity: 'full', defaultScenario: 'gfc2008', eventsFreq: 'frequent', worldChart: 'on', reduceMotion: false };
+  var ADMIN_DEFAULTS = { gameSpeed: 'relaxed', complexity: 'full', defaultScenario: 'gfc2008', eventsFreq: 'frequent', worldChart: 'on', reduceMotion: false, theme: 'system' };
 
   var currentName = null;          // null = Guest
   var guestSettings = clone(DEFAULTS); // Guest: standard everything, in-memory only (never persisted)
@@ -106,7 +107,18 @@
   function isAdmin() { return currentName === 'admin'; }
 
   function settings() {
-    if (!currentName) return clone(guestSettings);
+    if (!currentName) {
+      var gs = clone(guestSettings);
+      // E21: guest theme may have been persisted in localStorage by the toggle
+      try {
+        var ls = store();
+        if (ls) {
+          var gt = ls.getItem('polisim_guest_theme');
+          if (gt) gs.theme = gt;
+        }
+      } catch (e) {}
+      return gs;
+    }
     var base = (currentName === 'admin') ? clone(ADMIN_DEFAULTS) : clone(DEFAULTS);
     var p = loadAll()[currentName];
     if (p && p.settings) Object.keys(p.settings).forEach(function (k) { if (k in base) base[k] = p.settings[k]; });
@@ -193,6 +205,17 @@
     cl.toggle('complexity-full', s.complexity === 'full');
     cl.toggle('worldchart-off', s.worldChart === 'off');
     cl.toggle('reduce-motion', !!s.reduceMotion);
+    // Theme: apply data-theme to <html> so CSS tokens resolve before paint
+    var html = document.documentElement;
+    if (html) {
+      var t = s.theme || 'system';
+      if (t === 'system') {
+        var dark = false;
+        try { dark = !!(root.matchMedia && root.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) {}
+        if (dark) html.setAttribute('data-theme', 'dark');
+        else html.removeAttribute('data-theme');
+      } else html.setAttribute('data-theme', t);
+    }
   }
 
   /* Persistence bonus: remember the last in-game turn + scenario per profile

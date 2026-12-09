@@ -1,0 +1,25 @@
+V1 determinism
+  ✓ two fresh gfc2008 runs (24 turns) are bit-for-bit identical
+V2 archetype replay (15 canonical vectors)
+  ✓ each of the 15 archetypes is its own nearest neighbour in 8-D
+V3 label gates (ordered thresholds)
+  ✓ all-zero vector → Technocratic Centrist (gate 1, not nearest-archetype)
+  ✓ Welfare−65 & EconLeft−55 → Social Democracy gate
+  ✓ Market+65 & Austerity+50 → Neoliberal gate
+  ✓ Auth+65 & Sec−55 → Authoritarian Security State gate
+  ✓ Green−65 → Eco-Social gate
+  ✓ Nat+65 & Hawk−45 → Nationalist gate
+  ✓ Libertarian gate (civil & economic liberty)
+  ✓ Reform−65 → Revolutionary Reformist gate
+  ✓ gate ordering: Social Democracy (gate 2) beats Authoritarian (gate 4), got gate 2
+V4 historical replay (gfc2008 no-op anchors)
+  ✓ a presidential election occurred within 40 no-op turns
+  ✓ election at turn 20 (2012 cycle), got turn 20
+  ✓ election labeled 2012, got 2012
+  ✓ unemployment stays in [0,30] without the old hard floor: 5.61
+  ✓ debt/GDP stays in a sane band without the old 250% clamp: 92.6
+  ✓ export carries the schema-v1 clock
+  ✓ export carries schemaVersion
+  ✓ export carries the 8-axis compass snapshot
+
+VALIDATION: ALL GATES PASS ✔

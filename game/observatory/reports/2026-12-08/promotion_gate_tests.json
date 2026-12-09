@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-09T04:52:55.967Z",
+    "note": "Canonical rejection verdicts. All three candidates should be non-promotable."
+  },
+  "verdicts": {
+    "endpointOnly": {
+      "promotable": false,
+      "verdicts": {
+        "accuracySummaryPresent": true,
+        "harnessAssertionsPassed": true,
+        "allComparableScoresFinite": true,
+        "reproducibility": true,
+        "provenance": true,
+        "methodologicalRelevance": true,
+        "exactMetricMapping": true,
+        "multiEraImprovement": true,
+        "debtIdentity": true,
+        "cadenceInvariance": true,
+        "policyBehavior": true,
+        "counterfactualSanity": true,
+        "calibrationDisclosure": true,
+        "holdoutDisclosure": true,
+        "notEndpointOnly": false,
+        "noNonComparablePrimary": true,
+        "noAutoProductionEdit": true
+      },
+      "reasons": [
+        "REJECTED: endpoint-only improvement is explicitly forbidden."
+      ],
+      "candidateId": "endpoint-only-test",
+      "baselineId": "baseline",
+      "evaluatedAt": "2026-12-09T04:52:55.966Z"
+    },
+    "nonComparable": {
+      "promotable": false,
+      "verdicts": {
+        "accuracySummaryPresent": true,
+        "harnessAssertionsPassed": true,
+        "allComparableScoresFinite": true,
+        "reproducibility": true,
+        "provenance": true,
+        "methodologicalRelevance": true,
+        "exactMetricMapping": true,
+        "multiEraImprovement": false,
+        "debtIdentity": true,
+        "cadenceInvariance": true,
+        "policyBehavior": true,
+        "counterfactualSanity": true,
+        "calibrationDisclosure": false,
+        "holdoutDisclosure": false,
+        "notEndpointOnly": true,
+        "noNonComparablePrimary": false,
+        "noAutoProductionEdit": true
+      },
+      "reasons": [
+        "No comparable required metrics declared.",
+        "Calibration disclosure too short or missing.",
+        "Holdout disclosure too short or missing.",
+        "REJECTED: non-comparable determinant references used as primary promotion evidence."
+      ],
+      "candidateId": "non-comparable-test",
+      "baselineId": "baseline",
+      "evaluatedAt": "2026-12-09T04:52:55.967Z"
+    },
+    "missingArtifact": {
+      "promotable": false,
+      "verdicts": {
+        "accuracySummaryPresent": false,
+        "harnessAssertionsPassed": false,
+        "allComparableScoresFinite": true,
+        "reproducibility": true,
+        "provenance": true,
+        "methodologicalRelevance": true,
+        "exactMetricMapping": true,
+        "multiEraImprovement": true,
+        "debtIdentity": true,
+        "cadenceInvariance": true,
+        "policyBehavior": true,
+        "counterfactualSanity": true,
+        "calibrationDisclosure": true,
+        "holdoutDisclosure": true,
+        "notEndpointOnly": true,
+        "noNonComparablePrimary": true,
+        "noAutoProductionEdit": true
+      },
+      "reasons": [
+        "Accuracy summary is null or incomplete; cannot evaluate without per-era scores.",
+        "Harness assertions not passed (or missing)."
+      ],
+      "candidateId": "missing-artifact-test",
+      "baselineId": "baseline",
+      "evaluatedAt": "2026-12-09T04:52:55.967Z"
+    }
+  }
+}

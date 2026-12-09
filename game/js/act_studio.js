@@ -237,7 +237,7 @@
   });
 
   /* ============================================================================
-     BUILT-IN ACT TEMPLATES (WS-F) — each of the 16 POLICY_DEFS Acts is offered
+     BUILT-IN ACT TEMPLATES (WS-F) — every current POLICY_DEFS Act is offered
      in the studio's Source step as a research-backed starting point. The Act's
      strongest convertible option ("Ambitious") is translated into the studio
      lever model (demand / outlay / odPct / homelessPct / incarcPct / det{} /

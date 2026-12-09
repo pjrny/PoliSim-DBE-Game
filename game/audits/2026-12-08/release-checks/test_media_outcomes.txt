@@ -1,0 +1,12 @@
+delayed_outcomes: determinism + materialization OK
+attribution: decomposition + confidence labels OK
+media_control: decay + saturation + voter memory OK
+vice_act: evidence tiers + gambling harm channel OK
+compass_axes: self-test OK
+sector_matrix: self-test OK
+live_feed: deterministic equivalence + 120 stored / 40 visible retention OK
+share_integration: report shape OK
+engine integration: export persistence OK
+
+=== Media/Outcomes Stream Tests ===
+All media/outcomes checks passed ✔

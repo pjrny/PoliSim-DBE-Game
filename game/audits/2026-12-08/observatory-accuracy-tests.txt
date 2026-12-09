@@ -1,0 +1,1313 @@
+
+=== Game hash preservation ===
+PASS: engine.js matches the release-pinned source: ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb
+PASS: data.js matches the release-pinned source: a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b
+
+=== Per-era scorer arithmetic ===
+PASS: N correct for 2008-2010: 3
+PASS: MAE correct: 2.6666666666666665
+PASS: RMSE correct: 2.8284271247461903
+PASS: comparable flag preserved
+PASS: referenceClass preserved
+PASS: unit preserved
+PASS: observedCells correct: 3
+PASS: N correct for 2017-2018: 2
+PASS: MAE correct for 2017-2018: 1
+PASS: Missing metric returns null MAE
+PASS: Missing metric has zero scored observations
+PASS: Missing metric has zero observed cells
+PASS: Sub-key N correct
+PASS: Sub-key MAE correct
+PASS: Sub-key comparable is false
+PASS: Sub-key referenceClass correct
+
+=== Null-error N and social non-comparability ===
+PASS: Null-error rows yield n=0
+PASS: Null-error rows still counted in observedCells
+PASS: Null-error rows yield null MAE
+PASS: Social homelessness is comparable=false
+PASS: Social homelessness referenceClass is authored_bundled_reference
+PASS: unemployment unit is percentage_points
+PASS: debt_gdp unit is percentage_points
+PASS: inflation unit is percentage_points
+
+=== Promotion gate — endpoint-only rejection ===
+PASS: Endpoint-only candidate is rejected
+PASS: notEndpointOnly verdict is false
+PASS: Rejection reason mentions endpoint-only
+
+=== Promotion gate — non-comparable rejection ===
+PASS: Non-comparable-primary candidate is rejected
+PASS: noNonComparablePrimary verdict is false
+PASS: Rejection reason mentions non-comparable
+
+=== Promotion gate — multi-era improvement ===
+PASS: Partial-era-improver is rejected
+PASS: multiEraImprovement verdict is false
+
+=== Counterfactuals — firewall from replay-only drivers ===
+PASS: Meta documents driver firewall
+PASS: Control has final snapshot
+PASS: Branches exist
+PASS: No exception thrown for driver firewall (explicit check in runControl/runTreatment)
+
+=== Counterfactuals — digest isolation ===
+PASS: Branches exist for isolation audit
+PASS: Canonical isolationAudit exists with same length as branches
+PASS: All branches have matching pre-decision digests
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: First digest diff at turn 5 >= decisionTurn 5
+PASS: Control preDigestTurn is decisionTurn-1 (=4)
+PASS: Control decisionTurn is 5
+
+=== Counterfactuals — exactly one decision ===
+PASS: Branch infra_step_0.25 applied exactly one decision
+PASS: Branch infra_step_0.25 decision at correct turn
+PASS: Branch infra_step_0.25 has policyId
+PASS: Branch infra_step_0.25 id matches label
+PASS: Branch infra_step_0.25 has deterministicHash
+PASS: Branch infra_step_0.25 has decisionDate.year
+PASS: Branch infra_step_0.25 has decisionDate.quarter
+PASS: Branch infra_step_0.25 has from value
+PASS: Branch infra_step_0.25 has to value
+PASS: Branch infra_step_0.25 isolation check passed
+PASS: Branch military_increase applied exactly one decision
+PASS: Branch military_increase decision at correct turn
+PASS: Branch military_increase has policyId
+PASS: Branch military_increase id matches label
+PASS: Branch military_increase has deterministicHash
+PASS: Branch military_increase has decisionDate.year
+PASS: Branch military_increase has decisionDate.quarter
+PASS: Branch military_increase has from value
+PASS: Branch military_increase has to value
+PASS: Branch military_increase isolation check passed
+PASS: Branch military_cut25 applied exactly one decision
+PASS: Branch military_cut25 decision at correct turn
+PASS: Branch military_cut25 has policyId
+PASS: Branch military_cut25 id matches label
+PASS: Branch military_cut25 has deterministicHash
+PASS: Branch military_cut25 has decisionDate.year
+PASS: Branch military_cut25 has decisionDate.quarter
+PASS: Branch military_cut25 has from value
+PASS: Branch military_cut25 has to value
+PASS: Branch military_cut25 isolation check passed
+PASS: Branch military_cut50 applied exactly one decision
+PASS: Branch military_cut50 decision at correct turn
+PASS: Branch military_cut50 has policyId
+PASS: Branch military_cut50 id matches label
+PASS: Branch military_cut50 has deterministicHash
+PASS: Branch military_cut50 has decisionDate.year
+PASS: Branch military_cut50 has decisionDate.quarter
+PASS: Branch military_cut50 has from value
+PASS: Branch military_cut50 has to value
+PASS: Branch military_cut50 isolation check passed
+PASS: Branch drug_decriminalized applied exactly one decision
+PASS: Branch drug_decriminalized decision at correct turn
+PASS: Branch drug_decriminalized has policyId
+PASS: Branch drug_decriminalized id matches label
+PASS: Branch drug_decriminalized has deterministicHash
+PASS: Branch drug_decriminalized has decisionDate.year
+PASS: Branch drug_decriminalized has decisionDate.quarter
+PASS: Branch drug_decriminalized has from value
+PASS: Branch drug_decriminalized has to value
+PASS: Branch drug_decriminalized isolation check passed
+PASS: Branch drug_legal applied exactly one decision
+PASS: Branch drug_legal decision at correct turn
+PASS: Branch drug_legal has policyId
+PASS: Branch drug_legal id matches label
+PASS: Branch drug_legal has deterministicHash
+PASS: Branch drug_legal has decisionDate.year
+PASS: Branch drug_legal has decisionDate.quarter
+PASS: Branch drug_legal has from value
+PASS: Branch drug_legal has to value
+PASS: Branch drug_legal isolation check passed
+PASS: Branch church_property applied exactly one decision
+PASS: Branch church_property decision at correct turn
+PASS: Branch church_property has policyId
+PASS: Branch church_property id matches label
+PASS: Branch church_property has deterministicHash
+PASS: Branch church_property has decisionDate.year
+PASS: Branch church_property has decisionDate.quarter
+PASS: Branch church_property has from value
+PASS: Branch church_property has to value
+PASS: Branch church_property isolation check passed
+PASS: Branch church_charity applied exactly one decision
+PASS: Branch church_charity decision at correct turn
+PASS: Branch church_charity has policyId
+PASS: Branch church_charity id matches label
+PASS: Branch church_charity has deterministicHash
+PASS: Branch church_charity has decisionDate.year
+PASS: Branch church_charity has decisionDate.quarter
+PASS: Branch church_charity has from value
+PASS: Branch church_charity has to value
+PASS: Branch church_charity isolation check passed
+PASS: Branch housing_zoning applied exactly one decision
+PASS: Branch housing_zoning decision at correct turn
+PASS: Branch housing_zoning has policyId
+PASS: Branch housing_zoning id matches label
+PASS: Branch housing_zoning has deterministicHash
+PASS: Branch housing_zoning has decisionDate.year
+PASS: Branch housing_zoning has decisionDate.quarter
+PASS: Branch housing_zoning has from value
+PASS: Branch housing_zoning has to value
+PASS: Branch housing_zoning isolation check passed
+PASS: Branch housing_housingfirst applied exactly one decision
+PASS: Branch housing_housingfirst decision at correct turn
+PASS: Branch housing_housingfirst has policyId
+PASS: Branch housing_housingfirst id matches label
+PASS: Branch housing_housingfirst has deterministicHash
+PASS: Branch housing_housingfirst has decisionDate.year
+PASS: Branch housing_housingfirst has decisionDate.quarter
+PASS: Branch housing_housingfirst has from value
+PASS: Branch housing_housingfirst has to value
+PASS: Branch housing_housingfirst isolation check passed
+PASS: Branch housing_rentban applied exactly one decision
+PASS: Branch housing_rentban decision at correct turn
+PASS: Branch housing_rentban has policyId
+PASS: Branch housing_rentban id matches label
+PASS: Branch housing_rentban has deterministicHash
+PASS: Branch housing_rentban has decisionDate.year
+PASS: Branch housing_rentban has decisionDate.quarter
+PASS: Branch housing_rentban has from value
+PASS: Branch housing_rentban has to value
+PASS: Branch housing_rentban isolation check passed
+PASS: Branch immigration_restrictive applied exactly one decision
+PASS: Branch immigration_restrictive decision at correct turn
+PASS: Branch immigration_restrictive has policyId
+PASS: Branch immigration_restrictive id matches label
+PASS: Branch immigration_restrictive has deterministicHash
+PASS: Branch immigration_restrictive has decisionDate.year
+PASS: Branch immigration_restrictive has decisionDate.quarter
+PASS: Branch immigration_restrictive has from value
+PASS: Branch immigration_restrictive has to value
+PASS: Branch immigration_restrictive isolation check passed
+PASS: Branch immigration_reformed applied exactly one decision
+PASS: Branch immigration_reformed decision at correct turn
+PASS: Branch immigration_reformed has policyId
+PASS: Branch immigration_reformed id matches label
+PASS: Branch immigration_reformed has deterministicHash
+PASS: Branch immigration_reformed has decisionDate.year
+PASS: Branch immigration_reformed has decisionDate.quarter
+PASS: Branch immigration_reformed has from value
+PASS: Branch immigration_reformed has to value
+PASS: Branch immigration_reformed isolation check passed
+PASS: Branch immigration_open applied exactly one decision
+PASS: Branch immigration_open decision at correct turn
+PASS: Branch immigration_open has policyId
+PASS: Branch immigration_open id matches label
+PASS: Branch immigration_open has deterministicHash
+PASS: Branch immigration_open has decisionDate.year
+PASS: Branch immigration_open has decisionDate.quarter
+PASS: Branch immigration_open has from value
+PASS: Branch immigration_open has to value
+PASS: Branch immigration_open isolation check passed
+PASS: Branch welfare_expanded applied exactly one decision
+PASS: Branch welfare_expanded decision at correct turn
+PASS: Branch welfare_expanded has policyId
+PASS: Branch welfare_expanded id matches label
+PASS: Branch welfare_expanded has deterministicHash
+PASS: Branch welfare_expanded has decisionDate.year
+PASS: Branch welfare_expanded has decisionDate.quarter
+PASS: Branch welfare_expanded has from value
+PASS: Branch welfare_expanded has to value
+PASS: Branch welfare_expanded isolation check passed
+PASS: Branch welfare_cash applied exactly one decision
+PASS: Branch welfare_cash decision at correct turn
+PASS: Branch welfare_cash has policyId
+PASS: Branch welfare_cash id matches label
+PASS: Branch welfare_cash has deterministicHash
+PASS: Branch welfare_cash has decisionDate.year
+PASS: Branch welfare_cash has decisionDate.quarter
+PASS: Branch welfare_cash has from value
+PASS: Branch welfare_cash has to value
+PASS: Branch welfare_cash isolation check passed
+PASS: Branch welfare_ubi applied exactly one decision
+PASS: Branch welfare_ubi decision at correct turn
+PASS: Branch welfare_ubi has policyId
+PASS: Branch welfare_ubi id matches label
+PASS: Branch welfare_ubi has deterministicHash
+PASS: Branch welfare_ubi has decisionDate.year
+PASS: Branch welfare_ubi has decisionDate.quarter
+PASS: Branch welfare_ubi has from value
+PASS: Branch welfare_ubi has to value
+PASS: Branch welfare_ubi isolation check passed
+PASS: Branch education_vocational applied exactly one decision
+PASS: Branch education_vocational decision at correct turn
+PASS: Branch education_vocational has policyId
+PASS: Branch education_vocational id matches label
+PASS: Branch education_vocational has deterministicHash
+PASS: Branch education_vocational has decisionDate.year
+PASS: Branch education_vocational has decisionDate.quarter
+PASS: Branch education_vocational has from value
+PASS: Branch education_vocational has to value
+PASS: Branch education_vocational isolation check passed
+PASS: Branch education_yearround applied exactly one decision
+PASS: Branch education_yearround decision at correct turn
+PASS: Branch education_yearround has policyId
+PASS: Branch education_yearround id matches label
+PASS: Branch education_yearround has deterministicHash
+PASS: Branch education_yearround has decisionDate.year
+PASS: Branch education_yearround has decisionDate.quarter
+PASS: Branch education_yearround has from value
+PASS: Branch education_yearround has to value
+PASS: Branch education_yearround isolation check passed
+PASS: Branch education_full applied exactly one decision
+PASS: Branch education_full decision at correct turn
+PASS: Branch education_full has policyId
+PASS: Branch education_full id matches label
+PASS: Branch education_full has deterministicHash
+PASS: Branch education_full has decisionDate.year
+PASS: Branch education_full has decisionDate.quarter
+PASS: Branch education_full has from value
+PASS: Branch education_full has to value
+PASS: Branch education_full isolation check passed
+PASS: Branch healthcare_public applied exactly one decision
+PASS: Branch healthcare_public decision at correct turn
+PASS: Branch healthcare_public has policyId
+PASS: Branch healthcare_public id matches label
+PASS: Branch healthcare_public has deterministicHash
+PASS: Branch healthcare_public has decisionDate.year
+PASS: Branch healthcare_public has decisionDate.quarter
+PASS: Branch healthcare_public has from value
+PASS: Branch healthcare_public has to value
+PASS: Branch healthcare_public isolation check passed
+PASS: Branch healthcare_universal applied exactly one decision
+PASS: Branch healthcare_universal decision at correct turn
+PASS: Branch healthcare_universal has policyId
+PASS: Branch healthcare_universal id matches label
+PASS: Branch healthcare_universal has deterministicHash
+PASS: Branch healthcare_universal has decisionDate.year
+PASS: Branch healthcare_universal has decisionDate.quarter
+PASS: Branch healthcare_universal has from value
+PASS: Branch healthcare_universal has to value
+PASS: Branch healthcare_universal isolation check passed
+PASS: Branch law_community applied exactly one decision
+PASS: Branch law_community decision at correct turn
+PASS: Branch law_community has policyId
+PASS: Branch law_community id matches label
+PASS: Branch law_community has deterministicHash
+PASS: Branch law_community has decisionDate.year
+PASS: Branch law_community has decisionDate.quarter
+PASS: Branch law_community has from value
+PASS: Branch law_community has to value
+PASS: Branch law_community isolation check passed
+PASS: Branch law_reform applied exactly one decision
+PASS: Branch law_reform decision at correct turn
+PASS: Branch law_reform has policyId
+PASS: Branch law_reform id matches label
+PASS: Branch law_reform has deterministicHash
+PASS: Branch law_reform has decisionDate.year
+PASS: Branch law_reform has decisionDate.quarter
+PASS: Branch law_reform has from value
+PASS: Branch law_reform has to value
+PASS: Branch law_reform isolation check passed
+PASS: Branch law_tough applied exactly one decision
+PASS: Branch law_tough decision at correct turn
+PASS: Branch law_tough has policyId
+PASS: Branch law_tough id matches label
+PASS: Branch law_tough has deterministicHash
+PASS: Branch law_tough has decisionDate.year
+PASS: Branch law_tough has decisionDate.quarter
+PASS: Branch law_tough has from value
+PASS: Branch law_tough has to value
+PASS: Branch law_tough isolation check passed
+PASS: Branch green_energy_enact applied exactly one decision
+PASS: Branch green_energy_enact decision at correct turn
+PASS: Branch green_energy_enact has policyId
+PASS: Branch green_energy_enact id matches label
+PASS: Branch green_energy_enact has deterministicHash
+PASS: Branch green_energy_enact has decisionDate.year
+PASS: Branch green_energy_enact has decisionDate.quarter
+PASS: Branch green_energy_enact has from value
+PASS: Branch green_energy_enact has to value
+PASS: Branch green_energy_enact isolation check passed
+PASS: Branch universal_prek_enact applied exactly one decision
+PASS: Branch universal_prek_enact decision at correct turn
+PASS: Branch universal_prek_enact has policyId
+PASS: Branch universal_prek_enact id matches label
+PASS: Branch universal_prek_enact has deterministicHash
+PASS: Branch universal_prek_enact has decisionDate.year
+PASS: Branch universal_prek_enact has decisionDate.quarter
+PASS: Branch universal_prek_enact has from value
+PASS: Branch universal_prek_enact has to value
+PASS: Branch universal_prek_enact isolation check passed
+PASS: Branch mental_health_enact applied exactly one decision
+PASS: Branch mental_health_enact decision at correct turn
+PASS: Branch mental_health_enact has policyId
+PASS: Branch mental_health_enact id matches label
+PASS: Branch mental_health_enact has deterministicHash
+PASS: Branch mental_health_enact has decisionDate.year
+PASS: Branch mental_health_enact has decisionDate.quarter
+PASS: Branch mental_health_enact has from value
+PASS: Branch mental_health_enact has to value
+PASS: Branch mental_health_enact isolation check passed
+PASS: Branch broadband_enact applied exactly one decision
+PASS: Branch broadband_enact decision at correct turn
+PASS: Branch broadband_enact has policyId
+PASS: Branch broadband_enact id matches label
+PASS: Branch broadband_enact has deterministicHash
+PASS: Branch broadband_enact has decisionDate.year
+PASS: Branch broadband_enact has decisionDate.quarter
+PASS: Branch broadband_enact has from value
+PASS: Branch broadband_enact has to value
+PASS: Branch broadband_enact isolation check passed
+PASS: Branch ubi_dividend applied exactly one decision
+PASS: Branch ubi_dividend decision at correct turn
+PASS: Branch ubi_dividend has policyId
+PASS: Branch ubi_dividend id matches label
+PASS: Branch ubi_dividend has deterministicHash
+PASS: Branch ubi_dividend has decisionDate.year
+PASS: Branch ubi_dividend has decisionDate.quarter
+PASS: Branch ubi_dividend has from value
+PASS: Branch ubi_dividend has to value
+PASS: Branch ubi_dividend isolation check passed
+PASS: Branch lvt_enact applied exactly one decision
+PASS: Branch lvt_enact decision at correct turn
+PASS: Branch lvt_enact has policyId
+PASS: Branch lvt_enact id matches label
+PASS: Branch lvt_enact has deterministicHash
+PASS: Branch lvt_enact has decisionDate.year
+PASS: Branch lvt_enact has decisionDate.quarter
+PASS: Branch lvt_enact has from value
+PASS: Branch lvt_enact has to value
+PASS: Branch lvt_enact isolation check passed
+PASS: Branch media_enact applied exactly one decision
+PASS: Branch media_enact decision at correct turn
+PASS: Branch media_enact has policyId
+PASS: Branch media_enact id matches label
+PASS: Branch media_enact has deterministicHash
+PASS: Branch media_enact has decisionDate.year
+PASS: Branch media_enact has decisionDate.quarter
+PASS: Branch media_enact has from value
+PASS: Branch media_enact has to value
+PASS: Branch media_enact isolation check passed
+PASS: Branch democracy_enact applied exactly one decision
+PASS: Branch democracy_enact decision at correct turn
+PASS: Branch democracy_enact has policyId
+PASS: Branch democracy_enact id matches label
+PASS: Branch democracy_enact has deterministicHash
+PASS: Branch democracy_enact has decisionDate.year
+PASS: Branch democracy_enact has decisionDate.quarter
+PASS: Branch democracy_enact has from value
+PASS: Branch democracy_enact has to value
+PASS: Branch democracy_enact isolation check passed
+
+=== Counterfactuals — deterministic reproduction ===
+PASS: Control pre-decision digest is deterministic
+PASS: Branch infra_step_0.25 pre-decision digest reproducible
+PASS: Branch infra_step_0.25 deterministic hash reproducible
+PASS: Branch infra_step_0.25 quarter count reproducible
+PASS: Branch infra_step_0.25 quarter 1 digest reproducible
+PASS: Branch infra_step_0.25 quarter 2 digest reproducible
+PASS: Branch infra_step_0.25 quarter 3 digest reproducible
+PASS: Branch infra_step_0.25 quarter 4 digest reproducible
+PASS: Branch infra_step_0.25 quarter 5 digest reproducible
+PASS: Branch infra_step_0.25 quarter 6 digest reproducible
+PASS: Branch infra_step_0.25 quarter 7 digest reproducible
+PASS: Branch infra_step_0.25 quarter 8 digest reproducible
+PASS: Branch military_increase pre-decision digest reproducible
+PASS: Branch military_increase deterministic hash reproducible
+PASS: Branch military_increase quarter count reproducible
+PASS: Branch military_increase quarter 1 digest reproducible
+PASS: Branch military_increase quarter 2 digest reproducible
+PASS: Branch military_increase quarter 3 digest reproducible
+PASS: Branch military_increase quarter 4 digest reproducible
+PASS: Branch military_increase quarter 5 digest reproducible
+PASS: Branch military_increase quarter 6 digest reproducible
+PASS: Branch military_increase quarter 7 digest reproducible
+PASS: Branch military_increase quarter 8 digest reproducible
+PASS: Branch military_cut25 pre-decision digest reproducible
+PASS: Branch military_cut25 deterministic hash reproducible
+PASS: Branch military_cut25 quarter count reproducible
+PASS: Branch military_cut25 quarter 1 digest reproducible
+PASS: Branch military_cut25 quarter 2 digest reproducible
+PASS: Branch military_cut25 quarter 3 digest reproducible
+PASS: Branch military_cut25 quarter 4 digest reproducible
+PASS: Branch military_cut25 quarter 5 digest reproducible
+PASS: Branch military_cut25 quarter 6 digest reproducible
+PASS: Branch military_cut25 quarter 7 digest reproducible
+PASS: Branch military_cut25 quarter 8 digest reproducible
+PASS: Branch military_cut50 pre-decision digest reproducible
+PASS: Branch military_cut50 deterministic hash reproducible
+PASS: Branch military_cut50 quarter count reproducible
+PASS: Branch military_cut50 quarter 1 digest reproducible
+PASS: Branch military_cut50 quarter 2 digest reproducible
+PASS: Branch military_cut50 quarter 3 digest reproducible
+PASS: Branch military_cut50 quarter 4 digest reproducible
+PASS: Branch military_cut50 quarter 5 digest reproducible
+PASS: Branch military_cut50 quarter 6 digest reproducible
+PASS: Branch military_cut50 quarter 7 digest reproducible
+PASS: Branch military_cut50 quarter 8 digest reproducible
+PASS: Branch drug_decriminalized pre-decision digest reproducible
+PASS: Branch drug_decriminalized deterministic hash reproducible
+PASS: Branch drug_decriminalized quarter count reproducible
+PASS: Branch drug_decriminalized quarter 1 digest reproducible
+PASS: Branch drug_decriminalized quarter 2 digest reproducible
+PASS: Branch drug_decriminalized quarter 3 digest reproducible
+PASS: Branch drug_decriminalized quarter 4 digest reproducible
+PASS: Branch drug_decriminalized quarter 5 digest reproducible
+PASS: Branch drug_decriminalized quarter 6 digest reproducible
+PASS: Branch drug_decriminalized quarter 7 digest reproducible
+PASS: Branch drug_decriminalized quarter 8 digest reproducible
+PASS: Branch drug_legal pre-decision digest reproducible
+PASS: Branch drug_legal deterministic hash reproducible
+PASS: Branch drug_legal quarter count reproducible
+PASS: Branch drug_legal quarter 1 digest reproducible
+PASS: Branch drug_legal quarter 2 digest reproducible
+PASS: Branch drug_legal quarter 3 digest reproducible
+PASS: Branch drug_legal quarter 4 digest reproducible
+PASS: Branch drug_legal quarter 5 digest reproducible
+PASS: Branch drug_legal quarter 6 digest reproducible
+PASS: Branch drug_legal quarter 7 digest reproducible
+PASS: Branch drug_legal quarter 8 digest reproducible
+PASS: Branch church_property pre-decision digest reproducible
+PASS: Branch church_property deterministic hash reproducible
+PASS: Branch church_property quarter count reproducible
+PASS: Branch church_property quarter 1 digest reproducible
+PASS: Branch church_property quarter 2 digest reproducible
+PASS: Branch church_property quarter 3 digest reproducible
+PASS: Branch church_property quarter 4 digest reproducible
+PASS: Branch church_property quarter 5 digest reproducible
+PASS: Branch church_property quarter 6 digest reproducible
+PASS: Branch church_property quarter 7 digest reproducible
+PASS: Branch church_property quarter 8 digest reproducible
+PASS: Branch church_charity pre-decision digest reproducible
+PASS: Branch church_charity deterministic hash reproducible
+PASS: Branch church_charity quarter count reproducible
+PASS: Branch church_charity quarter 1 digest reproducible
+PASS: Branch church_charity quarter 2 digest reproducible
+PASS: Branch church_charity quarter 3 digest reproducible
+PASS: Branch church_charity quarter 4 digest reproducible
+PASS: Branch church_charity quarter 5 digest reproducible
+PASS: Branch church_charity quarter 6 digest reproducible
+PASS: Branch church_charity quarter 7 digest reproducible
+PASS: Branch church_charity quarter 8 digest reproducible
+PASS: Branch housing_zoning pre-decision digest reproducible
+PASS: Branch housing_zoning deterministic hash reproducible
+PASS: Branch housing_zoning quarter count reproducible
+PASS: Branch housing_zoning quarter 1 digest reproducible
+PASS: Branch housing_zoning quarter 2 digest reproducible
+PASS: Branch housing_zoning quarter 3 digest reproducible
+PASS: Branch housing_zoning quarter 4 digest reproducible
+PASS: Branch housing_zoning quarter 5 digest reproducible
+PASS: Branch housing_zoning quarter 6 digest reproducible
+PASS: Branch housing_zoning quarter 7 digest reproducible
+PASS: Branch housing_zoning quarter 8 digest reproducible
+PASS: Branch housing_housingfirst pre-decision digest reproducible
+PASS: Branch housing_housingfirst deterministic hash reproducible
+PASS: Branch housing_housingfirst quarter count reproducible
+PASS: Branch housing_housingfirst quarter 1 digest reproducible
+PASS: Branch housing_housingfirst quarter 2 digest reproducible
+PASS: Branch housing_housingfirst quarter 3 digest reproducible
+PASS: Branch housing_housingfirst quarter 4 digest reproducible
+PASS: Branch housing_housingfirst quarter 5 digest reproducible
+PASS: Branch housing_housingfirst quarter 6 digest reproducible
+PASS: Branch housing_housingfirst quarter 7 digest reproducible
+PASS: Branch housing_housingfirst quarter 8 digest reproducible
+PASS: Branch housing_rentban pre-decision digest reproducible
+PASS: Branch housing_rentban deterministic hash reproducible
+PASS: Branch housing_rentban quarter count reproducible
+PASS: Branch housing_rentban quarter 1 digest reproducible
+PASS: Branch housing_rentban quarter 2 digest reproducible
+PASS: Branch housing_rentban quarter 3 digest reproducible
+PASS: Branch housing_rentban quarter 4 digest reproducible
+PASS: Branch housing_rentban quarter 5 digest reproducible
+PASS: Branch housing_rentban quarter 6 digest reproducible
+PASS: Branch housing_rentban quarter 7 digest reproducible
+PASS: Branch housing_rentban quarter 8 digest reproducible
+PASS: Branch immigration_restrictive pre-decision digest reproducible
+PASS: Branch immigration_restrictive deterministic hash reproducible
+PASS: Branch immigration_restrictive quarter count reproducible
+PASS: Branch immigration_restrictive quarter 1 digest reproducible
+PASS: Branch immigration_restrictive quarter 2 digest reproducible
+PASS: Branch immigration_restrictive quarter 3 digest reproducible
+PASS: Branch immigration_restrictive quarter 4 digest reproducible
+PASS: Branch immigration_restrictive quarter 5 digest reproducible
+PASS: Branch immigration_restrictive quarter 6 digest reproducible
+PASS: Branch immigration_restrictive quarter 7 digest reproducible
+PASS: Branch immigration_restrictive quarter 8 digest reproducible
+PASS: Branch immigration_reformed pre-decision digest reproducible
+PASS: Branch immigration_reformed deterministic hash reproducible
+PASS: Branch immigration_reformed quarter count reproducible
+PASS: Branch immigration_reformed quarter 1 digest reproducible
+PASS: Branch immigration_reformed quarter 2 digest reproducible
+PASS: Branch immigration_reformed quarter 3 digest reproducible
+PASS: Branch immigration_reformed quarter 4 digest reproducible
+PASS: Branch immigration_reformed quarter 5 digest reproducible
+PASS: Branch immigration_reformed quarter 6 digest reproducible
+PASS: Branch immigration_reformed quarter 7 digest reproducible
+PASS: Branch immigration_reformed quarter 8 digest reproducible
+PASS: Branch immigration_open pre-decision digest reproducible
+PASS: Branch immigration_open deterministic hash reproducible
+PASS: Branch immigration_open quarter count reproducible
+PASS: Branch immigration_open quarter 1 digest reproducible
+PASS: Branch immigration_open quarter 2 digest reproducible
+PASS: Branch immigration_open quarter 3 digest reproducible
+PASS: Branch immigration_open quarter 4 digest reproducible
+PASS: Branch immigration_open quarter 5 digest reproducible
+PASS: Branch immigration_open quarter 6 digest reproducible
+PASS: Branch immigration_open quarter 7 digest reproducible
+PASS: Branch immigration_open quarter 8 digest reproducible
+PASS: Branch welfare_expanded pre-decision digest reproducible
+PASS: Branch welfare_expanded deterministic hash reproducible
+PASS: Branch welfare_expanded quarter count reproducible
+PASS: Branch welfare_expanded quarter 1 digest reproducible
+PASS: Branch welfare_expanded quarter 2 digest reproducible
+PASS: Branch welfare_expanded quarter 3 digest reproducible
+PASS: Branch welfare_expanded quarter 4 digest reproducible
+PASS: Branch welfare_expanded quarter 5 digest reproducible
+PASS: Branch welfare_expanded quarter 6 digest reproducible
+PASS: Branch welfare_expanded quarter 7 digest reproducible
+PASS: Branch welfare_expanded quarter 8 digest reproducible
+PASS: Branch welfare_cash pre-decision digest reproducible
+PASS: Branch welfare_cash deterministic hash reproducible
+PASS: Branch welfare_cash quarter count reproducible
+PASS: Branch welfare_cash quarter 1 digest reproducible
+PASS: Branch welfare_cash quarter 2 digest reproducible
+PASS: Branch welfare_cash quarter 3 digest reproducible
+PASS: Branch welfare_cash quarter 4 digest reproducible
+PASS: Branch welfare_cash quarter 5 digest reproducible
+PASS: Branch welfare_cash quarter 6 digest reproducible
+PASS: Branch welfare_cash quarter 7 digest reproducible
+PASS: Branch welfare_cash quarter 8 digest reproducible
+PASS: Branch welfare_ubi pre-decision digest reproducible
+PASS: Branch welfare_ubi deterministic hash reproducible
+PASS: Branch welfare_ubi quarter count reproducible
+PASS: Branch welfare_ubi quarter 1 digest reproducible
+PASS: Branch welfare_ubi quarter 2 digest reproducible
+PASS: Branch welfare_ubi quarter 3 digest reproducible
+PASS: Branch welfare_ubi quarter 4 digest reproducible
+PASS: Branch welfare_ubi quarter 5 digest reproducible
+PASS: Branch welfare_ubi quarter 6 digest reproducible
+PASS: Branch welfare_ubi quarter 7 digest reproducible
+PASS: Branch welfare_ubi quarter 8 digest reproducible
+PASS: Branch education_vocational pre-decision digest reproducible
+PASS: Branch education_vocational deterministic hash reproducible
+PASS: Branch education_vocational quarter count reproducible
+PASS: Branch education_vocational quarter 1 digest reproducible
+PASS: Branch education_vocational quarter 2 digest reproducible
+PASS: Branch education_vocational quarter 3 digest reproducible
+PASS: Branch education_vocational quarter 4 digest reproducible
+PASS: Branch education_vocational quarter 5 digest reproducible
+PASS: Branch education_vocational quarter 6 digest reproducible
+PASS: Branch education_vocational quarter 7 digest reproducible
+PASS: Branch education_vocational quarter 8 digest reproducible
+PASS: Branch education_yearround pre-decision digest reproducible
+PASS: Branch education_yearround deterministic hash reproducible
+PASS: Branch education_yearround quarter count reproducible
+PASS: Branch education_yearround quarter 1 digest reproducible
+PASS: Branch education_yearround quarter 2 digest reproducible
+PASS: Branch education_yearround quarter 3 digest reproducible
+PASS: Branch education_yearround quarter 4 digest reproducible
+PASS: Branch education_yearround quarter 5 digest reproducible
+PASS: Branch education_yearround quarter 6 digest reproducible
+PASS: Branch education_yearround quarter 7 digest reproducible
+PASS: Branch education_yearround quarter 8 digest reproducible
+PASS: Branch education_full pre-decision digest reproducible
+PASS: Branch education_full deterministic hash reproducible
+PASS: Branch education_full quarter count reproducible
+PASS: Branch education_full quarter 1 digest reproducible
+PASS: Branch education_full quarter 2 digest reproducible
+PASS: Branch education_full quarter 3 digest reproducible
+PASS: Branch education_full quarter 4 digest reproducible
+PASS: Branch education_full quarter 5 digest reproducible
+PASS: Branch education_full quarter 6 digest reproducible
+PASS: Branch education_full quarter 7 digest reproducible
+PASS: Branch education_full quarter 8 digest reproducible
+PASS: Branch healthcare_public pre-decision digest reproducible
+PASS: Branch healthcare_public deterministic hash reproducible
+PASS: Branch healthcare_public quarter count reproducible
+PASS: Branch healthcare_public quarter 1 digest reproducible
+PASS: Branch healthcare_public quarter 2 digest reproducible
+PASS: Branch healthcare_public quarter 3 digest reproducible
+PASS: Branch healthcare_public quarter 4 digest reproducible
+PASS: Branch healthcare_public quarter 5 digest reproducible
+PASS: Branch healthcare_public quarter 6 digest reproducible
+PASS: Branch healthcare_public quarter 7 digest reproducible
+PASS: Branch healthcare_public quarter 8 digest reproducible
+PASS: Branch healthcare_universal pre-decision digest reproducible
+PASS: Branch healthcare_universal deterministic hash reproducible
+PASS: Branch healthcare_universal quarter count reproducible
+PASS: Branch healthcare_universal quarter 1 digest reproducible
+PASS: Branch healthcare_universal quarter 2 digest reproducible
+PASS: Branch healthcare_universal quarter 3 digest reproducible
+PASS: Branch healthcare_universal quarter 4 digest reproducible
+PASS: Branch healthcare_universal quarter 5 digest reproducible
+PASS: Branch healthcare_universal quarter 6 digest reproducible
+PASS: Branch healthcare_universal quarter 7 digest reproducible
+PASS: Branch healthcare_universal quarter 8 digest reproducible
+PASS: Branch law_community pre-decision digest reproducible
+PASS: Branch law_community deterministic hash reproducible
+PASS: Branch law_community quarter count reproducible
+PASS: Branch law_community quarter 1 digest reproducible
+PASS: Branch law_community quarter 2 digest reproducible
+PASS: Branch law_community quarter 3 digest reproducible
+PASS: Branch law_community quarter 4 digest reproducible
+PASS: Branch law_community quarter 5 digest reproducible
+PASS: Branch law_community quarter 6 digest reproducible
+PASS: Branch law_community quarter 7 digest reproducible
+PASS: Branch law_community quarter 8 digest reproducible
+PASS: Branch law_reform pre-decision digest reproducible
+PASS: Branch law_reform deterministic hash reproducible
+PASS: Branch law_reform quarter count reproducible
+PASS: Branch law_reform quarter 1 digest reproducible
+PASS: Branch law_reform quarter 2 digest reproducible
+PASS: Branch law_reform quarter 3 digest reproducible
+PASS: Branch law_reform quarter 4 digest reproducible
+PASS: Branch law_reform quarter 5 digest reproducible
+PASS: Branch law_reform quarter 6 digest reproducible
+PASS: Branch law_reform quarter 7 digest reproducible
+PASS: Branch law_reform quarter 8 digest reproducible
+PASS: Branch law_tough pre-decision digest reproducible
+PASS: Branch law_tough deterministic hash reproducible
+PASS: Branch law_tough quarter count reproducible
+PASS: Branch law_tough quarter 1 digest reproducible
+PASS: Branch law_tough quarter 2 digest reproducible
+PASS: Branch law_tough quarter 3 digest reproducible
+PASS: Branch law_tough quarter 4 digest reproducible
+PASS: Branch law_tough quarter 5 digest reproducible
+PASS: Branch law_tough quarter 6 digest reproducible
+PASS: Branch law_tough quarter 7 digest reproducible
+PASS: Branch law_tough quarter 8 digest reproducible
+PASS: Branch green_energy_enact pre-decision digest reproducible
+PASS: Branch green_energy_enact deterministic hash reproducible
+PASS: Branch green_energy_enact quarter count reproducible
+PASS: Branch green_energy_enact quarter 1 digest reproducible
+PASS: Branch green_energy_enact quarter 2 digest reproducible
+PASS: Branch green_energy_enact quarter 3 digest reproducible
+PASS: Branch green_energy_enact quarter 4 digest reproducible
+PASS: Branch green_energy_enact quarter 5 digest reproducible
+PASS: Branch green_energy_enact quarter 6 digest reproducible
+PASS: Branch green_energy_enact quarter 7 digest reproducible
+PASS: Branch green_energy_enact quarter 8 digest reproducible
+PASS: Branch universal_prek_enact pre-decision digest reproducible
+PASS: Branch universal_prek_enact deterministic hash reproducible
+PASS: Branch universal_prek_enact quarter count reproducible
+PASS: Branch universal_prek_enact quarter 1 digest reproducible
+PASS: Branch universal_prek_enact quarter 2 digest reproducible
+PASS: Branch universal_prek_enact quarter 3 digest reproducible
+PASS: Branch universal_prek_enact quarter 4 digest reproducible
+PASS: Branch universal_prek_enact quarter 5 digest reproducible
+PASS: Branch universal_prek_enact quarter 6 digest reproducible
+PASS: Branch universal_prek_enact quarter 7 digest reproducible
+PASS: Branch universal_prek_enact quarter 8 digest reproducible
+PASS: Branch mental_health_enact pre-decision digest reproducible
+PASS: Branch mental_health_enact deterministic hash reproducible
+PASS: Branch mental_health_enact quarter count reproducible
+PASS: Branch mental_health_enact quarter 1 digest reproducible
+PASS: Branch mental_health_enact quarter 2 digest reproducible
+PASS: Branch mental_health_enact quarter 3 digest reproducible
+PASS: Branch mental_health_enact quarter 4 digest reproducible
+PASS: Branch mental_health_enact quarter 5 digest reproducible
+PASS: Branch mental_health_enact quarter 6 digest reproducible
+PASS: Branch mental_health_enact quarter 7 digest reproducible
+PASS: Branch mental_health_enact quarter 8 digest reproducible
+PASS: Branch broadband_enact pre-decision digest reproducible
+PASS: Branch broadband_enact deterministic hash reproducible
+PASS: Branch broadband_enact quarter count reproducible
+PASS: Branch broadband_enact quarter 1 digest reproducible
+PASS: Branch broadband_enact quarter 2 digest reproducible
+PASS: Branch broadband_enact quarter 3 digest reproducible
+PASS: Branch broadband_enact quarter 4 digest reproducible
+PASS: Branch broadband_enact quarter 5 digest reproducible
+PASS: Branch broadband_enact quarter 6 digest reproducible
+PASS: Branch broadband_enact quarter 7 digest reproducible
+PASS: Branch broadband_enact quarter 8 digest reproducible
+PASS: Branch ubi_dividend pre-decision digest reproducible
+PASS: Branch ubi_dividend deterministic hash reproducible
+PASS: Branch ubi_dividend quarter count reproducible
+PASS: Branch ubi_dividend quarter 1 digest reproducible
+PASS: Branch ubi_dividend quarter 2 digest reproducible
+PASS: Branch ubi_dividend quarter 3 digest reproducible
+PASS: Branch ubi_dividend quarter 4 digest reproducible
+PASS: Branch ubi_dividend quarter 5 digest reproducible
+PASS: Branch ubi_dividend quarter 6 digest reproducible
+PASS: Branch ubi_dividend quarter 7 digest reproducible
+PASS: Branch ubi_dividend quarter 8 digest reproducible
+PASS: Branch lvt_enact pre-decision digest reproducible
+PASS: Branch lvt_enact deterministic hash reproducible
+PASS: Branch lvt_enact quarter count reproducible
+PASS: Branch lvt_enact quarter 1 digest reproducible
+PASS: Branch lvt_enact quarter 2 digest reproducible
+PASS: Branch lvt_enact quarter 3 digest reproducible
+PASS: Branch lvt_enact quarter 4 digest reproducible
+PASS: Branch lvt_enact quarter 5 digest reproducible
+PASS: Branch lvt_enact quarter 6 digest reproducible
+PASS: Branch lvt_enact quarter 7 digest reproducible
+PASS: Branch lvt_enact quarter 8 digest reproducible
+PASS: Branch media_enact pre-decision digest reproducible
+PASS: Branch media_enact deterministic hash reproducible
+PASS: Branch media_enact quarter count reproducible
+PASS: Branch media_enact quarter 1 digest reproducible
+PASS: Branch media_enact quarter 2 digest reproducible
+PASS: Branch media_enact quarter 3 digest reproducible
+PASS: Branch media_enact quarter 4 digest reproducible
+PASS: Branch media_enact quarter 5 digest reproducible
+PASS: Branch media_enact quarter 6 digest reproducible
+PASS: Branch media_enact quarter 7 digest reproducible
+PASS: Branch media_enact quarter 8 digest reproducible
+PASS: Branch democracy_enact pre-decision digest reproducible
+PASS: Branch democracy_enact deterministic hash reproducible
+PASS: Branch democracy_enact quarter count reproducible
+PASS: Branch democracy_enact quarter 1 digest reproducible
+PASS: Branch democracy_enact quarter 2 digest reproducible
+PASS: Branch democracy_enact quarter 3 digest reproducible
+PASS: Branch democracy_enact quarter 4 digest reproducible
+PASS: Branch democracy_enact quarter 5 digest reproducible
+PASS: Branch democracy_enact quarter 6 digest reproducible
+PASS: Branch democracy_enact quarter 7 digest reproducible
+PASS: Branch democracy_enact quarter 8 digest reproducible
+
+=== Counterfactuals — debt identity / cadence behavior ===
+PASS: Cadence is quarterly
+PASS: Control final has debt_bn
+PASS: Control final has debt_gdp
+PASS: Branch infra_step_0.25 has debt_bn
+PASS: Branch infra_step_0.25 has debt_gdp
+PASS: Branch infra_step_0.25 has endpoint deltas with debt identity
+PASS: Branch infra_step_0.25 controlComputedDebtGdp is a number
+PASS: Branch infra_step_0.25 treatmentComputedDebtGdp is a number
+PASS: Branch infra_step_0.25 controlDiscrepancy is a number
+PASS: Branch infra_step_0.25 treatmentDiscrepancy is a number
+PASS: Branch infra_step_0.25 controlPass is boolean
+PASS: Branch infra_step_0.25 treatmentPass is boolean
+PASS: Branch infra_step_0.25 bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch infra_step_0.25 control debt identity passes
+PASS: Branch infra_step_0.25 treatment debt identity passes
+PASS: Branch infra_step_0.25 both debt identities pass
+PASS: Branch military_increase has debt_bn
+PASS: Branch military_increase has debt_gdp
+PASS: Branch military_increase has endpoint deltas with debt identity
+PASS: Branch military_increase controlComputedDebtGdp is a number
+PASS: Branch military_increase treatmentComputedDebtGdp is a number
+PASS: Branch military_increase controlDiscrepancy is a number
+PASS: Branch military_increase treatmentDiscrepancy is a number
+PASS: Branch military_increase controlPass is boolean
+PASS: Branch military_increase treatmentPass is boolean
+PASS: Branch military_increase bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch military_increase control debt identity passes
+PASS: Branch military_increase treatment debt identity passes
+PASS: Branch military_increase both debt identities pass
+PASS: Branch military_cut25 has debt_bn
+PASS: Branch military_cut25 has debt_gdp
+PASS: Branch military_cut25 has endpoint deltas with debt identity
+PASS: Branch military_cut25 controlComputedDebtGdp is a number
+PASS: Branch military_cut25 treatmentComputedDebtGdp is a number
+PASS: Branch military_cut25 controlDiscrepancy is a number
+PASS: Branch military_cut25 treatmentDiscrepancy is a number
+PASS: Branch military_cut25 controlPass is boolean
+PASS: Branch military_cut25 treatmentPass is boolean
+PASS: Branch military_cut25 bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch military_cut25 control debt identity passes
+PASS: Branch military_cut25 treatment debt identity passes
+PASS: Branch military_cut25 both debt identities pass
+PASS: Branch military_cut50 has debt_bn
+PASS: Branch military_cut50 has debt_gdp
+PASS: Branch military_cut50 has endpoint deltas with debt identity
+PASS: Branch military_cut50 controlComputedDebtGdp is a number
+PASS: Branch military_cut50 treatmentComputedDebtGdp is a number
+PASS: Branch military_cut50 controlDiscrepancy is a number
+PASS: Branch military_cut50 treatmentDiscrepancy is a number
+PASS: Branch military_cut50 controlPass is boolean
+PASS: Branch military_cut50 treatmentPass is boolean
+PASS: Branch military_cut50 bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch military_cut50 control debt identity passes
+PASS: Branch military_cut50 treatment debt identity passes
+PASS: Branch military_cut50 both debt identities pass
+PASS: Branch drug_decriminalized has debt_bn
+PASS: Branch drug_decriminalized has debt_gdp
+PASS: Branch drug_decriminalized has endpoint deltas with debt identity
+PASS: Branch drug_decriminalized controlComputedDebtGdp is a number
+PASS: Branch drug_decriminalized treatmentComputedDebtGdp is a number
+PASS: Branch drug_decriminalized controlDiscrepancy is a number
+PASS: Branch drug_decriminalized treatmentDiscrepancy is a number
+PASS: Branch drug_decriminalized controlPass is boolean
+PASS: Branch drug_decriminalized treatmentPass is boolean
+PASS: Branch drug_decriminalized bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch drug_decriminalized control debt identity passes
+PASS: Branch drug_decriminalized treatment debt identity passes
+PASS: Branch drug_decriminalized both debt identities pass
+PASS: Branch drug_legal has debt_bn
+PASS: Branch drug_legal has debt_gdp
+PASS: Branch drug_legal has endpoint deltas with debt identity
+PASS: Branch drug_legal controlComputedDebtGdp is a number
+PASS: Branch drug_legal treatmentComputedDebtGdp is a number
+PASS: Branch drug_legal controlDiscrepancy is a number
+PASS: Branch drug_legal treatmentDiscrepancy is a number
+PASS: Branch drug_legal controlPass is boolean
+PASS: Branch drug_legal treatmentPass is boolean
+PASS: Branch drug_legal bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch drug_legal control debt identity passes
+PASS: Branch drug_legal treatment debt identity passes
+PASS: Branch drug_legal both debt identities pass
+PASS: Branch church_property has debt_bn
+PASS: Branch church_property has debt_gdp
+PASS: Branch church_property has endpoint deltas with debt identity
+PASS: Branch church_property controlComputedDebtGdp is a number
+PASS: Branch church_property treatmentComputedDebtGdp is a number
+PASS: Branch church_property controlDiscrepancy is a number
+PASS: Branch church_property treatmentDiscrepancy is a number
+PASS: Branch church_property controlPass is boolean
+PASS: Branch church_property treatmentPass is boolean
+PASS: Branch church_property bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch church_property control debt identity passes
+PASS: Branch church_property treatment debt identity passes
+PASS: Branch church_property both debt identities pass
+PASS: Branch church_charity has debt_bn
+PASS: Branch church_charity has debt_gdp
+PASS: Branch church_charity has endpoint deltas with debt identity
+PASS: Branch church_charity controlComputedDebtGdp is a number
+PASS: Branch church_charity treatmentComputedDebtGdp is a number
+PASS: Branch church_charity controlDiscrepancy is a number
+PASS: Branch church_charity treatmentDiscrepancy is a number
+PASS: Branch church_charity controlPass is boolean
+PASS: Branch church_charity treatmentPass is boolean
+PASS: Branch church_charity bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch church_charity control debt identity passes
+PASS: Branch church_charity treatment debt identity passes
+PASS: Branch church_charity both debt identities pass
+PASS: Branch housing_zoning has debt_bn
+PASS: Branch housing_zoning has debt_gdp
+PASS: Branch housing_zoning has endpoint deltas with debt identity
+PASS: Branch housing_zoning controlComputedDebtGdp is a number
+PASS: Branch housing_zoning treatmentComputedDebtGdp is a number
+PASS: Branch housing_zoning controlDiscrepancy is a number
+PASS: Branch housing_zoning treatmentDiscrepancy is a number
+PASS: Branch housing_zoning controlPass is boolean
+PASS: Branch housing_zoning treatmentPass is boolean
+PASS: Branch housing_zoning bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch housing_zoning control debt identity passes
+PASS: Branch housing_zoning treatment debt identity passes
+PASS: Branch housing_zoning both debt identities pass
+PASS: Branch housing_housingfirst has debt_bn
+PASS: Branch housing_housingfirst has debt_gdp
+PASS: Branch housing_housingfirst has endpoint deltas with debt identity
+PASS: Branch housing_housingfirst controlComputedDebtGdp is a number
+PASS: Branch housing_housingfirst treatmentComputedDebtGdp is a number
+PASS: Branch housing_housingfirst controlDiscrepancy is a number
+PASS: Branch housing_housingfirst treatmentDiscrepancy is a number
+PASS: Branch housing_housingfirst controlPass is boolean
+PASS: Branch housing_housingfirst treatmentPass is boolean
+PASS: Branch housing_housingfirst bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch housing_housingfirst control debt identity passes
+PASS: Branch housing_housingfirst treatment debt identity passes
+PASS: Branch housing_housingfirst both debt identities pass
+PASS: Branch housing_rentban has debt_bn
+PASS: Branch housing_rentban has debt_gdp
+PASS: Branch housing_rentban has endpoint deltas with debt identity
+PASS: Branch housing_rentban controlComputedDebtGdp is a number
+PASS: Branch housing_rentban treatmentComputedDebtGdp is a number
+PASS: Branch housing_rentban controlDiscrepancy is a number
+PASS: Branch housing_rentban treatmentDiscrepancy is a number
+PASS: Branch housing_rentban controlPass is boolean
+PASS: Branch housing_rentban treatmentPass is boolean
+PASS: Branch housing_rentban bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch housing_rentban control debt identity passes
+PASS: Branch housing_rentban treatment debt identity passes
+PASS: Branch housing_rentban both debt identities pass
+PASS: Branch immigration_restrictive has debt_bn
+PASS: Branch immigration_restrictive has debt_gdp
+PASS: Branch immigration_restrictive has endpoint deltas with debt identity
+PASS: Branch immigration_restrictive controlComputedDebtGdp is a number
+PASS: Branch immigration_restrictive treatmentComputedDebtGdp is a number
+PASS: Branch immigration_restrictive controlDiscrepancy is a number
+PASS: Branch immigration_restrictive treatmentDiscrepancy is a number
+PASS: Branch immigration_restrictive controlPass is boolean
+PASS: Branch immigration_restrictive treatmentPass is boolean
+PASS: Branch immigration_restrictive bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch immigration_restrictive control debt identity passes
+PASS: Branch immigration_restrictive treatment debt identity passes
+PASS: Branch immigration_restrictive both debt identities pass
+PASS: Branch immigration_reformed has debt_bn
+PASS: Branch immigration_reformed has debt_gdp
+PASS: Branch immigration_reformed has endpoint deltas with debt identity
+PASS: Branch immigration_reformed controlComputedDebtGdp is a number
+PASS: Branch immigration_reformed treatmentComputedDebtGdp is a number
+PASS: Branch immigration_reformed controlDiscrepancy is a number
+PASS: Branch immigration_reformed treatmentDiscrepancy is a number
+PASS: Branch immigration_reformed controlPass is boolean
+PASS: Branch immigration_reformed treatmentPass is boolean
+PASS: Branch immigration_reformed bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch immigration_reformed control debt identity passes
+PASS: Branch immigration_reformed treatment debt identity passes
+PASS: Branch immigration_reformed both debt identities pass
+PASS: Branch immigration_open has debt_bn
+PASS: Branch immigration_open has debt_gdp
+PASS: Branch immigration_open has endpoint deltas with debt identity
+PASS: Branch immigration_open controlComputedDebtGdp is a number
+PASS: Branch immigration_open treatmentComputedDebtGdp is a number
+PASS: Branch immigration_open controlDiscrepancy is a number
+PASS: Branch immigration_open treatmentDiscrepancy is a number
+PASS: Branch immigration_open controlPass is boolean
+PASS: Branch immigration_open treatmentPass is boolean
+PASS: Branch immigration_open bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch immigration_open control debt identity passes
+PASS: Branch immigration_open treatment debt identity passes
+PASS: Branch immigration_open both debt identities pass
+PASS: Branch welfare_expanded has debt_bn
+PASS: Branch welfare_expanded has debt_gdp
+PASS: Branch welfare_expanded has endpoint deltas with debt identity
+PASS: Branch welfare_expanded controlComputedDebtGdp is a number
+PASS: Branch welfare_expanded treatmentComputedDebtGdp is a number
+PASS: Branch welfare_expanded controlDiscrepancy is a number
+PASS: Branch welfare_expanded treatmentDiscrepancy is a number
+PASS: Branch welfare_expanded controlPass is boolean
+PASS: Branch welfare_expanded treatmentPass is boolean
+PASS: Branch welfare_expanded bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch welfare_expanded control debt identity passes
+PASS: Branch welfare_expanded treatment debt identity passes
+PASS: Branch welfare_expanded both debt identities pass
+PASS: Branch welfare_cash has debt_bn
+PASS: Branch welfare_cash has debt_gdp
+PASS: Branch welfare_cash has endpoint deltas with debt identity
+PASS: Branch welfare_cash controlComputedDebtGdp is a number
+PASS: Branch welfare_cash treatmentComputedDebtGdp is a number
+PASS: Branch welfare_cash controlDiscrepancy is a number
+PASS: Branch welfare_cash treatmentDiscrepancy is a number
+PASS: Branch welfare_cash controlPass is boolean
+PASS: Branch welfare_cash treatmentPass is boolean
+PASS: Branch welfare_cash bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch welfare_cash control debt identity passes
+PASS: Branch welfare_cash treatment debt identity passes
+PASS: Branch welfare_cash both debt identities pass
+PASS: Branch welfare_ubi has debt_bn
+PASS: Branch welfare_ubi has debt_gdp
+PASS: Branch welfare_ubi has endpoint deltas with debt identity
+PASS: Branch welfare_ubi controlComputedDebtGdp is a number
+PASS: Branch welfare_ubi treatmentComputedDebtGdp is a number
+PASS: Branch welfare_ubi controlDiscrepancy is a number
+PASS: Branch welfare_ubi treatmentDiscrepancy is a number
+PASS: Branch welfare_ubi controlPass is boolean
+PASS: Branch welfare_ubi treatmentPass is boolean
+PASS: Branch welfare_ubi bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch welfare_ubi control debt identity passes
+PASS: Branch welfare_ubi treatment debt identity passes
+PASS: Branch welfare_ubi both debt identities pass
+PASS: Branch education_vocational has debt_bn
+PASS: Branch education_vocational has debt_gdp
+PASS: Branch education_vocational has endpoint deltas with debt identity
+PASS: Branch education_vocational controlComputedDebtGdp is a number
+PASS: Branch education_vocational treatmentComputedDebtGdp is a number
+PASS: Branch education_vocational controlDiscrepancy is a number
+PASS: Branch education_vocational treatmentDiscrepancy is a number
+PASS: Branch education_vocational controlPass is boolean
+PASS: Branch education_vocational treatmentPass is boolean
+PASS: Branch education_vocational bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch education_vocational control debt identity passes
+PASS: Branch education_vocational treatment debt identity passes
+PASS: Branch education_vocational both debt identities pass
+PASS: Branch education_yearround has debt_bn
+PASS: Branch education_yearround has debt_gdp
+PASS: Branch education_yearround has endpoint deltas with debt identity
+PASS: Branch education_yearround controlComputedDebtGdp is a number
+PASS: Branch education_yearround treatmentComputedDebtGdp is a number
+PASS: Branch education_yearround controlDiscrepancy is a number
+PASS: Branch education_yearround treatmentDiscrepancy is a number
+PASS: Branch education_yearround controlPass is boolean
+PASS: Branch education_yearround treatmentPass is boolean
+PASS: Branch education_yearround bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch education_yearround control debt identity passes
+PASS: Branch education_yearround treatment debt identity passes
+PASS: Branch education_yearround both debt identities pass
+PASS: Branch education_full has debt_bn
+PASS: Branch education_full has debt_gdp
+PASS: Branch education_full has endpoint deltas with debt identity
+PASS: Branch education_full controlComputedDebtGdp is a number
+PASS: Branch education_full treatmentComputedDebtGdp is a number
+PASS: Branch education_full controlDiscrepancy is a number
+PASS: Branch education_full treatmentDiscrepancy is a number
+PASS: Branch education_full controlPass is boolean
+PASS: Branch education_full treatmentPass is boolean
+PASS: Branch education_full bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch education_full control debt identity passes
+PASS: Branch education_full treatment debt identity passes
+PASS: Branch education_full both debt identities pass
+PASS: Branch healthcare_public has debt_bn
+PASS: Branch healthcare_public has debt_gdp
+PASS: Branch healthcare_public has endpoint deltas with debt identity
+PASS: Branch healthcare_public controlComputedDebtGdp is a number
+PASS: Branch healthcare_public treatmentComputedDebtGdp is a number
+PASS: Branch healthcare_public controlDiscrepancy is a number
+PASS: Branch healthcare_public treatmentDiscrepancy is a number
+PASS: Branch healthcare_public controlPass is boolean
+PASS: Branch healthcare_public treatmentPass is boolean
+PASS: Branch healthcare_public bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch healthcare_public control debt identity passes
+PASS: Branch healthcare_public treatment debt identity passes
+PASS: Branch healthcare_public both debt identities pass
+PASS: Branch healthcare_universal has debt_bn
+PASS: Branch healthcare_universal has debt_gdp
+PASS: Branch healthcare_universal has endpoint deltas with debt identity
+PASS: Branch healthcare_universal controlComputedDebtGdp is a number
+PASS: Branch healthcare_universal treatmentComputedDebtGdp is a number
+PASS: Branch healthcare_universal controlDiscrepancy is a number
+PASS: Branch healthcare_universal treatmentDiscrepancy is a number
+PASS: Branch healthcare_universal controlPass is boolean
+PASS: Branch healthcare_universal treatmentPass is boolean
+PASS: Branch healthcare_universal bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch healthcare_universal control debt identity passes
+PASS: Branch healthcare_universal treatment debt identity passes
+PASS: Branch healthcare_universal both debt identities pass
+PASS: Branch law_community has debt_bn
+PASS: Branch law_community has debt_gdp
+PASS: Branch law_community has endpoint deltas with debt identity
+PASS: Branch law_community controlComputedDebtGdp is a number
+PASS: Branch law_community treatmentComputedDebtGdp is a number
+PASS: Branch law_community controlDiscrepancy is a number
+PASS: Branch law_community treatmentDiscrepancy is a number
+PASS: Branch law_community controlPass is boolean
+PASS: Branch law_community treatmentPass is boolean
+PASS: Branch law_community bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch law_community control debt identity passes
+PASS: Branch law_community treatment debt identity passes
+PASS: Branch law_community both debt identities pass
+PASS: Branch law_reform has debt_bn
+PASS: Branch law_reform has debt_gdp
+PASS: Branch law_reform has endpoint deltas with debt identity
+PASS: Branch law_reform controlComputedDebtGdp is a number
+PASS: Branch law_reform treatmentComputedDebtGdp is a number
+PASS: Branch law_reform controlDiscrepancy is a number
+PASS: Branch law_reform treatmentDiscrepancy is a number
+PASS: Branch law_reform controlPass is boolean
+PASS: Branch law_reform treatmentPass is boolean
+PASS: Branch law_reform bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch law_reform control debt identity passes
+PASS: Branch law_reform treatment debt identity passes
+PASS: Branch law_reform both debt identities pass
+PASS: Branch law_tough has debt_bn
+PASS: Branch law_tough has debt_gdp
+PASS: Branch law_tough has endpoint deltas with debt identity
+PASS: Branch law_tough controlComputedDebtGdp is a number
+PASS: Branch law_tough treatmentComputedDebtGdp is a number
+PASS: Branch law_tough controlDiscrepancy is a number
+PASS: Branch law_tough treatmentDiscrepancy is a number
+PASS: Branch law_tough controlPass is boolean
+PASS: Branch law_tough treatmentPass is boolean
+PASS: Branch law_tough bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch law_tough control debt identity passes
+PASS: Branch law_tough treatment debt identity passes
+PASS: Branch law_tough both debt identities pass
+PASS: Branch green_energy_enact has debt_bn
+PASS: Branch green_energy_enact has debt_gdp
+PASS: Branch green_energy_enact has endpoint deltas with debt identity
+PASS: Branch green_energy_enact controlComputedDebtGdp is a number
+PASS: Branch green_energy_enact treatmentComputedDebtGdp is a number
+PASS: Branch green_energy_enact controlDiscrepancy is a number
+PASS: Branch green_energy_enact treatmentDiscrepancy is a number
+PASS: Branch green_energy_enact controlPass is boolean
+PASS: Branch green_energy_enact treatmentPass is boolean
+PASS: Branch green_energy_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch green_energy_enact control debt identity passes
+PASS: Branch green_energy_enact treatment debt identity passes
+PASS: Branch green_energy_enact both debt identities pass
+PASS: Branch universal_prek_enact has debt_bn
+PASS: Branch universal_prek_enact has debt_gdp
+PASS: Branch universal_prek_enact has endpoint deltas with debt identity
+PASS: Branch universal_prek_enact controlComputedDebtGdp is a number
+PASS: Branch universal_prek_enact treatmentComputedDebtGdp is a number
+PASS: Branch universal_prek_enact controlDiscrepancy is a number
+PASS: Branch universal_prek_enact treatmentDiscrepancy is a number
+PASS: Branch universal_prek_enact controlPass is boolean
+PASS: Branch universal_prek_enact treatmentPass is boolean
+PASS: Branch universal_prek_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch universal_prek_enact control debt identity passes
+PASS: Branch universal_prek_enact treatment debt identity passes
+PASS: Branch universal_prek_enact both debt identities pass
+PASS: Branch mental_health_enact has debt_bn
+PASS: Branch mental_health_enact has debt_gdp
+PASS: Branch mental_health_enact has endpoint deltas with debt identity
+PASS: Branch mental_health_enact controlComputedDebtGdp is a number
+PASS: Branch mental_health_enact treatmentComputedDebtGdp is a number
+PASS: Branch mental_health_enact controlDiscrepancy is a number
+PASS: Branch mental_health_enact treatmentDiscrepancy is a number
+PASS: Branch mental_health_enact controlPass is boolean
+PASS: Branch mental_health_enact treatmentPass is boolean
+PASS: Branch mental_health_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch mental_health_enact control debt identity passes
+PASS: Branch mental_health_enact treatment debt identity passes
+PASS: Branch mental_health_enact both debt identities pass
+PASS: Branch broadband_enact has debt_bn
+PASS: Branch broadband_enact has debt_gdp
+PASS: Branch broadband_enact has endpoint deltas with debt identity
+PASS: Branch broadband_enact controlComputedDebtGdp is a number
+PASS: Branch broadband_enact treatmentComputedDebtGdp is a number
+PASS: Branch broadband_enact controlDiscrepancy is a number
+PASS: Branch broadband_enact treatmentDiscrepancy is a number
+PASS: Branch broadband_enact controlPass is boolean
+PASS: Branch broadband_enact treatmentPass is boolean
+PASS: Branch broadband_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch broadband_enact control debt identity passes
+PASS: Branch broadband_enact treatment debt identity passes
+PASS: Branch broadband_enact both debt identities pass
+PASS: Branch ubi_dividend has debt_bn
+PASS: Branch ubi_dividend has debt_gdp
+PASS: Branch ubi_dividend has endpoint deltas with debt identity
+PASS: Branch ubi_dividend controlComputedDebtGdp is a number
+PASS: Branch ubi_dividend treatmentComputedDebtGdp is a number
+PASS: Branch ubi_dividend controlDiscrepancy is a number
+PASS: Branch ubi_dividend treatmentDiscrepancy is a number
+PASS: Branch ubi_dividend controlPass is boolean
+PASS: Branch ubi_dividend treatmentPass is boolean
+PASS: Branch ubi_dividend bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch ubi_dividend control debt identity passes
+PASS: Branch ubi_dividend treatment debt identity passes
+PASS: Branch ubi_dividend both debt identities pass
+PASS: Branch lvt_enact has debt_bn
+PASS: Branch lvt_enact has debt_gdp
+PASS: Branch lvt_enact has endpoint deltas with debt identity
+PASS: Branch lvt_enact controlComputedDebtGdp is a number
+PASS: Branch lvt_enact treatmentComputedDebtGdp is a number
+PASS: Branch lvt_enact controlDiscrepancy is a number
+PASS: Branch lvt_enact treatmentDiscrepancy is a number
+PASS: Branch lvt_enact controlPass is boolean
+PASS: Branch lvt_enact treatmentPass is boolean
+PASS: Branch lvt_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch lvt_enact control debt identity passes
+PASS: Branch lvt_enact treatment debt identity passes
+PASS: Branch lvt_enact both debt identities pass
+PASS: Branch media_enact has debt_bn
+PASS: Branch media_enact has debt_gdp
+PASS: Branch media_enact has endpoint deltas with debt identity
+PASS: Branch media_enact controlComputedDebtGdp is a number
+PASS: Branch media_enact treatmentComputedDebtGdp is a number
+PASS: Branch media_enact controlDiscrepancy is a number
+PASS: Branch media_enact treatmentDiscrepancy is a number
+PASS: Branch media_enact controlPass is boolean
+PASS: Branch media_enact treatmentPass is boolean
+PASS: Branch media_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch media_enact control debt identity passes
+PASS: Branch media_enact treatment debt identity passes
+PASS: Branch media_enact both debt identities pass
+PASS: Branch democracy_enact has debt_bn
+PASS: Branch democracy_enact has debt_gdp
+PASS: Branch democracy_enact has endpoint deltas with debt identity
+PASS: Branch democracy_enact controlComputedDebtGdp is a number
+PASS: Branch democracy_enact treatmentComputedDebtGdp is a number
+PASS: Branch democracy_enact controlDiscrepancy is a number
+PASS: Branch democracy_enact treatmentDiscrepancy is a number
+PASS: Branch democracy_enact controlPass is boolean
+PASS: Branch democracy_enact treatmentPass is boolean
+PASS: Branch democracy_enact bothPass is boolean
+PASS: Tolerance is 0.5 percentage points
+PASS: Branch democracy_enact control debt identity passes
+PASS: Branch democracy_enact treatment debt identity passes
+PASS: Branch democracy_enact both debt identities pass
+
+=== Debt identity with inconsistent mock states ===
+PASS: Inconsistent control debt identity fails (discrepancy 1.67 > 0.5)
+PASS: Inconsistent treatment debt identity fails (discrepancy 5.00 > 0.5)
+PASS: Both inconsistent debt identities fail
+PASS: Consistent control debt identity passes
+PASS: Consistent treatment debt identity passes
+PASS: Both consistent debt identities pass
+
+=== Orchestrator — skipReplay and args ===
+PASS: parseArgs date
+PASS: parseArgs outDir
+PASS: parseArgs skipReplay
+PASS: parseArgs cfMaxTurns
+PASS: parseArgs cfDecisionTurn
+
+=== Orchestrator — findExistingReplay error ===
+PASS: findExistingReplay throws when JSON missing
+
+=== normalizeReplay compactness ===
+PASS: Normalized has control fred era
+PASS: Normalized has bounded fred era
+PASS: Harness assertions preserved
+
+=== Promotion gate — missing-artifact rejection ===
+PASS: Missing accuracy summary candidate is rejected
+PASS: accuracySummaryPresent verdict is false
+PASS: Rejection reason mentions missing accuracy summary
+
+=== Promotion gate — full passing candidate with valid artifacts ===
+PASS: Fully compliant candidate with valid artifacts is promotable
+PASS: accuracySummaryPresent is true
+PASS: harnessAssertionsPassed is true
+PASS: allComparableScoresFinite is true
+PASS: reproducibility is true
+PASS: No rejection reasons for compliant candidate
+
+=== Promotion gate — adversarial evidence integrity ===
+PASS: Adversarial probe fixture is valid before mutation
+PASS: Unexecuted decision cannot satisfy policy behavior
+PASS: Missing post-decision divergence cannot satisfy counterfactual sanity
+PASS: Pre-decision divergence cannot satisfy counterfactual sanity
+PASS: Control digest must be captured at decisionTurn - 1
+PASS: Finite but non-comparable evidence cannot be relabeled as comparable
+PASS: Finite MAE without finite RMSE is incomplete
+PASS: Scores with zero paired observations cannot promote
+
+=== Matched replay provenance ===
+Bootstrapped read-only replay coverage input: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-7FGARI\.work\replay-results\historical-decision-coverage.json
+PASS: Coverage input bootstraps outside the game tree when absent
+Wrote matched replay provenance: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-7FGARI\reports\2026-12-07\replay_historical_decisions.json
+Wrote coverage input snapshot: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-7FGARI\reports\2026-12-07\historical_decision_coverage.json
+PASS: Dated report contains its exact raw replay
+PASS: Dated report contains its exact coverage input snapshot
+
+=== ALL TESTS PASSED ===

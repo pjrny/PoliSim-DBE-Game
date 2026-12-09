@@ -350,9 +350,9 @@ window.ACT_CATEGORIES = [
   { id: 'tax',       name: 'Tax & Revenue',         color: '#f59e0b', acts: ['tax', 'tariffs', 'church'] },
   { id: 'welfare',   name: 'Safety Net & Income',   color: '#10b981', acts: ['welfare', 'ubi'] },
   { id: 'housing',   name: 'Housing & Land',        color: '#8b5cf6', acts: ['housing', 'lvt'] },
-  { id: 'education', name: 'Education & Workforce', color: '#3b82f6', acts: ['education', 'immigration'] },
-  { id: 'health',    name: 'Health & Vice',         color: '#ef4444', acts: ['healthcare', 'drug'] },
-  { id: 'defense',   name: 'Defense & R&D',         color: '#64748b', acts: ['military', 'infra'] },
+  { id: 'education', name: 'Education & Workforce', color: '#3b82f6', acts: ['education', 'immigration', 'universal_prek', 'broadband'] },
+  { id: 'health',    name: 'Health & Vice',         color: '#ef4444', acts: ['healthcare', 'drug', 'mental_health'] },
+  { id: 'defense',   name: 'Defense & R&D',         color: '#64748b', acts: ['military', 'infra', 'green_energy'] },
   { id: 'justice',   name: 'Justice & Rule of Law', color: '#a16207', acts: ['law'] },
   { id: 'democracy', name: 'Democracy & Media',     color: '#06b6d4', acts: ['media', 'democracy'] }
 ];
@@ -361,9 +361,9 @@ window.POLICY_DEFS = [
   {
     id: 'tax', name: 'Tax Reform Act', kind: 'slider', min: 0, max: 100, step: 10, unit: '%', cat: 'tax',
     def: 0, lag: 2, pcPerStep: 2, minPc: 5, maxPc: 25,
-    desc: 'Share of federal income tax replaced by a national VAT (0–100%).',
-    cost: 'Revenue-efficient, but regressive unless Welfare ≥ Expanded.',
-    expected: 'Primary: +0.45% of GDP revenue per 10 pts. Secondary: small competitiveness gain; Workers approval drifts down if VAT > 30% without transfers. Lag 2 turns.'
+    desc: 'Phase in a national VAT that replaces the other federal tax instruments. At 100%, income, payroll, estate, excise, sales, vice and property taxes are replaced; benefit outlays remain.',
+    cost: 'The VAT rate phases from 5% at 10% implementation to 25% at full replacement. Revenue is computed through the federal tax ledger, not added on top of the taxes being replaced. Regressive unless Welfare ≥ Expanded.',
+    expected: 'Primary: replaced instruments go to zero in Budget & Tax and VAT becomes the sole federal tax receipt at 100%. Secondary: small competitiveness gain; Workers/Seniors approval falls without transfers. Transition costs are temporary. Lag 2 turns.'
   },
   {
     id: 'military', name: 'Military Reallocation Act', kind: 'select', def: 'hold', lag: 2, cat: 'defense',
@@ -486,11 +486,54 @@ window.POLICY_DEFS = [
     expected: 'Primary: +0.25 pp demand stimulus per 1% of GDP. Secondary: innovation +0.25/turn when ≥1.5% of GDP; output determinant ↑. Lag 2 turns.',
     groupDriftPerPt: { workers: 0.5, technocrats: 0.3 }
   },
+  /* ---------------- v0.9 PROGRAM ACTS ----------------
+     Former Budget-tab add-on sectors, now ordinary Acts with PC, upkeep,
+     implementation lag, voter shifts, metric effects and consolidation. */
+  {
+    id: 'green_energy', name: 'Green Energy Transition Act', kind: 'select', def: 'off', lag: 4, cat: 'defense',
+    desc: 'Create a federal clean-energy investment program instead of adding an uncontrolled budget sector.',
+    cost: 'Enactment costs 18 PC, then 3 PC/turn for 10 turns; full program outlays are 0.20% of GDP.',
+    expected: 'Primary: demand +0.20 pp and innovation +0.20/quarter at full effect. Secondary: competitiveness +0.10; Youth approval rises while Capitalists decline. Lag 4 turns.',
+    options: [
+      { id: 'off', label: 'Not enacted', pc: 5, fx: {}, groups: {} },
+      { id: 'enact', label: 'Enact transition program', pc: 18, upkeep: { perTurn: 3, turns: 10 }, fx: { outlay: 0.20, demand: 0.20, det: { innovation: 0.20, competitiveness: 0.10 } }, groups: { youth: 4, capitalists: -3, workers: 2, technocrats: 2 } }
+    ]
+  },
+  {
+    id: 'universal_prek', name: 'Universal Pre-K Act', kind: 'select', def: 'off', lag: 6, cat: 'education',
+    desc: 'Fund universal preschool through a PC-costed Act with implementation and upkeep.',
+    cost: 'Enactment costs 16 PC, then 3 PC/turn for 10 turns; full program outlays are 0.15% of GDP.',
+    expected: 'Primary: education +0.40/quarter at full effect. Secondary: Workers and Youth approval rise. Full Education Reform consolidates part of this program rather than double-paying. Lag 6 turns.',
+    options: [
+      { id: 'off', label: 'Not enacted', pc: 5, fx: {}, groups: {} },
+      { id: 'enact', label: 'Enact universal pre-K', pc: 16, upkeep: { perTurn: 3, turns: 10 }, fx: { outlay: 0.15, det: { education: 0.40 } }, groups: { workers: 4, youth: 3, religious: -1, capitalists: -2 } }
+    ]
+  },
+  {
+    id: 'mental_health', name: 'Mental Health Expansion Act', kind: 'select', def: 'off', lag: 4, cat: 'health',
+    desc: 'Expand community mental-health and addiction-treatment capacity through the normal Act system.',
+    cost: 'Enactment costs 14 PC, then 2 PC/turn for 8 turns; full program outlays are 0.10% of GDP.',
+    expected: 'Primary: overdoses −0.50%/quarter at full effect. Secondary: Workers and Seniors approval rise. Universal Healthcare consolidates part of treatment capacity. Lag 4 turns.',
+    options: [
+      { id: 'off', label: 'Not enacted', pc: 5, fx: {}, groups: {} },
+      { id: 'enact', label: 'Expand treatment capacity', pc: 14, upkeep: { perTurn: 2, turns: 8 }, fx: { outlay: 0.10, odPct: -0.50 }, groups: { workers: 3, seniors: 2, youth: 2, capitalists: -1 } }
+    ]
+  },
+  {
+    id: 'broadband', name: 'Rural Broadband Act', kind: 'select', def: 'off', lag: 5, cat: 'education',
+    desc: 'Build rural broadband as a timed public-investment Act, not a permanent free sector toggle.',
+    cost: 'Enactment costs 12 PC, then 2 PC/turn for 8 turns; full program outlays are 0.08% of GDP.',
+    expected: 'Primary: innovation +0.30 and trade +0.10/quarter at full effect. Secondary: Technocrats and Workers approve. Lag 5 turns.',
+    options: [
+      { id: 'off', label: 'Not enacted', pc: 5, fx: {}, groups: {} },
+      { id: 'enact', label: 'Build rural broadband', pc: 12, upkeep: { perTurn: 2, turns: 8 }, fx: { outlay: 0.08, det: { innovation: 0.30, trade: 0.10 } }, groups: { technocrats: 3, workers: 2, youth: 1, capitalists: 1 } }
+    ]
+  },
   /* ---------------- v0.3 NEW ACTS ---------------- */
   {
     id: 'ubi', name: 'Freedom Dividend Act', kind: 'select', def: 'off', lag: 2, cat: 'welfare',
-    desc: '$1,000/month universal dividend, paired with a VAT that offsets its revenue line.',
-    cost: 'Outlays +2.9% of GDP; revenue ≈ neutral by construction (paired VAT assumption).',
+    desc: '$1,000/month universal dividend. This legacy path does not enact a VAT or add VAT revenue automatically; use and test Tax Reform separately as a distinct policy choice.',
+    cost: 'Outlays +2.9% of GDP; added tax revenue is 0% of GDP in this Act. The deficit therefore increases before any separately enacted Tax Reform, behavioral response, or other accounting adjustment.',
     expected: 'Primary: demand +1.2 pp; homelessness −2.0%/qtr, cumulative reduction capped at −25% vs enactment. Secondary: Youth/Workers/Immigrants up, Capitalists down. Lag 2 turns.',
     options: [
       { id: 'off', label: 'Not enacted', pc: 5, fx: {}, groups: {} },
@@ -651,8 +694,8 @@ window.BUDGET_CATS = [
   { id: 'other',           name: 'Other / Adjustments',    base_bn: 90,  fx: {}, backlash: { technocrats: -4 } }
 ];
 
-/* Add-on sectors (Budget tab "add sector", one-time 8 PC each).
-   fx100 = effects at 100% funding; gdpPct = baseline cost as % of GDP. */
+/* Legacy add-on sectors — retained ONLY to migrate old saves into the
+   same-named program Acts above. No player-facing add-sector control remains. */
 window.NEW_SECTORS = [
   { id: 'green_energy',   name: 'Green Energy Transition', gdpPct: 0.20, fx100: { demand: 0.2,  det: { innovation: 0.2, competitiveness: 0.1 }, groups: { youth: 1, capitalists: -1 } } },
   { id: 'universal_prek', name: 'Universal Pre-K',         gdpPct: 0.15, fx100: { det: { education: 0.4 }, groups: { workers: 1, youth: 0.5 } } },
@@ -690,11 +733,62 @@ window.NETWORK_DEF = [
   { from: 'sentiment', to: 'output', sign: 1, strength: 1 }
 ];
 
+/* Structural parameters selected by controlled head-to-head benchmarks.
+   These are exposed model assumptions, not independently validated laws.
+   Calibration exposure: annual observations through 2024 were inspected;
+   corrected GFC growth and early cyclical receipts are calibration targets. */
+window.STRUCTURAL_CALIBRATION = {
+  revenueCycle: {
+    unemploymentElasticity: 0.7302790768138665,
+    unemploymentBenchmark: 5.5,
+    maxLoss: 3.0,
+    maxGain: 1.5,
+    evidenceTier: 'Evaluated—local/analogous',
+    sourceIds: ['FRED FGRECPT', 'FRED GDP', 'FRED UNRATE'],
+    note: 'Unemployment-gap receipts adjustment identified on exposed 2008–2012 receipt shares; period-average unemployment is used at the authoritative tick.'
+  },
+  homelessnessStock: {
+    equilibrium: 560,
+    kappa: 0.25,
+    cycleFlow: 2.1,
+    rentEquilibrium: 40,
+    evidenceTier: 'Authored',
+    sourceIds: ['HUD AHAR Point-in-Time reference series'],
+    note: 'Bounded stock with exact mean reversion, elapsed-time rental shock overlap, and quarter-rate policy compounding; parameterized against bundled reference values, not a causal estimate.'
+  },
+  overdoseStock: {
+    equilibriumBase: 36000,
+    equilibriumAnnualDrift: 2500,
+    kappa: 0.80,
+    evidenceTier: 'Evaluated—local/analogous',
+    sourceIds: ['HISTORY.overdose_deaths', 'CDC/NCHS National Vital Statistics'],
+    note: 'Reduced-form annual-flow trajectory with exact joint mean reversion and policy-rate integration; fitted against exposed bundled annual references through 2024. It is not a causal estimate or holdout validation. Any epidemic driver is replay-only calibration, never an ordinary-SIM exogenous input.'
+  },
+  medianIncome: {
+    baseTrend: 0.95,
+    growthCoeff: 0.5,
+    evidenceTier: 'Evaluated—local/analogous',
+    sourceIds: ['HISTORY.real_median_hh_income_usd', 'FRED MEHOINUSA672N'],
+    note: 'Annual real median-income growth equals 0.95% + 0.5 × (real GDP growth − potential growth) + worker-policy bonus, compounded over elapsed years. Coefficients were selected against exposed references through 2024; they are reduced-form local calibration, not causal estimates and not holdout validation.'
+  }
+};
+
 window.EVENTS = {
   gfc: {
     name: 'Global Financial Crisis',
     banner: '📉 GLOBAL FINANCIAL CRISIS — credit freeze and demand collapse. Growth shocks are hitting the economy; stimulus (Infrastructure & R&D, Welfare, budget lines) can offset them.',
-    shocks: { 1: -2.5, 2: -6.5, 3: -4.0, 4: -1.5, 5: 0 }, // pp growth shock per turn
+    // Annualized pp growth shock during each authored quarter. Identified against
+    // observed GDP in the exposed 2008–2009 calibration window; not a holdout forecast.
+    shocks: {
+      1: -4.079383278287986,
+      2: 0.026877037202202914,
+      3: -4.499000781828164,
+      4: -11.036098125176505,
+      5: -7.298171683606124,
+      6: -3.6869895745578734,
+      7: -1.5933157133032227,
+      8: 1.4147180574651324
+    },
     // labor-market scarring: direct unemployment shock (pp/quarter) on top of Okun
     unempShock: { 1: 0.2, 2: 0.9, 3: 0.9, 4: 0.7, 5: 0.5, 6: 0.3, 7: 0.2, 8: 0.1 },
     // automatic stabilizers + TARP/ARRA baseline: extra outlays, % of GDP per quarter
@@ -890,7 +984,7 @@ window.ACT_BUDGET_LINKS = {
       { option: 'universal', target: 'health/cdc',               coeff: 0.10, eff: 0.80, mode: 'substitute', rationale: 'Prevention still needed.' },
       { option: 'universal', target: 'veterans/va_health',       coeff: 0.50, eff: 0.80, mode: 'substitute', rationale: 'Vets can use universal care; service-connected care remains.' },
       { option: 'universal', target: 'income_security/ssi',      coeff: 0.15, eff: 0.80, mode: 'enable',     rationale: 'Some SSI enrollment is Medicaid-driven.' },
-      { option: 'universal', target: 'newsector:mental_health',  coeff: 0.50, eff: 0.80, mode: 'substitute', rationale: 'Treatment capacity folds into universal care.' }
+      { option: 'universal', target: 'act:mental_health',  coeff: 0.50, eff: 0.80, mode: 'substitute', rationale: 'Treatment capacity folds into universal care; the Mental Health Act scales down instead of double-paying.' }
     ]},
     military: { links: [
       { option: 'cut25', target: 'defense', coeff: 0.25, eff: 1.00, mode: 'enable', rationale: 'The Act already reallocates 25%; further cuts within that share are discounted.' },
@@ -927,7 +1021,7 @@ window.ACT_BUDGET_LINKS = {
       { option: 'full',       target: 'education/k12',            coeff: 0.60, eff: 0.85, mode: 'substitute', rationale: 'Full reform absorbs most of the federal K-12 role.' },
       { option: 'full',       target: 'education/pell',           coeff: 0.40, eff: 0.85, mode: 'substitute', rationale: 'University track subsidizes tuition; Pell access function remains.' },
       { option: 'full',       target: 'science',                  coeff: 0.15, eff: 0.80, mode: 'substitute', rationale: 'University R&D overlaps NSF/DOE science.' },
-      { option: 'full',       target: 'newsector:universal_prek', coeff: 0.70, eff: 0.85, mode: 'substitute', rationale: 'Full reform absorbs pre-K.' }
+      { option: 'full',       target: 'act:universal_prek', coeff: 0.70, eff: 0.85, mode: 'substitute', rationale: 'Full reform absorbs pre-K; the Pre-K Act scales down instead of double-paying.' }
     ]},
     immigration: { links: [
       { option: 'reformed',    target: 'justice/other',   coeff: 0.20, eff: 0.90, mode: 'enable', rationale: 'Legal pathways shrink enforcement load.' },

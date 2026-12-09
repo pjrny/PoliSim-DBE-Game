@@ -1,0 +1,22 @@
+{
+  "name": "polisim-dbe",
+  "version": "0.8.3",
+  "private": true,
+  "description": "Offline-capable counterfactual policy simulation and auditable verification tools",
+  "scripts": {
+    "dev": "node scripts/dev_server.js",
+    "test": "node test.js",
+    "test:cadence": "node test_campaign_cadence.js",
+    "test:browser": "node test_browser_controls.js",
+    "test:schema": "node scripts/validate_research_log.js",
+    "test:release": "node scripts/run_release_checks.js"
+  },
+  "devDependencies": {
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1",
+    "playwright-core": "1.58.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

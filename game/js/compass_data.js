@@ -105,6 +105,10 @@
       tough: { REG: 1, AUT: 4, TRD: 1 }
     }},
     infra: { slider: true, max: 3, perUnit: { STA: 1.0 } },
+    green_energy: { options: { off: {}, enact: { REG: 2, OWN: 0.5, TRD: -1 } } },
+    universal_prek: { options: { off: {}, enact: { LFT: 2, OWN: 0.5 } } },
+    mental_health: { options: { off: {}, enact: { LFT: 1 } } },
+    broadband: { options: { off: {}, enact: { STA: 0.5, TRD: -0.5 } } },
     ubi: { options: {
       off: {},
       dividend: { STA: 1, LFT: 8, REG: -2, AUT: -1 }   // D5 exact

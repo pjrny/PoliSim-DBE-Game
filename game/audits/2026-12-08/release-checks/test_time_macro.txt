@@ -1,0 +1,4 @@
+
+=== time/macro focused tests ===
+failures: 0
+All focused tests PASSED.
