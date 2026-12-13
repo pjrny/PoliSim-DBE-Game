@@ -2225,5 +2225,569 @@
         "methodHits": []
       }
     }
+  },
+  {
+    "id": "crossref-8f916c7cbbd6",
+    "title": "Beyond Turnout",
+    "authors": "Shane P. Singh",
+    "year": 2021,
+    "type": "edited-book",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": null,
+    "doi": "10.1093/oso/9780198832928.001.0001",
+    "url": "https://doi.org/10.1093/oso/9780198832928.001.0001",
+    "verificationUrl": null,
+    "abstractSnippet": "<p>\n                    Compulsory voting is widely used in the democratic world, and it is well established that it increases electoral participation. This book assesses the effects of compulsory voting\n                    <italic>beyond turnout</italic>\n                    . The author first summarizes the normative arguments for and against compulsory voting, provides information on its contemporary use, reviews recent events pertaining to its (proposed) adoption and abolition, and provides an extensive account of extant research on its consequences. The author then advances a theory that compulsory voting polarizes behavior and attitudes, and broadens gaps in political sophistication levels, among those with negative and positive orientations toward democracy. Recognizing the impact of mandatory voting on the electorate, political parties then alter the ways in which they seek votes, with mainstream parties moderating their platforms and smaller parties taking more extreme positions. The author uses survey data from countries with compulsory voting to show that support for the requirement to vote is driven by individuals’ orientations toward democracy. The theory is then comprehensively tested using: cross-national data, cross-cantonal data from Switzerland, and survey data from Argentina. Empirical results are largely indicative of the theorized process whereby compulsory voting has divergent effects on citizens and political parties. The book concludes with a discussion of future directions for academic research, implications for those who craft electoral policy, and alternative ways of boosting turnout.\n                  </p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 23,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "turnout"
+        ],
+        "topicTextHits": [
+          "voting",
+          "turnout"
+        ],
+        "methodHits": [
+          "survey",
+          "theory"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-cb51b80354e9",
+    "title": "How Compulsory Voting Affects Individuals",
+    "authors": "Shane P. Singh",
+    "year": 2021,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Beyond Turnout",
+    "doi": "10.1093/oso/9780198832928.003.0003",
+    "url": "https://doi.org/10.1093/oso/9780198832928.003.0003",
+    "verificationUrl": null,
+    "abstractSnippet": "<p>This first theoretical chapter develops an expectation that individuals with negative orientations toward democracy are less likely to support compulsory voting. With reference to existing theory about the psychological, attitudinal, and behavioral effects of coercion, the chapter then puts forth expectations about how compulsory voting will amplify the relationships between orientations toward democracy and support for political authorities, support for outsider or extremist parties, and political sophistication. The chapter argues that negative orientations are more likely to be predictive of “antidemocratic” attitudes and behaviors, as well as a lack of political sophistication, where reluctant individuals are compelled to vote. At the same time, the chapter advances the expectation that pro-democratic orientations are more likely to boost attitudinal and behavioral support for the democratic system and its authorities, as well as to engender higher political sophistication, under mandatory rules.</p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "voting"
+        ],
+        "topicTextHits": [
+          "voting",
+          "turnout"
+        ],
+        "methodHits": [
+          "theory"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-d63d9ed774d7",
+    "title": "How Compulsory Voting Affects Parties",
+    "authors": "Shane P. Singh",
+    "year": 2021,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Beyond Turnout",
+    "doi": "10.1093/oso/9780198832928.003.0006",
+    "url": "https://doi.org/10.1093/oso/9780198832928.003.0006",
+    "verificationUrl": null,
+    "abstractSnippet": "<p>This second theoretical chapter lays out expectations about the impact of compulsory voting on the ways in which political parties seek votes. It argues that compulsory voting’s influence depends on whether parties are situated inside or outside of the political mainstream. It first proposes that parties’ reduction of get-out-the-vote tactics under mandatory rules will be stronger if they belong to the political mainstream. It then develops expectations about mandatory voting’s influence on the ways in which parties position themselves to attract support. The chapter puts forth the hypothesis that compulsory voting incentivizes mainstream parties to move toward the center of ideological space in an effort to appeal to voting populations that are broadly reflective of society as a whole. For non-mainstream parties, alternatively, mandatory voting incentivizes vote seeking at the extremes in order to appeal to those who are cajoled to the voting booth against their will.</p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "voting"
+        ],
+        "topicTextHits": [
+          "voting",
+          "turnout"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-dbae655aa553",
+    "title": "The Consequences of Compulsory Voting",
+    "authors": "Shane P. Singh",
+    "year": 2021,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Beyond Turnout",
+    "doi": "10.1093/oso/9780198832928.003.0002",
+    "url": "https://doi.org/10.1093/oso/9780198832928.003.0002",
+    "verificationUrl": null,
+    "abstractSnippet": "<p>This chapter reviews the growing literature on compulsory voting’s consequences. Compulsory voting has an unsurprising upward impact on voter participation, which lessens the impact of many socioeconomic and demographic forerunners of turnout, thereby making the composition of the voting population better reflect the distribution of eligible voters. Further, invalid balloting tends to be more common under compulsory voting. Compelled voters are also less likely to cast ballots that correspond with their preferences. Many studies indicate that mandatory voting has an educative effect and can socialize people into political engagement, with others casting strong doubt on this possibility. A small number of studies have assessed whether compulsory voting shapes attitudes, election outcomes, the behavior of political parties, policy characteristics, and income growth and inequality, with few clear patterns yet established. Compulsory voting laws have the greatest impact where sanctions for abstention are enforced and meaningful.</p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "voting"
+        ],
+        "topicTextHits": [
+          "voting",
+          "turnout"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-29180fc11858",
+    "title": "The Correlates of Support for Compulsory Voting",
+    "authors": "Shane P. Singh",
+    "year": 2021,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Beyond Turnout",
+    "doi": "10.1093/oso/9780198832928.003.0004",
+    "url": "https://doi.org/10.1093/oso/9780198832928.003.0004",
+    "verificationUrl": null,
+    "abstractSnippet": "<p>Chapter 4 empirically probes the relationship between attitudes toward democracy and support for compulsory voting. In doing so, it makes use of a range of public opinion surveys which ask questions about attitudes toward compulsory voting. Results demonstrate variation in the average level of support for compulsory voting across countries. They are also indicative of a systematic, negative effect of dissatisfaction with democracy, which is used to capture orientations toward democracy, on support for compulsory voting. This effect can be discerned even with controls for political interest, ideology, and a slate of demographic variables. This supports the uncomplicated but foundational expectation of the theory in Chapter 3: that those who are democratically disenchanted are also unsupportive of mandatory voting.</p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "voting"
+        ],
+        "topicTextHits": [
+          "voting",
+          "turnout"
+        ],
+        "methodHits": [
+          "survey",
+          "theory"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-f976843be4de",
+    "title": "Turnout and the calculus of voting",
+    "authors": "John H. Aldrich, Libby M. Jenke",
+    "year": 2017,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "The Routledge Handbook of Elections, Voting Behaviorand Public Opinion",
+    "doi": "10.4324/9781315712390-8",
+    "url": "https://doi.org/10.4324/9781315712390-8",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 3,
+      "relevanceScreen": {
+        "classification": "insufficient_metadata",
+        "reason": "Topic correspondence exists, but no method or measurement marker is visible.",
+        "topicTitleHits": [
+          "calculus",
+          "voting",
+          "turnout"
+        ],
+        "topicTextHits": [
+          "calculus",
+          "voting",
+          "turnout"
+        ],
+        "methodHits": []
+      }
+    }
+  },
+  {
+    "id": "crossref-57cba277e133",
+    "title": "Compulsory Voting and the Turnout Decision Calculus",
+    "authors": "Shane P. Singh",
+    "year": 2015,
+    "type": "journal-article",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Political Studies",
+    "doi": "10.1111/1467-9248.12117",
+    "url": "https://doi.org/10.1111/1467-9248.12117",
+    "verificationUrl": null,
+    "abstractSnippet": "<jats:p> By altering the turnout decision calculus, compulsory voting should alter the character of the voting population. Employing survey data across countries and Swiss cantons, I examine how the turnout decision calculus varies across voluntary and compulsory voting systems. Results indicate that many of the demographic, socio-economic and political factors known to correlate with turnout play a relatively weak role in motivating electoral participation where voting is mandatory. Thus, voting populations should be more reflective of the entire electorate in countries with compulsory voting. I conclude with a discussion of the potential implications of my findings. </jats:p>",
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 68,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "calculus",
+          "voting",
+          "turnout"
+        ],
+        "topicTextHits": [
+          "calculus",
+          "voting",
+          "turnout"
+        ],
+        "methodHits": [
+          "survey"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossref-212067818452",
+    "title": "A New Approach to the Calculus of Voting",
+    "authors": "Unknown",
+    "year": 2004,
+    "type": "book-chapter",
+    "evidenceClass": "discovery",
+    "domain": "voting",
+    "status": "pending_review",
+    "venue": "Voter Turnout and the Dynamics of Electoral Competition in Established Democracies since 1945",
+    "doi": "10.1017/cbo9780511616884.005",
+    "url": "https://doi.org/10.1017/cbo9780511616884.005",
+    "verificationUrl": null,
+    "abstractSnippet": null,
+    "relevance": "Search-discovered candidate; exact identity, full text, methods and simulation mapping require review.",
+    "cautions": [
+      "Crossref first-hit rank is not verification.",
+      "No coefficient or causal sign may be extracted from metadata."
+    ],
+    "tags": {
+      "pillars": [
+        "electoral_behavior",
+        "political_psychology"
+      ],
+      "metrics": [],
+      "determinants": [],
+      "voterBlocs": [],
+      "acts": [],
+      "decisions": [],
+      "downstreamEffects": [],
+      "geography": [
+        "general"
+      ],
+      "methods": []
+    },
+    "quality": {
+      "provenance": null,
+      "methodologicalQuality": null,
+      "dataQuality": null,
+      "relevance": null,
+      "independence": null,
+      "transportability": null
+    },
+    "review": {
+      "bibliographic": false,
+      "methodology": false,
+      "mapping": false,
+      "coefficientExtraction": "prohibited"
+    },
+    "discovery": {
+      "provider": "crossref",
+      "query": "calculus of voting turnout foundational",
+      "observedOn": "2026-12-12",
+      "citationsAtDiscovery": 0,
+      "relevanceScreen": {
+        "classification": "methodologically_relevant",
+        "reason": "Topic and method/measurement markers matched; this is a review candidate, not methodological approval.",
+        "topicTitleHits": [
+          "calculus",
+          "voting"
+        ],
+        "topicTextHits": [
+          "calculus",
+          "voting",
+          "turnout"
+        ],
+        "methodHits": [
+          "dynamics"
+        ]
+      }
+    }
   }
 ]

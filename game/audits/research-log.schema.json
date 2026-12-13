@@ -48,7 +48,7 @@
           "cwd": { "type": "string" },
           "exit_code": { "type": ["integer", "null"] },
           "log_path": { "type": "string" },
-          "duration_seconds": { "type": "number", "minimum": 0 }
+          "duration_seconds": { "type": ["number", "null"], "minimum": 0, "description": "Observed wall-clock seconds; null means unavailable, never a measured zero." }
         }
       }
     },

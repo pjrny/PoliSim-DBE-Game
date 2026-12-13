@@ -12,6 +12,12 @@
       "stopped": false,
       "runs": 2,
       "lastRun": "2026-12-08"
+    },
+    "voting": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-12"
     }
   },
   "runs": [
@@ -106,6 +112,42 @@
       "errors": [],
       "yieldEvaluation": "low yield: no new exact-title or methodologically relevant review candidate",
       "lowYieldRuns": 1,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-12",
+      "mode": "foundation",
+      "domain": "voting",
+      "queries": [
+        {
+          "query": "calculus of voting turnout foundational",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 5,
+          "duplicates": 0,
+          "screenedOut": 3
+        },
+        {
+          "query": "American Voter party identification turnout habit",
+          "returned": 0,
+          "new": 0,
+          "relevantNew": 0,
+          "duplicates": 0,
+          "screenedOut": 0
+        }
+      ],
+      "newRecords": 8,
+      "relevantNewRecords": 5,
+      "duplicates": 0,
+      "screenedOut": 3,
+      "errors": [
+        {
+          "query": "American Voter party identification turnout habit",
+          "error": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "yieldEvaluation": "inconclusive; low-yield state unchanged because at least one query failed",
+      "lowYieldRuns": 0,
       "domainStopped": false
     }
   ]
