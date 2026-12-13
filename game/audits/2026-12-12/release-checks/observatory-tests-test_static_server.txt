@@ -1,0 +1,1 @@
+Static server tests: 17 passed.

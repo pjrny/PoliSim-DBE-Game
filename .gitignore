@@ -208,3 +208,8 @@ __marimo__/
 
 # PoliSim local replay and release-verification scratch space
 /.work/
+/game/observatory/.work/
+
+# PoliSim observatory runtime libs (negate generic lib/ rule above)
+!game/observatory/lib/
+!game/observatory/lib/**

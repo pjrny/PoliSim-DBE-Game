@@ -1,0 +1,14 @@
+{
+  "name": "polisim-evidence-observatory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zero-build, dependency-free local preview for the PoliSim evidence layer.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node tests/test_static_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

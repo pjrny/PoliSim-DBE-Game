@@ -1,0 +1,51 @@
+=== Type-7 quantiles and deterministic bootstrap ===
+PASS: known quantiles, 40-repeat deterministic bootstrap, and weak-tail labels
+=== Scoped parameter/shock mutation restoration ===
+PASS: parameters/shocks differ, structural variants execute as draws, calibration and source hashes restore
+=== Small complete Monte Carlo run ===
+{
+  "outDir": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\.work\\observatory-diagnostic-tests-3492\\mc-a",
+  "cells": 1,
+  "executedSamplePaths": 3,
+  "internalNoOpBaselinePathsAlsoExecuted": 3,
+  "summaryRows": 24,
+  "productionSourcesUnchanged": true
+}
+{
+  "outDir": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\.work\\observatory-diagnostic-tests-3492\\mc-b",
+  "cells": 1,
+  "executedSamplePaths": 3,
+  "internalNoOpBaselinePathsAlsoExecuted": 3,
+  "summaryRows": 24,
+  "productionSourcesUnchanged": true
+}
+PASS: exactly three sampled paths plus three internal baselines; raw draws reproduce byte-for-byte
+=== Shared-calendar cadence and small perturbations ===
+{
+  "outDir": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\.work\\observatory-diagnostic-tests-3492\\cadence",
+  "executedPaths": 14,
+  "repeatPairs": 3,
+  "failedRepeats": 0,
+  "perturbations": 4,
+  "maxDebtRatioIdentityResidual": 0
+}
+PASS: 14 paths, three exact repeat pairs, four perturbations, complete artifacts
+=== Short requested horizon uses a disclosed shared endpoint ===
+{
+  "outDir": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\.work\\observatory-diagnostic-tests-3492\\cadence-short-request",
+  "executedPaths": 6,
+  "repeatPairs": 3,
+  "failedRepeats": 0,
+  "perturbations": 0,
+  "maxDebtRatioIdentityResidual": 0
+}
+PASS: quarter-year request extends explicitly to the shared one-year endpoint; six paths remain repeatable
+=== Daily orchestration executable and argument contract ===
+RUN C:\Users\oscar\AppData\Local\Programs\Kimi\Kimi.exe C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\build_research_queue.js --report-dir C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\reports\2099-01-01
+RUN C:\Users\oscar\AppData\Local\Programs\Kimi\Kimi.exe C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\run_monte_carlo.js --date 2099-01-01 --game-root C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game --out-dir C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\reports\2099-01-01 --samples 2 --seeds 1 --bootstrap 10
+RUN C:\Users\oscar\AppData\Local\Programs\Kimi\Kimi.exe C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\run_cadence.js --date 2099-01-01 --game-root C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game --out-dir C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\reports\2099-01-01 --years 0.25
+RUN python C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\scripts\build_run_status.py --date 2099-01-01
+RUN python C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\scripts\build_deck_data.py --date 2099-01-01 --accuracy-dir C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\reports\2099-01-01
+Daily evidence run complete: C:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\.work\observatory-diagnostic-tests-3492\reports\2099-01-01
+PASS: daily runner invokes three Node steps and two Python steps with executable-specific arguments
+Diagnostic regression tests complete. No empirical promotion or causal claim was made.

@@ -1303,11 +1303,36 @@ PASS: Finite MAE without finite RMSE is incomplete
 PASS: Scores with zero paired observations cannot promote
 
 === Matched replay provenance ===
-Bootstrapped read-only replay coverage input: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-A9gp1C\.work\replay-results\historical-decision-coverage.json
+Bootstrapped read-only replay coverage input: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-Qx0gTR\.work\replay-results\historical-decision-coverage.json
 PASS: Coverage input bootstraps outside the game tree when absent
-Wrote matched replay provenance: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-A9gp1C\reports\2026-12-07\replay_historical_decisions.json
-Wrote coverage input snapshot: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-A9gp1C\reports\2026-12-07\historical_decision_coverage.json
+Wrote matched replay provenance: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-Qx0gTR\reports\2026-12-07\replay_historical_decisions.json
+Wrote coverage input snapshot: C:\Users\oscar\AppData\Local\Temp\polisim-provenance-Qx0gTR\reports\2026-12-07\historical_decision_coverage.json
 PASS: Dated report contains its exact raw replay
 PASS: Dated report contains its exact coverage input snapshot
+
+=== Orchestrator — relative CLI paths ===
+PASS: CLI accepts relative game/output paths: ty unverified)
+output                       99.9999      100.0000        0.0001diagnostic only (semantic/scale comparability unverified)
+fincenter                    93.3602       93.3602        0.0000diagnostic only (semantic/scale comparability unverified)
+reserve_fx                   90.3400       90.3400        0.0000diagnostic only (semantic/scale comparability unverified)
+
+=== ASSERTIONS ===
+Passed: true
+
+Done.
+
+Wrote matched replay provenance: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\replay_historical_decisions.json
+Wrote coverage input snapshot: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\historical_decision_coverage.json
+Wrote accuracy.json: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\accuracy.json
+Running counterfactuals (maxTurns=2, decisionTurn=1)...
+Note: This is a diagnostic 12-turn window for speed. Full replay uses 68 turns (2008 Q1 through 2024 Q4).
+Wrote counterfactuals.json: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\counterfactuals.json
+Wrote counterfactuals_trajectories.json: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\counterfactuals_trajectories.json
+Wrote promotion_gate_tests.json: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\promotion_gate_tests.json
+Wrote accuracy.md: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12\accuracy.md
+Accuracy laboratory run complete. Report directory: C:\Users\oscar\AppData\Local\Temp\polisim-accuracy-cli-CLDq3a\2026-12-12
+
+PASS: Portable CLI executed and recorded absolute game root
+PASS: Portable CLI wrote its complete dated report
 
 === ALL TESTS PASSED ===

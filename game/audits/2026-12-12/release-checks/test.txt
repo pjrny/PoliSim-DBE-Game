@@ -36,7 +36,7 @@ dark tactics baseline regression: 30-turn end-state bit-for-bit identical (S=65.
 misinformation: threshold 14 · scandal T15 after 15 campaigns (legit −10, blocs −7) · spam-run leg 38.3 vs honest 36.6
 lobby offers: 13 offered over 40 turns, max 2/turn, deterministic schedule
 corruption: no decay under obligations · >5 bleeds legitimacy −0.2/turn & fincenter −0.05/turn · cools 0.1/turn clean · caps at 10
-personas: 5 presets × 12 turns legal on replay · determinism per seed ✓ · baseline driver matches (xxv-b) capture within numeric tolerance · hum welfareActs 4/dark 0 vs mach welfareActs 0/dark 8 · od hum 37271 < base 39412 < mach 40033 · worst 60t run 153ms
+personas: 5 presets × 12 turns legal on replay · determinism per seed ✓ · baseline driver matches (xxv-b) capture within numeric tolerance · hum welfareActs 4/dark 0 vs mach welfareActs 0/dark 8 · od hum 37271 < base 39412 < mach 40033 · worst 60t run 152ms
 nightly: 2-seed batch → report.html + report-committed.html (30KB) + summary.md + traces.json + 30 ledger entries · traces.json sha256 9981269a63ae reproducible ✓
 vNext determinism: same-seed games produce identical state/opposition/SCOTUS ✓
 vNext campaign state: schema v2, boundaries=3, transition OK ✓

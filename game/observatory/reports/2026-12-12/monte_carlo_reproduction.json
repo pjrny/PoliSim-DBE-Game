@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "status": "passed",
+  "rawSampleLedger": {
+    "baseline": "reports/2026-12-12/monte_carlo_samples.json",
+    "reproduction": ".work/monte-carlo-reproduction/monte_carlo_samples.json",
+    "byteIdentical": true,
+    "fieldsExcluded": [],
+    "sampleCount": 1200,
+    "baselineSha256": "e67657e483056d0ef954cda80c109aa968933429a6233cd65dbfa515ed02e927",
+    "reproductionSha256": "e67657e483056d0ef954cda80c109aa968933429a6233cd65dbfa515ed02e927"
+  },
+  "summaryReport": {
+    "deterministicFieldsMatch": true,
+    "timestampsExcluded": [
+      "generatedAt",
+      "startedAt",
+      "completedAt"
+    ],
+    "summaryRows": 216,
+    "baselineDeterministicSha256": "fe6d9dc1a43cd4282b24f71d184c44a067284857b4d37fea956245081c834172",
+    "reproductionDeterministicSha256": "fe6d9dc1a43cd4282b24f71d184c44a067284857b4d37fea956245081c834172"
+  },
+  "nominalNightlyAlignment": {
+    "nightly": "../reports/2026-12-12/traces.json",
+    "alignmentRule": "Replay each nominal sample-zero persona/seed at the exact dated-nightly turn count. The full Monte Carlo GFC horizon is 68 turns; the dated nightly GFC horizon is 60.",
+    "nominalPathsExecuted": 150,
+    "decisionTraceMatches": 150,
+    "scalarStateMatches": 150,
+    "sTrajectoryMatches": 150,
+    "mismatches": []
+  },
+  "productionSourcesUnchanged": true,
+  "productionHashes": {
+    "js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+    "js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b"
+  },
+  "interpretation": "Byte reproduction establishes deterministic implementation behavior only. It is not empirical accuracy, a holdout result, or evidence for promoting mechanics."
+}
