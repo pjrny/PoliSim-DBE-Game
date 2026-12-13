@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12",
+  "contract": "Newsworthiness is not statistical significance. These are officially sourced candidate events for semantic mapping and later bounded tests. No coefficient or causal effect is assigned by this register.",
+  "entries": [
+    {
+      "id": "economic-stimulus-act-2008", "date": "2008-02-13", "title": "Economic Stimulus Act of 2008 signed", "category": "legislation",
+      "scenarios": ["gfc2008"], "candidateMechanisms": ["one-time household rebates", "tax-transfer timing", "consumption demand"],
+      "existingCoverage": "Unrepresented: structural welfare and tax instruments do not reconstruct a one-time rebate.", "coverageId": "Economic Stimulus Act of 2008",
+      "sources": [{"label": "Congress.gov — H.R. 5140 / Public Law 110-185", "url": "https://www.congress.gov/bill/110th-congress/house-bill/5140"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "budget-control-act-2011", "date": "2011-08-02", "title": "Budget Control Act of 2011 signed", "category": "legislation",
+      "scenarios": ["gfc2008"], "candidateMechanisms": ["debt-ceiling institution", "spending caps", "sequester trigger", "defense/domestic allocation"],
+      "existingCoverage": "Unrepresented: individual budget changes are not a statutory cap-and-sequester mechanism.", "coverageId": "Budget Control Act / Debt ceiling crisis",
+      "sources": [{"label": "Congress.gov — Public Law 112-25 official statute PDF", "url": "https://www.congress.gov/112/statute/STATUTE-125/STATUTE-125-Pg240.pdf"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "hurricane-sandy-2012", "date": "2012-10-30", "title": "Hurricane Sandy major-disaster declaration", "category": "natural_disaster",
+      "scenarios": ["gfc2008"], "candidateMechanisms": ["regional infrastructure damage", "emergency outlays", "displacement", "reconstruction demand"],
+      "existingCoverage": "No validated disaster-specific macro mapping identified; candidate only.", "coverageId": null,
+      "sources": [{"label": "FEMA — FEMA-4085-DR initial Federal Register notice", "url": "https://www.fema.gov/disaster-federal-register-notice/initial-federal-notice-8"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "hurricane-harvey-2017", "date": "2017-08-25", "title": "Hurricane Harvey major-disaster declaration", "category": "natural_disaster",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["energy-sector disruption", "regional displacement", "emergency outlays", "reconstruction demand"],
+      "existingCoverage": "No validated disaster-specific macro mapping identified; candidate only.", "coverageId": null,
+      "sources": [{"label": "FEMA — DR-4332 Texas Hurricane Harvey", "url": "https://www.fema.gov/th/disaster/4332"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "hurricane-maria-2017", "date": "2017-09-20", "title": "Hurricane Maria and the 2017 hurricane season", "category": "natural_disaster",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["territorial infrastructure loss", "migration", "health-system disruption", "emergency response"],
+      "existingCoverage": "No validated territory-to-national account or migration mapping identified; candidate only.", "coverageId": null,
+      "sources": [{"label": "FEMA — 2017 Hurricane Season After-Action Report", "url": "https://www.fema.gov/sites/default/files/2020-08/fema_hurricane-season-after-action-report_2017.pdf?_sp=1ff42e33-eed8-488b-a043-cf9e7073279f"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "camp-fire-2018", "date": null, "dateNote": "The linked notice confirms DR-4407-CA and the 2018 Camp Fire; an exact declaration date is not asserted here pending a direct declaration source.", "title": "2018 Camp Fire / DR-4407-CA", "category": "natural_disaster",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["wildfire property loss", "displacement", "utility and insurance stress", "emergency response"],
+      "existingCoverage": "No validated disaster-specific macro mapping identified; candidate only.", "coverageId": null,
+      "sources": [{"label": "FEMA — DR-4407-CA public notice", "url": "https://www.fema.gov/disaster-federal-register-notice/dr-4407-ca-public-notice-008"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "texas-winter-storm-2021", "date": "2021-02-19", "title": "Texas severe winter-storm major-disaster declaration", "category": "natural_disaster",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["electric-grid failure", "energy supply", "regional output interruption", "emergency outlays"],
+      "existingCoverage": "No validated grid-failure-to-national account mapping identified; candidate only.", "coverageId": null,
+      "sources": [{"label": "FEMA — DR-4586-TX amendment referencing the underlying declaration", "url": "https://www.fema.gov/disaster-federal-register-notice/dr-4586-tx-amendment-001"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "ukraine-un-resolution-2022", "date": "2022-03-02", "title": "UN General Assembly adopts ES-11/1 on Ukraine", "category": "geopolitical",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["geopolitical risk", "energy and food prices", "trade disruption", "defense and humanitarian outlays"],
+      "existingCoverage": "The resolution is an official event marker, not a complete war-shock measure or causal coefficient.", "coverageId": null,
+      "sources": [{"label": "UN Digital Library — A/RES/ES-11/1", "url": "https://digitallibrary.un.org/record/3965290"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "chips-act-2022", "date": "2022-08-09", "title": "CHIPS and Science Act signed", "category": "legislation",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["semiconductor investment", "research capacity", "industrial supply", "innovation determinant"],
+      "existingCoverage": "Composite legislation cannot be equated to a single infrastructure slider or innovation shift without allocation and timing review.", "coverageId": null,
+      "sources": [{"label": "Congress.gov — H.R. 4346 / Public Law 117-167", "url": "https://www.congress.gov/bill/117th-congress/house-bill/4346"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    },
+    {
+      "id": "inflation-reduction-act-2022", "date": "2022-08-16", "title": "Inflation Reduction Act signed", "category": "legislation",
+      "scenarios": ["realign2016"], "candidateMechanisms": ["energy investment", "healthcare provisions", "tax implementation", "multi-year outlay timing"],
+      "existingCoverage": "Composite legislation requires component-level mapping; no direct macro effect is asserted.", "coverageId": null,
+      "sources": [{"label": "Congress.gov — H.R. 5376 / Public Law 117-169", "url": "https://www.congress.gov/bill/117th-congress/house-bill/5376"}],
+      "status": "pending_review", "execution": "not_executed", "testing": "not_tested", "promotionStatus": "not_promoted"
+    }
+  ]
+}

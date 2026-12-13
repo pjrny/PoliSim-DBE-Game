@@ -757,6 +757,30 @@ section('Matched replay provenance');
 })();
 
 // ================================================================
+// 17) CLI portability from the observatory directory
+// ================================================================
+section('Orchestrator — relative CLI paths');
+(function() {
+  var childProcess = require('child_process');
+  var cwd = path.resolve(__dirname, '..');
+  var temp = fs.mkdtempSync(path.join(os.tmpdir(), 'polisim-accuracy-cli-'));
+  try {
+    var result = childProcess.spawnSync(process.execPath, [
+      'run_accuracy.js', '--date', '2026-12-12', '--game-root', '..',
+      '--out-dir', path.relative(cwd, temp), '--cf-max-turns', '2', '--cf-decision-turn', '1'
+    ], { cwd: cwd, encoding: 'utf8', timeout: 120000 });
+    ok(result.status === 0, 'CLI accepts relative game/output paths: ' + (result.stderr || result.stdout).slice(-1600));
+    var report = path.join(temp, '2026-12-12');
+    var cf = JSON.parse(fs.readFileSync(path.join(report, 'counterfactuals.json'), 'utf8'));
+    ok(cf.meta.branchCount > 0 && path.isAbsolute(cf.meta.gameRoot), 'Portable CLI executed and recorded absolute game root');
+    ok(fs.existsSync(path.join(report, 'accuracy.json')) && fs.existsSync(path.join(report, 'accuracy.md')),
+      'Portable CLI wrote its complete dated report');
+  } finally {
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
+})();
+
+// ================================================================
 // Summary
 // ================================================================
 console.log('\n=== ALL TESTS PASSED ===');

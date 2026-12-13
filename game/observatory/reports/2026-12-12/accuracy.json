@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "replay_historical_decisions.json",
-    "generatedDate": "2026-12-13T04:55:08.012Z",
+    "generatedDate": "2026-12-13T05:31:06.822Z",
     "cadence": "quarterly",
     "calibrationDisclosure": "Annual observations through 2024 were inspected during discovery; corrected GFC growth, early cyclical receipts, social equations and the replay-only overdose driver are calibration targets or fitted reduced-form components, so there is no pristine holdout through 2024 and internal determinism is not empirical accuracy.",
     "normalizationNote": "Per-metric per-era scores; never aggregated across incompatible units. comparable=false metrics are diagnostic-only and excluded from promotion judgment. Social metrics referenceClass=authored_bundled_reference (not independent ground truth).",

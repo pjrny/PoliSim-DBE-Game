@@ -22,6 +22,8 @@
         <a href="#catalog" data-nav="catalog">Catalog <span id="nav-catalog-count">00</span></a>
         <a href="#accuracy" data-nav="accuracy">Accuracy</a>
         <a href="#decisions" data-nav="decisions">Decision lab</a>
+        <a href="#reports" data-nav="reports">Reports</a>
+        <a href="#events" data-nav="events">External events</a>
         <a href="#program" data-nav="program">Research program</a>
       </nav>
       <div class="run-stamp"><span>LOCAL EVIDENCE NODE</span><strong id="generated-on">—</strong></div>
@@ -29,7 +31,7 @@
       <button class="mobile-menu" id="mobile-menu" type="button" aria-expanded="false" aria-controls="primary-nav-mobile">Menu</button>
     </div>
     <nav class="mobile-nav" id="primary-nav-mobile" aria-label="Mobile observatory views" hidden>
-      <a href="#catalog" data-nav="catalog">Catalog</a><a href="#accuracy" data-nav="accuracy">Accuracy</a><a href="#decisions" data-nav="decisions">Decision lab</a><a href="#program" data-nav="program">Research program</a>
+      <a href="#catalog" data-nav="catalog">Catalog</a><a href="#accuracy" data-nav="accuracy">Accuracy</a><a href="#decisions" data-nav="decisions">Decision lab</a><a href="#reports" data-nav="reports">Reports</a><a href="#events" data-nav="events">External events</a><a href="#program" data-nav="program">Research program</a>
     </nav>
     <div class="filter-shelf" id="filter-shelf">
       <div class="search-wrap">
@@ -90,6 +92,39 @@
       <article class="panel coverage-panel"><div class="panel-heading"><div><p class="kicker">HISTORICAL-DECISION COVERAGE</p><h2>What the simulation can actually represent</h2></div><div class="branch-controls"><label for="coverage-filter">Classification</label><select id="coverage-filter"><option value="all">All classifications</option><option value="direct">Direct</option><option value="partial">Partial</option><option value="unrepresented">Unrepresented</option><option value="exogenous-only">Exogenous only</option></select></div></div><p class="panel-note">Reviewed historical decisions are not converted into executable actions unless the mapping is defensible. Excluded proxies and their rationale remain visible.</p><div id="coverage-list" class="coverage-list"></div></article>
     </section>
 
+    <section class="view" id="view-reports" data-view="reports" aria-labelledby="reports-title" hidden>
+      <div class="section-intro"><div><p class="kicker">RUN LEDGER / DAILY + WEEKLY</p><h1 id="reports-title">Diagnostics with their limits attached.</h1></div><p>Executed counts, native-unit gaps, scenario projections, small perturbations and downloadable source ledgers—without a composite accuracy score.</p></div>
+      <aside class="disclosure-band"><strong>Target not met</strong><p>The requested 1–2% error is a long-term objective, not an achieved result. Monte Carlo intervals are model-based scenario quantiles, not empirical confidence intervals or posterior probabilities.</p></aside>
+      <div id="report-metrics" class="metric-strip"></div>
+      <div class="report-link-row"><a class="detail-link" href="https://github.com/pjrny/PoliSim-DBE-Game/tree/release/v0.8.3-audit/game/research/papers/2026-12-08" target="_blank" rel="noopener noreferrer">December 8 paper and figures ↗</a><span id="report-run-status" class="status-badge status-pending">Loading run status</span></div>
+      <div class="report-two-column">
+        <article class="panel"><div class="panel-heading"><div><p class="kicker">DAILY EVIDENCE</p><h2 id="daily-status-title">Dated run status</h2></div></div><div id="daily-status-detail"></div></article>
+        <article class="panel"><div class="panel-heading"><div><p class="kicker">WEEKLY BALANCE</p><h2>Incomplete inputs stay blocked</h2></div></div><div id="weekly-balance-detail"></div></article>
+      </div>
+      <article class="panel"><div class="panel-heading"><div><p class="kicker">NATIVE-UNIT DRIFT / 2017–2024 CONTROL</p><h2>Recent gaps, without cross-unit ranking</h2></div><span class="microcopy">Metric order only · N=8 where reported</span></div><div class="table-scroll"><table class="data-table" id="native-gap-table"><thead><tr><th>Metric</th><th>N</th><th>MAE</th><th>RMSE</th><th>Unit</th></tr></thead><tbody></tbody></table></div><p class="panel-note">Campaign, party and voter drift: <strong>not measured / mapping unavailable</strong>. No validated like-for-like observed outcome mapping exists.</p></article>
+
+      <article class="panel monte-carlo-panel"><div class="panel-heading"><div><p class="kicker">MONTE CARLO / AUTHORED SCENARIO PRIORS</p><h2>Decision, parameter, shock and structural variation</h2></div><span class="status-badge status-pending">CONDITIONAL SCENARIO QUANTILES</span></div>
+        <div class="report-controls" aria-label="Monte Carlo selectors"><div><label for="mc-scenario">Scenario</label><select id="mc-scenario"></select></div><div><label for="mc-group">Grouping</label><select id="mc-group"><option value="scenario">All personas</option><option value="scenario_persona">One persona</option></select></div><div><label for="mc-persona">Persona</label><select id="mc-persona"></select></div><div><label for="mc-metric">Metric</label><select id="mc-metric"></select></div></div>
+        <h3 id="mc-selection-title" class="report-subhead">Select a summary</h3><p id="mc-selection-note" class="panel-note"></p><div class="table-scroll"><table class="data-table" id="mc-quantile-table"><thead><tr><th>Measure</th><th>N</th><th>P50</th><th>P90</th><th>P99</th><th>P50 bootstrap SE</th><th>P90 bootstrap SE</th><th>P99 bootstrap SE</th></tr></thead><tbody></tbody></table></div><div id="mc-exceedance" class="share-strip"></div><p id="mc-tail-warning" class="warning-note" role="note"></p>
+        <details class="archive-detail"><summary>Inspect authored uncertainty priors</summary><div id="mc-priors"></div></details>
+      </article>
+
+      <article class="panel"><div class="panel-heading"><div><p class="kicker">RESEARCH QUEUE / ALL PENDING</p><h2>Largest within-metric relative-error gaps</h2></div><span class="microcopy">Research heuristic · not promotion priority</span></div><div class="table-scroll"><table class="data-table" id="research-rank-table"><thead><tr><th>Rank</th><th>Metric</th><th>Mean within-metric relative error</th><th>Eras / observations</th><th>Review</th></tr></thead><tbody></tbody></table></div><div id="research-request-list" class="archive-list"></div></article>
+
+      <article class="panel"><div class="panel-heading"><div><p class="kicker">CADENCE + SMALL PERTURBATIONS</p><h2>Exploratory within-engine associations</h2></div><span class="status-badge status-pending">NOT CAUSAL REGRESSION</span></div><p class="panel-note">Comparisons pair the latest snapshot at each unique actual calendar endpoint. Sparse shared-date coverage is shown; no missing dates are invented.</p><div class="table-scroll"><table class="data-table" id="cadence-table"><thead><tr><th>Scenario / cadence</th><th>Shared dates</th><th>Opening duplicates removed</th><th>Δ real GDP at endpoint</th><th>Δ debt/GDP</th><th>Coverage</th></tr></thead><tbody></tbody></table></div><div class="table-scroll"><table class="data-table" id="perturbation-table"><thead><tr><th>Treatment</th><th>Realized denominator</th><th>Δ real GDP</th><th>Δ debt/GDP</th><th>Interpretation</th></tr></thead><tbody></tbody></table></div><details class="archive-detail"><summary>Repeatability hashes and debt-ratio identity</summary><div id="cadence-repeat-list"></div></details></article>
+
+      <article class="panel"><div class="panel-heading"><div><p class="kicker">FORMAL MODULES 1–5</p><h2>Small specifications, separately checked</h2></div><span id="formal-status" class="status-badge status-pending">CHECKING EVIDENCE</span></div><div id="formal-module-list"></div><p class="panel-note">Lean theorems do not prove imperative JavaScript equivalence, empirical calibration, causal policy effects or forecast accuracy.</p></article>
+      <article class="panel"><div class="panel-heading"><div><p class="kicker">VERIFIED DOWNLOADS</p><h2>Dated evidence ledger</h2></div><span class="microcopy">Actual files · hashes where non-self-referential</span></div><div id="report-downloads" class="download-ledger"></div></article>
+    </section>
+
+    <section class="view" id="view-events" data-view="events" aria-labelledby="events-title" hidden>
+      <div class="section-intro"><div><p class="kicker">EXTERNAL EVENTS / CANDIDATE REGISTER</p><h1 id="events-title">Track the event. Review the mapping.</h1></div><p>Officially sourced legislation, disasters and geopolitical markers remain candidates until their mechanisms, timing and units are reviewed.</p></div>
+      <aside class="disclosure-band green"><strong>No newsworthiness coefficients</strong><p>Every listed event is pending review, not executed, not tested and not promoted. An official event source does not establish a macroeconomic effect.</p></aside>
+      <div id="event-metrics" class="metric-strip"></div>
+      <div class="event-controls"><div><label for="event-category">Category</label><select id="event-category"><option value="all">All categories</option></select></div><div><label for="event-status">Review status</label><select id="event-status"><option value="all">All statuses</option><option value="pending_review">Pending review</option></select></div><p id="event-result-count" aria-live="polite"></p></div>
+      <div id="external-event-list" class="external-event-list"></div><div class="empty-state" id="event-empty" hidden><h2>No event matches these filters.</h2><button class="primary-button" id="event-reset" type="button">Clear filters</button></div>
+    </section>
+
     <section class="view" id="view-program" data-view="program" aria-labelledby="program-title" hidden>
       <div class="section-intro"><div><p class="kicker">RESEARCH PROGRAM / FOUNDATION FIRST</p><h1 id="program-title">A narrowing search, not an endless crawl.</h1></div><p>The opening cycle builds the mechanisms and measurement base. Later searches target uncovered decisions, multi-era errors and contradictions.</p></div>
       <article class="program-contract"><p>RESEARCH MAY PROPOSE CHANGES.</p><h2>Only reproducible multi-era benchmarks may promote them.</h2><div><span>No automatic equation edits</span><span>No citation-count ranking</span><span>No GitHub-star quality points</span><span>No abstract-only coefficients</span></div></article>
@@ -110,6 +145,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <script src="data/observatory_data.js"></script>
   <script src="app.js"></script>
+  <script src="reports.js"></script>
+  <script src="events.js"></script>
   <script>
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {
       navigator.serviceWorker.register('sw.js').catch(function(){});

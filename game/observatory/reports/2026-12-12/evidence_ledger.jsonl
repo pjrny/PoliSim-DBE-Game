@@ -1,0 +1,2 @@
+{"type":"daily_evidence","date":"2026-12-12","status":"diagnostics_complete_empirical_and_weekly_gates_blocked","runCounts":{"nightly":150,"monteCarloSamples":1200,"cadencePaths":26},"productionChanges":0}
+{"type":"weekly_balance","weekId":"2026-W50","status":"blocked_incomplete_daily_inputs","availableDailyRuns":1,"missingDailyRuns":6}

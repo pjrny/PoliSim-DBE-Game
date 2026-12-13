@@ -1,0 +1,41 @@
+PASS Reports renders eight native-unit gap rows
+PASS Monte Carlo renders value and absolute-error quantiles
+PASS Monte Carlo renders four exceedance shares
+PASS Persona selector is disabled for all-persona grouping
+PASS Bootstrap replicate count is visible
+PASS All Monte Carlo selectors bind to the chosen summary
+PASS Persona summary uses 80 error-bearing references
+PASS Eight within-metric research ranks render
+PASS Six cadence comparisons render
+PASS Four small perturbations render
+PASS Weekly sparse shared-date coverage is explicit
+PASS Formal modules 1–5 render
+PASS Twenty formal declarations are linked
+PASS Verified download rows render
+PASS Blocked weekly status and next eligible review render
+PASS Ten external-event candidates render
+PASS Event details expand
+PASS Event execution, testing and promotion limits are visible
+PASS Event details expose official HTTPS sources
+PASS Event category filter is data-driven
+PASS Pending-review filter retains all ten unpromoted events
+PASS Catalog evidence dialog opens
+PASS Catalog evidence dialog closes with Escape
+PASS file:// never registers or requires a service worker
+PASS Desktop file view has no page-level horizontal overflow
+PASS Browser download bytes equal the selected real artifact
+PASS Preview missing-file request returns 404
+PASS Service worker restores Reports and its payload offline
+PASS External Events works offline
+PASS Catalog filter controls stay hidden on mobile Reports
+PASS Mobile report selectors meet the 44px target
+PASS Mobile Reports has no page-level horizontal overflow
+PASS Mobile menu closes after navigation
+PASS Mobile Catalog starts with its filter shelf collapsed
+PASS Mobile Catalog filter shelf opens
+PASS Leaving Catalog closes and hides filters
+PASS Desktop Catalog restores filters without stale mobile state
+PASS Unknown hashes fall back to Catalog
+PASS No browser page or console errors: 
+PASS Temporary browser-test server stopped
+Observatory browser tests: 40 passed.

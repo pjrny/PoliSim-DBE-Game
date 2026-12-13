@@ -1,11 +1,13 @@
 /* PoliSim Evidence Observatory Service Worker */
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 const STATIC_CACHE = 'polisim-obs-static-' + CACHE_VERSION;
 const NAVIGATION_FALLBACK = './index.html';
 
 const STATIC_ASSETS = [
   './styles.css',
   './app.js',
+  './reports.js',
+  './events.js',
   './data/observatory_data.js',
   './manifest.webmanifest',
   './icon.svg',

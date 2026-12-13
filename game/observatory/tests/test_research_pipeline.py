@@ -4,6 +4,7 @@ import datetime as dt
 import hashlib
 import importlib.util
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -199,6 +200,79 @@ class BuildDataTests(unittest.TestCase):
             self.assertEqual(self.module.resolve_run_inputs(dated), (replay, coverage))
             replay.unlink()
             self.assertEqual(self.module.resolve_run_inputs(dated), (None, coverage))
+
+    def test_monte_carlo_and_cadence_compaction_exclude_raw_paths(self):
+        mc = self.module.compact_monte_carlo({
+            "summaries": [{"metric": "gdp_level"}], "samples": [{"trace": [1, 2]}],
+            "sourceIntegrity": {"gameRoot": "private/path", "productionSourcesUnchanged": True}
+        })
+        self.assertNotIn("samples", mc)
+        self.assertNotIn("gameRoot", mc["sourceIntegrity"])
+        cadence = self.module.compact_cadence({
+            "comparisons": [{"pairedTrajectories": [{"secret": 1}], "sharedCalendarEndpoints": 1}],
+            "perturbations": [{"result": {"pairedTrajectories": [{"secret": 2}], "metrics": {}}}]
+        })
+        self.assertNotIn("pairedTrajectories", cadence["comparisons"][0])
+        self.assertNotIn("pairedTrajectories", cadence["perturbations"][0]["result"])
+
+    def load_real_payload(self):
+        text = (ROOT / "data/observatory_data.js").read_text(encoding="utf-8")
+        match = re.fullmatch(r"/\* Generated file: no network access required\. \*/\nwindow\.OBSERVATORY_DATA=(.*);\n", text, re.DOTALL)
+        self.assertIsNotNone(match)
+        return json.loads(match.group(1))
+
+    def test_selected_report_is_bound_to_every_new_view(self):
+        payload = self.load_real_payload()
+        self.assertEqual(payload["generatedOn"], "2026-12-12")
+        self.assertEqual(payload["sourceIntegrity"]["accuracyDirectory"], "reports/2026-12-12")
+        self.assertEqual(payload["dailyStatus"]["date"], "2026-12-12")
+        self.assertEqual(payload["monteCarlo"]["date"], "2026-12-12")
+        self.assertEqual(payload["cadencePerturbations"]["date"], "2026-12-12")
+        self.assertEqual(len(payload["monteCarlo"]["summaries"]), 216)
+        self.assertEqual(len(payload["cadencePerturbations"]["perturbations"]), 4)
+        self.assertEqual(len(payload["externalEvents"]["entries"]), 10)
+        self.assertEqual(len(payload["formalVerification"]["declarations"]), 20)
+        serialized = json.dumps(payload)
+        self.assertNotIn('"pairedTrajectories"', serialized)
+        self.assertNotIn('"samples"', serialized)
+
+    def test_every_download_exists_with_correct_metadata(self):
+        payload = self.load_real_payload()
+        downloads = payload["reportDownloads"]
+        self.assertGreaterEqual(len(downloads), 29)
+        for row in downloads:
+            self.assertRegex(row["url"], r"^reports/2026-12-12/[A-Za-z0-9._-]+$")
+            path = ROOT / row["url"]
+            self.assertTrue(path.is_file(), row["url"])
+            if row["bytes"] is not None:
+                self.assertEqual(row["bytes"], path.stat().st_size, row["url"])
+            if row["sha256"] is not None:
+                self.assertEqual(row["sha256"], hashlib.sha256(path.read_bytes()).hexdigest(), row["url"])
+            self.assertTrue(row["verifiedOnDisk"])
+        self_row = next(row for row in downloads if row["url"].endswith("daily_status.json"))
+        self.assertIsNone(self_row["bytes"])
+        self.assertIsNone(self_row["sha256"])
+        self.assertTrue(self_row["selfHashOmitted"])
+        index_row = next(row for row in downloads if row["url"].endswith("ledger-index.csv"))
+        self.assertIsNotNone(index_row["sha256"])
+        self.assertFalse(index_row["selfHashOmitted"])
+
+    def test_file_safe_assets_and_event_states(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for relative in re.findall(r'<script\s+src="([^"]+)"', html):
+            self.assertFalse(re.match(r"^[a-z]+:", relative), relative)
+            self.assertTrue((ROOT / relative).is_file(), relative)
+        self.assertIn("location.protocol !== 'file:'", html)
+        for name in ["app.js", "reports.js", "events.js"]:
+            source = (ROOT / name).read_text(encoding="utf-8")
+            self.assertNotRegex(source, r"\bfetch\s*\(")
+        for event in self.load_real_payload()["externalEvents"]["entries"]:
+            self.assertEqual(event["status"], "pending_review")
+            self.assertEqual(event["execution"], "not_executed")
+            self.assertEqual(event["testing"], "not_tested")
+            self.assertEqual(event["promotionStatus"], "not_promoted")
+            for source in event["sources"]:
+                self.assertTrue(source["url"].startswith("https://"))
 
 
 if __name__ == "__main__":

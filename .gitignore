@@ -208,3 +208,4 @@ __marimo__/
 
 # PoliSim local replay and release-verification scratch space
 /.work/
+/game/observatory/.work/
