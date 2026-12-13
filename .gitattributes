@@ -11,3 +11,8 @@
 # Markdown hard line breaks and immutable console logs intentionally retain EOL spaces.
 *.md whitespace=-blank-at-eol
 game/audits/**/*.txt whitespace=-blank-at-eol
+
+# Protected production files: pin LF so sha256 gates are stable across checkouts
+game/js/engine.js text eol=lf
+game/js/data.js text eol=lf
+game/index.html text eol=lf
