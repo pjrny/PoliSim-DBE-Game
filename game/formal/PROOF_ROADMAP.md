@@ -72,3 +72,17 @@ For each empirical coefficient or policy rule, maintain a separate claim package
 ## 7. Paper integration
 
 The first verification gate has now passed. The archived v0.8.2 manuscript remains unchanged as a historical methods-review draft and must not be retroactively described as formally verified. Current compiler evidence belongs to the v0.8.3 release ledger; a future manuscript revision may cite it with the exact source hashes and scope limits.
+
+## 8. External statutory and tax modules — research gated
+
+The existing real-number core remains unchanged. External legal/tax repositories are reviewed separately in `EXTERNAL_LEGAL_SOURCES.md`, including exact commits, source hashes, licensing constraints, local replay results, and rejected uses. They do not become production evidence merely because they compile.
+
+Proceed in small, independently gated modules:
+
+1. **L0 — Source and claim register:** pin the source commit, toolchain, dependencies, source snapshots, and hashes; document reuse permission and the official USC/eCFR text, edition, effective date, taxable year, applicability, exceptions, units, and rounding. Keep legal/formal, runtime-conformance, and empirical-calibration claims separate.
+2. **L1 — Year-scoped §11(b) arithmetic fixture:** independently author a minimal specification from primary statutory text, with cross-language JavaScript fixtures for rate scale, cents versus `$bn`, remainder/rounding behavior, year boundaries, and negative controls. PlatonicSocrates is a research oracle only until its licensing is clarified; do not copy its code into production by default.
+3. **L2 — Explicit applicability layer:** if justified, formalize the selected applicability and exception assumptions separately from rate arithmetic. Do not silently expand a theorem about §11(b) multiplication into a theorem about taxable income, total corporate liability, net federal revenue, or macroeconomic behavior.
+4. **L3 — Selected legal-structure/citation checks:** add only citations used by modeled rules, with official-text concordance and negative controls. A later Lexifina spike must use an isolated Lean 4.35 project, named modules, and exact-declaration axiom audits; it must not trigger a full corpus build or an upgrade of the game's core. Kavanagh's reviewed commit is excluded for the reasons recorded in the assessment.
+5. **L4 — Promotion gate:** require independent legal/formal, runtime-conformance, and empirical-calibration verdicts plus human review. VAT remains an authored counterfactual scenario unless separate primary legal evidence establishes the modeled authority.
+
+Weekly execution is conditional on a candidate touching a legal or tax rule. The required commands, trust scans, fixtures, and archival contract are in `game/operations/WEEKLY_BALANCE_PROMPT.md`.
