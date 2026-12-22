@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "mode": "foundation",
+  "domain": "money_inflation",
+  "queries": [
+    {
+      "query": "monetary fiscal arithmetic price level foundational",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 5,
+      "duplicates": 0,
+      "screenedOut": 3
+    },
+    {
+      "query": "inflation expectations monetary transmission research",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 4,
+      "duplicates": 0,
+      "screenedOut": 4
+    }
+  ],
+  "newRecords": 16,
+  "relevantNewRecords": 9,
+  "duplicates": 0,
+  "screenedOut": 7,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

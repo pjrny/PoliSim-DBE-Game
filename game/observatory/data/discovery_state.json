@@ -18,6 +18,60 @@
       "stopped": false,
       "runs": 1,
       "lastRun": "2026-12-12"
+    },
+    "political_psychology": {
+      "lowYieldRuns": 1,
+      "stopped": false,
+      "runs": 2,
+      "lastRun": "2026-12-13"
+    },
+    "judgment": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-14"
+    },
+    "taxation": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-09"
+    },
+    "money_inflation": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-10"
+    },
+    "labor": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-11"
+    },
+    "law_institutions": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-15"
+    },
+    "housing_welfare": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-16"
+    },
+    "health_drugs": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-17"
+    },
+    "international": {
+      "lowYieldRuns": 0,
+      "stopped": false,
+      "runs": 1,
+      "lastRun": "2026-12-18"
     }
   },
   "runs": [
@@ -147,6 +201,316 @@
         }
       ],
       "yieldEvaluation": "inconclusive; low-yield state unchanged because at least one query failed",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "foundation",
+      "domain": "political_psychology",
+      "queries": [
+        {
+          "query": "political identity motivated reasoning voter behavior research",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 3,
+          "duplicates": 0,
+          "screenedOut": 5
+        },
+        {
+          "query": "social identity partisanship polarization foundational",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 5,
+          "duplicates": 0,
+          "screenedOut": 3
+        }
+      ],
+      "newRecords": 16,
+      "relevantNewRecords": 8,
+      "duplicates": 0,
+      "screenedOut": 8,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-14",
+      "mode": "foundation",
+      "domain": "judgment",
+      "queries": [
+        {
+          "query": "heuristics biases 1974 Science original",
+          "returned": 8,
+          "new": 7,
+          "relevantNew": 0,
+          "duplicates": 1,
+          "screenedOut": 7
+        },
+        {
+          "query": "prospect theory bounded rationality original",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 7,
+          "duplicates": 0,
+          "screenedOut": 1
+        }
+      ],
+      "newRecords": 15,
+      "relevantNewRecords": 7,
+      "duplicates": 1,
+      "screenedOut": 8,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-09",
+      "mode": "foundation",
+      "domain": "taxation",
+      "queries": [
+        {
+          "query": "optimal taxation Ramsey Mirrlees original",
+          "returned": 8,
+          "new": 7,
+          "relevantNew": 6,
+          "duplicates": 1,
+          "screenedOut": 1
+        },
+        {
+          "query": "tax incidence Harberger Fullerton Metcalf",
+          "returned": 8,
+          "new": 5,
+          "relevantNew": 4,
+          "duplicates": 3,
+          "screenedOut": 1
+        }
+      ],
+      "newRecords": 12,
+      "relevantNewRecords": 10,
+      "duplicates": 4,
+      "screenedOut": 2,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-10",
+      "mode": "foundation",
+      "domain": "money_inflation",
+      "queries": [
+        {
+          "query": "monetary fiscal arithmetic price level foundational",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 5,
+          "duplicates": 0,
+          "screenedOut": 3
+        },
+        {
+          "query": "inflation expectations monetary transmission research",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 4,
+          "duplicates": 0,
+          "screenedOut": 4
+        }
+      ],
+      "newRecords": 16,
+      "relevantNewRecords": 9,
+      "duplicates": 0,
+      "screenedOut": 7,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "foundation",
+      "domain": "labor",
+      "queries": [
+        {
+          "query": "Okun potential GNP original",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 0,
+          "duplicates": 0,
+          "screenedOut": 8
+        },
+        {
+          "query": "labor supply taxes elasticity survey identification",
+          "returned": 8,
+          "new": 7,
+          "relevantNew": 3,
+          "duplicates": 1,
+          "screenedOut": 4
+        }
+      ],
+      "newRecords": 15,
+      "relevantNewRecords": 3,
+      "duplicates": 1,
+      "screenedOut": 12,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "foundation",
+      "domain": "political_psychology",
+      "queries": [
+        {
+          "query": "political identity motivated reasoning voter behavior research",
+          "returned": 8,
+          "new": 0,
+          "relevantNew": 0,
+          "duplicates": 8,
+          "screenedOut": 0
+        },
+        {
+          "query": "social identity partisanship polarization foundational",
+          "returned": 8,
+          "new": 0,
+          "relevantNew": 0,
+          "duplicates": 8,
+          "screenedOut": 0
+        }
+      ],
+      "newRecords": 0,
+      "relevantNewRecords": 0,
+      "duplicates": 16,
+      "screenedOut": 0,
+      "errors": [],
+      "yieldEvaluation": "low yield: no new exact-title or methodologically relevant review candidate",
+      "lowYieldRuns": 1,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-15",
+      "mode": "foundation",
+      "domain": "law_institutions",
+      "queries": [
+        {
+          "query": "Coase problem social cost original",
+          "returned": 8,
+          "new": 7,
+          "relevantNew": 4,
+          "duplicates": 1,
+          "screenedOut": 3
+        },
+        {
+          "query": "institutions rule of law governance economic outcomes foundational",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 1,
+          "duplicates": 0,
+          "screenedOut": 7
+        }
+      ],
+      "newRecords": 15,
+      "relevantNewRecords": 5,
+      "duplicates": 1,
+      "screenedOut": 10,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-16",
+      "mode": "foundation",
+      "domain": "housing_welfare",
+      "queries": [
+        {
+          "query": "homelessness policy causal evidence systematic review",
+          "returned": 8,
+          "new": 4,
+          "relevantNew": 2,
+          "duplicates": 4,
+          "screenedOut": 2
+        },
+        {
+          "query": "housing assistance welfare labor supply identification",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 2,
+          "duplicates": 0,
+          "screenedOut": 6
+        }
+      ],
+      "newRecords": 12,
+      "relevantNewRecords": 4,
+      "duplicates": 4,
+      "screenedOut": 8,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-17",
+      "mode": "foundation",
+      "domain": "health_drugs",
+      "queries": [
+        {
+          "query": "drug decriminalization overdose causal evidence conflicting studies",
+          "returned": 8,
+          "new": 6,
+          "relevantNew": 2,
+          "duplicates": 2,
+          "screenedOut": 4
+        },
+        {
+          "query": "incarceration crime deterrence Becker evidence review",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 2,
+          "duplicates": 0,
+          "screenedOut": 6
+        }
+      ],
+      "newRecords": 14,
+      "relevantNewRecords": 4,
+      "duplicates": 2,
+      "screenedOut": 10,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+      "lowYieldRuns": 0,
+      "domainStopped": false
+    },
+    {
+      "date": "2026-12-18",
+      "mode": "foundation",
+      "domain": "international",
+      "queries": [
+        {
+          "query": "China local government debt dataset institutional details",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 3,
+          "duplicates": 0,
+          "screenedOut": 5
+        },
+        {
+          "query": "Europe fiscal rules debt dynamics official research",
+          "returned": 8,
+          "new": 8,
+          "relevantNew": 4,
+          "duplicates": 0,
+          "screenedOut": 4
+        }
+      ],
+      "newRecords": 16,
+      "relevantNewRecords": 7,
+      "duplicates": 0,
+      "screenedOut": 9,
+      "errors": [],
+      "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
       "lowYieldRuns": 0,
       "domainStopped": false
     }

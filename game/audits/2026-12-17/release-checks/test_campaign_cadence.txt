@@ -1,0 +1,50 @@
+=== Campaign: atomic same-quarter rejection, independent actions, save migration ===
+=== Campaign: one-calendar-year head-to-head frequency gate ===
+=== Snapback: exact linear area and post-expiry removal ===
+{
+  "campaign": [
+    {
+      "cadence": "quarterly",
+      "uses": 4,
+      "rejected": 1,
+      "spendM": 100,
+      "immediateApproval": 33.45956250000002
+    },
+    {
+      "cadence": "monthly",
+      "uses": 4,
+      "rejected": 9,
+      "spendM": 100,
+      "immediateApproval": 33.45956250000002
+    },
+    {
+      "cadence": "weekly",
+      "uses": 4,
+      "rejected": 49,
+      "spendM": 100,
+      "immediateApproval": 33.45956250000002
+    }
+  ],
+  "snapback": [
+    {
+      "cadence": "quarterly",
+      "periods": 4,
+      "areaQuarterUnits": 2,
+      "expired": true
+    },
+    {
+      "cadence": "monthly",
+      "periods": 12,
+      "areaQuarterUnits": 2,
+      "expired": true
+    },
+    {
+      "cadence": "weekly",
+      "periods": 52,
+      "areaQuarterUnits": 2,
+      "expired": true
+    }
+  ]
+}
+
+All campaign/snapback cadence tests passed (102 checks).

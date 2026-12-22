@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "weekId": "2026-W50",
+  "window": {
+    "start": "2026-12-08",
+    "end": "2026-12-14"
+  },
+  "generatedAt": "2026-12-13T07:35:57.885440+00:00",
+  "status": "blocked_incomplete_daily_inputs",
+  "days": [
+    {
+      "date": "2026-12-08",
+      "status": "historical_accuracy_only",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": true
+    },
+    {
+      "date": "2026-12-09",
+      "status": "missing",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": false
+    },
+    {
+      "date": "2026-12-10",
+      "status": "missing",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": false
+    },
+    {
+      "date": "2026-12-11",
+      "status": "missing",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": false
+    },
+    {
+      "date": "2026-12-12",
+      "status": "complete",
+      "dailyStatusAvailable": true,
+      "historicalAccuracyAvailable": true
+    },
+    {
+      "date": "2026-12-13",
+      "status": "missing",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": false
+    },
+    {
+      "date": "2026-12-14",
+      "status": "missing",
+      "dailyStatusAvailable": false,
+      "historicalAccuracyAvailable": false
+    }
+  ],
+  "availableDailyRuns": 1,
+  "missingDailyRuns": 6,
+  "nextEligibleFullReview": "2026-12-15",
+  "cadenceEvidence": {
+    "sourceDate": "2026-12-12",
+    "comparisons": 6,
+    "perturbations": 4,
+    "status": "exploratory_only"
+  },
+  "regression": {
+    "status": "not_executed",
+    "reason": "There is no complete set of independent daily treatments or exogenous historical identification. Paired branches are not causal regression."
+  },
+  "optimizationAndPromotion": {
+    "status": "not_executed",
+    "productionChanges": 0,
+    "reason": "No candidate passed the multi-era, cadence, debt-identity, policy-behavior, counterfactual and disclosed-holdout gates."
+  },
+  "legalFormalConformance": {
+    "externalLegalTaxGate": "not_applicable_no_legal_or_tax_mechanics_changed",
+    "empiricalCalibration": "separate_and_not_proven"
+  },
+  "interpretation": "A blocked weekly review, not a weekly optimization success. Missing days remain missing rather than backfilled with invented runs."
+}

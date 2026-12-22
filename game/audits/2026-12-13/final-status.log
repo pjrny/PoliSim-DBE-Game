@@ -1,0 +1,73 @@
+## release/v0.8.3-audit...origin/release/v0.8.3-audit
+ M game/observatory/data/discovered_online.json
+ M game/observatory/data/discovery_state.json
+ M game/observatory/data/observatory_data.js
+ M game/reports/calibration-ledger.jsonl
+ M game/reports/index.html
+?? game/audits/2026-12-13/commands.jsonl
+?? game/audits/2026-12-13/nightly-comparison.json
+?? game/audits/2026-12-13/nightly-diagnostics.json
+?? game/audits/2026-12-13/nightly_comparison.js
+?? game/audits/2026-12-13/nightly_diagnostics.js
+?? game/audits/2026-12-13/release-checks/fiscal_test.txt
+?? game/audits/2026-12-13/release-checks/observatory-tests-test_accuracy.txt
+?? game/audits/2026-12-13/release-checks/research-log-schema.txt
+?? game/audits/2026-12-13/release-checks/support_vnext_test.txt
+?? game/audits/2026-12-13/release-checks/test.txt
+?? game/audits/2026-12-13/release-checks/test_ai_isolation.txt
+?? game/audits/2026-12-13/release-checks/test_browser_controls.txt
+?? game/audits/2026-12-13/release-checks/test_campaign_cadence.txt
+?? game/audits/2026-12-13/release-checks/test_candidate_elections.txt
+?? game/audits/2026-12-13/release-checks/test_court.txt
+?? game/audits/2026-12-13/release-checks/test_election_resolution.txt
+?? game/audits/2026-12-13/release-checks/test_finance_corrections.txt
+?? game/audits/2026-12-13/release-checks/test_industrial_dynamics.txt
+?? game/audits/2026-12-13/release-checks/test_media_outcomes.txt
+?? game/audits/2026-12-13/release-checks/test_nightly_rules.txt
+?? game/audits/2026-12-13/release-checks/test_theme_static.txt
+?? game/audits/2026-12-13/release-checks/test_time_macro.txt
+?? game/audits/2026-12-13/release-checks/test_vice_balance.txt
+?? game/audits/2026-12-13/release-checks/test_vnext_integration.txt
+?? game/audits/2026-12-13/release-checks/test_weekly_events.txt
+?? game/audits/2026-12-13/release-checks/validate.txt
+?? game/audits/2026-12-13/release-checks/verification.json
+?? game/audits/2026-12-13/reproducibility-reports/2026-12-13/meta.json
+?? game/audits/2026-12-13/reproducibility-reports/2026-12-13/report-committed.html
+?? game/audits/2026-12-13/reproducibility-reports/2026-12-13/report.html
+?? game/audits/2026-12-13/reproducibility-reports/2026-12-13/summary.md
+?? game/audits/2026-12-13/reproducibility-reports/2026-12-13/traces.json
+?? game/audits/2026-12-13/reproducibility-reports/calibration-ledger.jsonl
+?? game/audits/2026-12-13/reproducibility-reports/index.html
+?? game/audits/2026-12-13/rule-b-counterfactual-initial.json
+?? game/audits/2026-12-13/rule-b-counterfactual.json
+?? game/audits/2026-12-13/source-pins.json
+?? game/observatory/.work/browser-observatory/desktop-reports.png
+?? game/observatory/.work/browser-observatory/downloaded-daily_status.json
+?? game/observatory/.work/browser-observatory/mobile-reports.png
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.csv
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.json
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.md
+?? game/observatory/.work/cadence-smoke/cadence_trajectories.json
+?? game/observatory/.work/inspect_payload.py
+?? game/observatory/.work/mc-smoke/monte_carlo.json
+?? game/observatory/.work/mc-smoke/monte_carlo.md
+?? game/observatory/.work/mc-smoke/monte_carlo_samples.json
+?? game/observatory/.work/mc-smoke/monte_carlo_summary.csv
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo.json
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo.md
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo_samples.json
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo_summary.csv
+?? game/observatory/.work/payload_shapes.txt
+?? game/observatory/.work/update_formal_verification.py
+?? game/observatory/reports/2026-12-13/accuracy.json
+?? game/observatory/reports/2026-12-13/accuracy.md
+?? game/observatory/reports/2026-12-13/counterfactuals.json
+?? game/observatory/reports/2026-12-13/counterfactuals_trajectories.json
+?? game/observatory/reports/2026-12-13/historical_decision_coverage.json
+?? game/observatory/reports/2026-12-13/promotion_gate_tests.json
+?? game/observatory/reports/2026-12-13/replay_historical_decisions.json
+?? game/reports/2026-12-13/meta.json
+?? game/reports/2026-12-13/report-committed.html
+?? game/reports/2026-12-13/report.html
+?? game/reports/2026-12-13/summary.md
+?? "push any left over P.txt"

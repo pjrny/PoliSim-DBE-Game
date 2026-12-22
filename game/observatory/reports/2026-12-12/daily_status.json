@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T07:35:57.885440+00:00",
+  "status": "diagnostics_complete_empirical_and_weekly_gates_blocked",
+  "disclosure": "Diagnostics are complete only for the listed artifacts. Inspected through-2024 observations are not holdouts; Monte Carlo tails are conditional scenario quantiles; no production mechanics were promoted.",
+  "nightly": {
+    "date": "2026-12-12",
+    "seedsPerScenario": 10,
+    "runCount": 150,
+    "personas": [
+      "humanitarian",
+      "statesman",
+      "nationalist",
+      "machine",
+      "machiavelli"
+    ],
+    "scenarios": [
+      "gfc2008",
+      "realign2016",
+      "dbe2030"
+    ],
+    "flags": 151,
+    "datedLedgerEntries": 151,
+    "source": "existing dated nightly batch; not re-executed by this inventory builder"
+  },
+  "replay": {
+    "arms": 2,
+    "calendar": "GFC control and bounded proxy through 2024 Q4; GFC 2008–2016 N=9 and Realignment 2017–2024 N=8 summaries",
+    "harnessAssertions": {
+      "passed": true,
+      "failureCount": 0,
+      "failures": []
+    },
+    "coverage": {
+      "totalReviewed": 60,
+      "inWindowReviewed": 55,
+      "inWindowByClassification": {
+        "direct": 0,
+        "partial": 12,
+        "unrepresented": 10,
+        "exogenous-only": 33
+      },
+      "outsideWindow": 5,
+      "executedCoverageIds": [
+        "iija-2021q4"
+      ],
+      "executedCount": 1,
+      "interpretation": "No in-window decision is an exact/near-exact direct reconstruction. Exactly one bounded partial proxy (IIJA 2021 Q4) is executed; all other entries are excluded."
+    }
+  },
+  "monteCarlo": {
+    "scenarios": [
+      "gfc2008",
+      "realign2016",
+      "dbe2030"
+    ],
+    "personas": [
+      "humanitarian",
+      "statesman",
+      "nationalist",
+      "machine",
+      "machiavelli"
+    ],
+    "baseSeedsPerScenarioPersona": 10,
+    "samplesPerCell": 8,
+    "turns": {
+      "gfc2008": 68,
+      "realign2016": 32,
+      "dbe2030": 60
+    },
+    "cadence": "quarterly",
+    "bootstrapReplicates": 200,
+    "quantileMethod": "type-7: sorted index h=(N-1)p with linear interpolation",
+    "executedCells": 150,
+    "executedSamplePaths": 1200,
+    "internalNoOpBaselinePathsAlsoExecuted": 1200,
+    "note": "Historical endpoints are 2024 Q4 for both crisis scenarios (GFC 68 turns; Realignment 32 turns). DBE uses 60 turns and has no observed endpoint reference. Shorter or overridden runs are smoke diagnostics only."
+  },
+  "cadence": {
+    "executedPaths": 26,
+    "cadencePathsIncludingRepeats": 18,
+    "perturbationPaths": 8,
+    "repeatPairs": 9
+  },
+  "cadenceGates": {
+    "allCadenceEndpointsMatch": true,
+    "minimumSharedCalendarEndpoints": 1,
+    "sparseSharedDateComparisons": [
+      {
+        "scenario": "gfc2008",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      },
+      {
+        "scenario": "realign2016",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      },
+      {
+        "scenario": "dbe2030",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      }
+    ],
+    "endpointPairingRule": "Latest snapshot at each unique shared actual date; duplicate opening endpoints are not double-counted.",
+    "repeatabilityPassed": true,
+    "maximumDebtRatioIdentityResidual": 1.4210854715202004e-14,
+    "debtIdentityPassed": true,
+    "calibrationRestored": true,
+    "productionSourcesUnchanged": true,
+    "externalLegalTaxGate": "not_applicable_no_legal_or_tax_mechanics_changed"
+  },
+  "research": {
+    "metricRequests": 8,
+    "determinantMappingRequests": 8,
+    "historicalCoverageGaps": 59,
+    "allPendingReview": true,
+    "reviewedTargetsAdded": 0
+  },
+  "largestNativeUnitGaps": [
+    {
+      "era": "2017-2024",
+      "metric": "debt_gdp",
+      "mae": 20.722772044140598,
+      "rmse": 21.52791338613176,
+      "n": 8,
+      "unit": "percentage_points",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "gdp_level",
+      "mae": 216.36162634446464,
+      "rmse": 273.4167321417219,
+      "n": 8,
+      "unit": "$bn",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "gdp_nominal",
+      "mae": 1232.2042157265773,
+      "rmse": 1557.759517224559,
+      "n": 8,
+      "unit": "$bn",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "inflation",
+      "mae": 1.7195205586029527,
+      "rmse": 2.617043114213285,
+      "n": 8,
+      "unit": "percentage_points",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "med_income",
+      "mae": 3163.605227294209,
+      "rmse": 3642.2369114484477,
+      "n": 8,
+      "unit": "$",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "outlays_bn",
+      "mae": 501.0596326440673,
+      "rmse": 557.034587646855,
+      "n": 8,
+      "unit": "$bn",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "revenue_bn",
+      "mae": 322.68413955606,
+      "rmse": 431.3677330898282,
+      "n": 8,
+      "unit": "$bn",
+      "comparable": true
+    },
+    {
+      "era": "2017-2024",
+      "metric": "unemployment",
+      "mae": 1.7092152947262291,
+      "rmse": 1.7377700975265284,
+      "n": 8,
+      "unit": "percentage_points",
+      "comparable": true
+    }
+  ],
+  "nativeUnitGapBasis": "2017–2024 control MAE/RMSE in each metric's own unit, sorted by metric identifier only; magnitudes are not compared across units.",
+  "campaignPartyVoters": {
+    "status": "not_measured",
+    "reason": "No validated like-for-like mapping to observed party/voter outcomes; campaign/party/voter drift is not claimed."
+  },
+  "unsupportedClaims": [
+    "1–2% historical error achieved",
+    "validated all-decisions historical replay",
+    "empirical confidence intervals or posterior probabilities",
+    "causal effects from paired within-engine branches",
+    "validated voter-drift measurement"
+  ],
+  "gates": {
+    "nightlyAvailable": true,
+    "replayHarnessPassed": true,
+    "counterfactualBranches": 33,
+    "productionSourcesUnchanged": true,
+    "calibrationRestored": true,
+    "cadenceRepeatabilityPassed": true,
+    "cadenceDebtIdentityPassed": true,
+    "oneToTwoPercentErrorAchieved": false,
+    "campaignPartyVoterDriftMeasured": false,
+    "mechanicsPromoted": false,
+    "weeklyRegressionOrCausalAttributionCompleted": false
+  },
+  "artifacts": [
+    {
+      "label": "daily_status.json",
+      "url": "reports/2026-12-12/daily_status.json",
+      "bytes": null,
+      "sha256": null,
+      "verifiedOnDisk": true,
+      "selfHashOmitted": true,
+      "selfSizeOmitted": true
+    },
+    {
+      "label": "daily_status.md",
+      "url": "reports/2026-12-12/daily_status.md",
+      "bytes": 2702,
+      "sha256": "cae9a4b1b36123647abacfc1320d68292efd22ca712324887763de4c298e129e",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "ledger-index.csv",
+      "url": "reports/2026-12-12/ledger-index.csv",
+      "bytes": 4533,
+      "sha256": "d185b1848c204b310f288fb2da9277bdda2b01da61343bbde2f0935c071dc790",
+      "verifiedOnDisk": true,
+      "selfHashOmitted": false,
+      "selfSizeOmitted": false
+    },
+    {
+      "label": "evidence_ledger.jsonl",
+      "url": "reports/2026-12-12/evidence_ledger.jsonl",
+      "bytes": 341,
+      "sha256": "5351275c6e7a1dbf5de6880a5d0828165d070d4aac5ba57425d296cd91ecbb59",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "weekly_balance_2026-W50.json",
+      "url": "reports/2026-12-12/weekly_balance_2026-W50.json",
+      "bytes": 2359,
+      "sha256": "6735a164b242f0bb8c55885c16c0bdd1e090f3edec0d40dfe1ab64e3f3e19a89",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "weekly_balance_2026-W50.md",
+      "url": "reports/2026-12-12/weekly_balance_2026-W50.md",
+      "bytes": 543,
+      "sha256": "c1297fb77332f72089a66ed46ad7f819b667f74dc7e903efee6b5ff49baefbb7",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "external-events.json",
+      "url": "reports/2026-12-12/external-events.json",
+      "bytes": 7834,
+      "sha256": "15d62d6879104b6555f8891edcdfd67d34eb865c1904785a017aeeb94e635b55",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "accuracy.json",
+      "url": "reports/2026-12-12/accuracy.json",
+      "bytes": 24556,
+      "sha256": "2e317b59fb98e402bc94b7e4e3baa094a552e9504e0840ba9f725476732bed3f",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "accuracy.md",
+      "url": "reports/2026-12-12/accuracy.md",
+      "bytes": 15999,
+      "sha256": "b256691c06de385743673152b435a4d0306c8c38744614961151e9229698fcbb",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "replay_historical_decisions.json",
+      "url": "reports/2026-12-12/replay_historical_decisions.json",
+      "bytes": 212844,
+      "sha256": "0ec64658429aeeff253ccf124135b32777befbc1e2d030cfc962a492472ce1fd",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "historical_decision_coverage.json",
+      "url": "reports/2026-12-12/historical_decision_coverage.json",
+      "bytes": 51312,
+      "sha256": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "counterfactuals.json",
+      "url": "reports/2026-12-12/counterfactuals.json",
+      "bytes": 141384,
+      "sha256": "77539eb85dbe53dd0245eb454b72e43a6eb6dac03b007ac8041260dd7c9eaef2",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "counterfactuals_trajectories.json",
+      "url": "reports/2026-12-12/counterfactuals_trajectories.json",
+      "bytes": 576223,
+      "sha256": "dbfae8cc1b50bb4a54625c6abb846dff2d13cbf13aa9fc8aa87f086f1dbe44d5",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "promotion_gate_tests.json",
+      "url": "reports/2026-12-12/promotion_gate_tests.json",
+      "bytes": 3224,
+      "sha256": "f219db331d9c3fcc38e71977c541acf10ae96210625215f3436a25443f34d2ba",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "monte_carlo.json",
+      "url": "reports/2026-12-12/monte_carlo.json",
+      "bytes": 322071,
+      "sha256": "39e84618ebddacd142fb3f974146367efdc9921ff658eaac8321924c3fd90aba",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "monte_carlo_samples.json",
+      "url": "reports/2026-12-12/monte_carlo_samples.json",
+      "bytes": 4634560,
+      "sha256": "e67657e483056d0ef954cda80c109aa968933429a6233cd65dbfa515ed02e927",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "monte_carlo_summary.csv",
+      "url": "reports/2026-12-12/monte_carlo_summary.csv",
+      "bytes": 72590,
+      "sha256": "a3e308640f25fcfc4c53d38f91c8742b2f33d8d952c4154b2927b91ec6832c9a",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "monte_carlo.md",
+      "url": "reports/2026-12-12/monte_carlo.md",
+      "bytes": 20653,
+      "sha256": "54d6f7414d433487fe042075e32fa74e2aab5f9f16f38acf5bb225a70f61595d",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "cadence_perturbations.json",
+      "url": "reports/2026-12-12/cadence_perturbations.json",
+      "bytes": 67121,
+      "sha256": "e5a8da99de1543f74c12ef5a32b0ad5d53291a2bc6f27024513d122c02460c2d",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "cadence_perturbations.csv",
+      "url": "reports/2026-12-12/cadence_perturbations.csv",
+      "bytes": 12263,
+      "sha256": "45df5049123b0b74768edb19c983c5610a29f28ed4fd2f46812bf777d84e6be6",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "cadence_perturbations.md",
+      "url": "reports/2026-12-12/cadence_perturbations.md",
+      "bytes": 1434,
+      "sha256": "a0b817230a63b96c50eb7c3343a10fce8ba414a5baf8310b8b0fed660678c199",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "cadence_trajectories.json",
+      "url": "reports/2026-12-12/cadence_trajectories.json",
+      "bytes": 194482,
+      "sha256": "2a662519712d5b02e04c088dd92301746633ebf1913f604c3e344911a3ae0976",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "research_priority_queue.json",
+      "url": "reports/2026-12-12/research_priority_queue.json",
+      "bytes": 82811,
+      "sha256": "f0614a73e8ee8bdeeee46b9185a6fb894588484d964a4f61aa4e1538eda01189",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "research_priority_queue.csv",
+      "url": "reports/2026-12-12/research_priority_queue.csv",
+      "bytes": 1661,
+      "sha256": "be3b904c868f6f408e6a5912442e3373b5477f63a90b621deedb505ed2dc53f1",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "research_priority_queue.md",
+      "url": "reports/2026-12-12/research_priority_queue.md",
+      "bytes": 1156,
+      "sha256": "4b3f4777e5c61fb08c1d990edbb70c94ffba588a762fee50178d6be18bcc3c79",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "nightly-summary.md",
+      "url": "reports/2026-12-12/nightly-summary.md",
+      "bytes": 8144,
+      "sha256": "d69b182bd4e3d94757951c8323a1c89f0636f436c670ced64c17f15e22e0ee8c",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "nightly-report.html",
+      "url": "reports/2026-12-12/nightly-report.html",
+      "bytes": 30862,
+      "sha256": "07413cc5207d1446043655b4b50399314a44927672bc5f653aeb8426851bb652",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "nightly-meta.json",
+      "url": "reports/2026-12-12/nightly-meta.json",
+      "bytes": 243,
+      "sha256": "b3e2b81080c397a44a2a137460add728570cdce670de836e5e2de5a9686980ab",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "nightly-ledger.jsonl",
+      "url": "reports/2026-12-12/nightly-ledger.jsonl",
+      "bytes": 50630,
+      "sha256": "fea03ef3259b9f91602795f6bf502d803ed6a4aad5cb2570dc662596430152c2",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "formal-verification.json",
+      "url": "reports/2026-12-12/formal-verification.json",
+      "bytes": 8712,
+      "sha256": "c65d447fe21f17a57c4b53bdd3cdd4c467870e45ff6c8f70cdf95cb8dc9c45bc",
+      "verifiedOnDisk": true
+    },
+    {
+      "label": "monte_carlo_reproduction.json",
+      "url": "reports/2026-12-12/monte_carlo_reproduction.json",
+      "bytes": 1744,
+      "sha256": "591c09b62119a9ca162ab5c3dd57127c1cf4ad7e72d836f6ebae9324e0f13d1a",
+      "verifiedOnDisk": true
+    }
+  ]
+}

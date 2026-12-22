@@ -343,8 +343,8 @@ function writeAccuracyMd(reportDir, accuracyJson, cfJson) {
 function main() {
   var args = parseArgs(process.argv);
   var date = args.date || new Date().toISOString().split('T')[0];
-  var outDir = args.outDir || path.resolve(__dirname, 'reports');
-  var gameRoot = args.gameRoot || path.resolve(__dirname, '..');
+  var outDir = path.resolve(args.outDir || path.resolve(__dirname, 'reports'));
+  var gameRoot = path.resolve(args.gameRoot || path.resolve(__dirname, '..'));
   var skipReplay = !!args.skipReplay;
   var reportDir = path.join(outDir, date);
   ensureDir(reportDir);

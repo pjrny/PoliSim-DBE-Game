@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "mode": "foundation",
+  "domain": "housing_welfare",
+  "queries": [
+    {
+      "query": "homelessness policy causal evidence systematic review",
+      "returned": 8,
+      "new": 4,
+      "relevantNew": 2,
+      "duplicates": 4,
+      "screenedOut": 2
+    },
+    {
+      "query": "housing assistance welfare labor supply identification",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 2,
+      "duplicates": 0,
+      "screenedOut": 6
+    }
+  ],
+  "newRecords": 12,
+  "relevantNewRecords": 4,
+  "duplicates": 4,
+  "screenedOut": 8,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

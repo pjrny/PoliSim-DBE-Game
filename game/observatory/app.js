@@ -1224,9 +1224,12 @@
       toggleMobileMenu();
     }
 
+    syncFilterShelf();
     if (name === 'catalog') renderCatalog();
     if (name === 'accuracy') renderAccuracy();
     if (name === 'decisions') renderDecisions();
+    if (name === 'reports' && window.ObservatoryReports) window.ObservatoryReports.render();
+    if (name === 'events' && window.ObservatoryEvents) window.ObservatoryEvents.render();
     if (name === 'program') renderProgram();
   }
 
@@ -1241,7 +1244,7 @@
 
   function onHashChange() {
     var hash = location.hash.replace(/^#/, '') || 'catalog';
-    var valid = ['catalog', 'accuracy', 'decisions', 'program'];
+    var valid = ['catalog', 'accuracy', 'decisions', 'reports', 'events', 'program'];
     if (valid.indexOf(hash) === -1) hash = 'catalog';
     switchView(hash);
   }
@@ -1258,11 +1261,21 @@
   }
 
   function toggleMobileFilters() {
+    if (state.view !== 'catalog') return;
     state.mobileFiltersOpen = !state.mobileFiltersOpen;
+    syncFilterShelf();
+  }
+
+  function syncFilterShelf() {
     var btn = el('mobile-filters');
     var shelf = el('filter-shelf');
-    if (btn) btn.setAttribute('aria-expanded', state.mobileFiltersOpen ? 'true' : 'false');
-    if (shelf) shelf.hidden = !state.mobileFiltersOpen;
+    var catalog = state.view === 'catalog';
+    if (!catalog) {
+      state.mobileFiltersOpen = false;
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+    if (btn) btn.hidden = !catalog;
+    if (shelf) shelf.hidden = !catalog || (window.innerWidth <= 900 && !state.mobileFiltersOpen);
   }
 
   /* ================================================================
@@ -1481,22 +1494,9 @@
       footContract.textContent = DATA.contract.promotion;
     }
 
-    // Hide filter shelf on mobile by default
-    var shelf = el('filter-shelf');
-    if (shelf && window.innerWidth <= 900) {
-      shelf.hidden = true;
-      state.mobileFiltersOpen = false;
-    }
-    window.addEventListener('resize', function () {
-      var shelf = el('filter-shelf');
-      if (shelf) {
-        if (window.innerWidth > 900) {
-          shelf.hidden = false;
-        } else if (!state.mobileFiltersOpen) {
-          shelf.hidden = true;
-        }
-      }
-    });
+    // Catalog filters never leak onto other routes or across responsive layouts.
+    syncFilterShelf();
+    window.addEventListener('resize', syncFilterShelf);
 
   }
 

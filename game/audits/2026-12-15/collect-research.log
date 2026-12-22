@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "mode": "foundation",
+  "domain": "law_institutions",
+  "queries": [
+    {
+      "query": "Coase problem social cost original",
+      "returned": 8,
+      "new": 7,
+      "relevantNew": 4,
+      "duplicates": 1,
+      "screenedOut": 3
+    },
+    {
+      "query": "institutions rule of law governance economic outcomes foundational",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 1,
+      "duplicates": 0,
+      "screenedOut": 7
+    }
+  ],
+  "newRecords": 15,
+  "relevantNewRecords": 5,
+  "duplicates": 1,
+  "screenedOut": 10,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

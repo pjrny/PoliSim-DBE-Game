@@ -1,0 +1,11 @@
+=== EC authority: approval above 50 but EC loss ===
+=== EC authority: approval below 50 but EC win ===
+=== Republican player mapping ===
+=== New-party three-way ballot and candidate purity ===
+=== 269–269 contingent election and House deadlock ===
+=== Dual-track loss and challenge EC interaction ===
+=== Congressional totals, party seats, and save round trip ===
+=== Institutional membership persists between statutory elections ===
+
+=== Election resolution summary ===
+All authoritative election checks passed (52 assertions).

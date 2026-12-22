@@ -1,0 +1,50 @@
+{
+  "output": "game/audits/2026-12-13/nightly-comparison.json",
+  "deterministicReplayVerified": true,
+  "mainRepeatSemanticMismatchCount": 0,
+  "mainPreviousSemanticMismatchCount": 0,
+  "byteComparisons": [
+    {
+      "artifact": "traces.json",
+      "byteIdentical": true
+    },
+    {
+      "artifact": "summary.md",
+      "byteIdentical": true
+    },
+    {
+      "artifact": "meta.json",
+      "byteIdentical": true
+    },
+    {
+      "artifact": "report.html",
+      "byteIdentical": false
+    },
+    {
+      "artifact": "report-committed.html",
+      "byteIdentical": true
+    }
+  ],
+  "replayErrorEntries": 80,
+  "nullOrZeroSampleRows": 16,
+  "counterfactualChecks": {
+    "branchCount": 33,
+    "declaredBranchCount": 33,
+    "uniqueBranchIds": 33,
+    "everyPreDigestMatch": true,
+    "preDigestFailures": [],
+    "firstDivergenceTurns": [
+      6
+    ],
+    "everyFirstDivergenceAtDecisionTurn": true,
+    "everyDebtIdentityBothPass": true,
+    "debtIdentityFailures": []
+  },
+  "electionTotals": {
+    "elections": 450,
+    "playerWins": 439,
+    "playerLosses": 11,
+    "missingWinnerOrMethod": 0
+  },
+  "failures": []
+}

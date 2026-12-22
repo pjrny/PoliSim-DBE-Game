@@ -1,0 +1,42 @@
+=== E21 Theme Static Tests ===
+
+  PASS: profiles exports set()
+  PASS: profiles exports settings()
+  PASS: theme setting exists
+  PASS: theme opts include system
+  PASS: theme opts include light
+  PASS: theme opts include dark
+  PASS: guest default theme is system
+  PASS: boot script in <head>
+  PASS: data-theme attribute used
+  PASS: prefers-color-scheme dark checked
+  PASS: prefers-reduced-motion checked
+  PASS: polisim_guest_theme fallback
+  PASS: boot script block found
+  PASS: boot script parses as JS
+  PASS: no SIM_COLOR var
+  PASS: no ACT_COLOR var
+  PASS: no REP_COLOR var
+  PASS: no DEM_COLOR var
+  PASS: no WORLD_SIM_COLOR var
+  PASS: no WORLD_ACT_COLOR var
+  PASS: isDark() helper exists
+  PASS: chartGridColor() helper exists
+  PASS: chartSimColor() helper exists
+  PASS: applyChartTheme() helper exists
+  PASS: theme toggle persists
+  PASS: theme toggle updates charts
+  PASS: theme toggle updates compass
+  PASS: theme toggle updates network
+  PASS: prefers-reduced-motion media query
+  PASS: focus-visible rule exists
+  PASS: tab-btn:focus-visible rule
+  PASS: network legend non-color cue
+  PASS: semantic token used for card bg
+  PASS: legacySVG checks data-theme
+  PASS: legacySVG uses prefers-color-scheme fallback
+  PASS: profiles.js syntax OK (node --check passed)
+  PASS: ui.js syntax OK (node --check passed)
+  PASS: share_integration.js syntax OK (node --check passed)
+
+=== Results: 38 passed, 0 failed ===

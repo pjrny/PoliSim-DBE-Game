@@ -1,0 +1,34 @@
+=== Module 1: budget aggregation fixtures ===
+PASS: independent category total
+PASS: health subcategory total
+PASS: education subcategory total
+PASS: science subcategory total
+PASS: overlapping category identifiers are a negative disjointness control
+=== Module 2: debt stock and closing nominal GDP ===
+PASS: closing nominal GDP denominator
+PASS: MACRO_V1 debt stock update
+PASS: MACRO_V1 debt-to-GDP ratio
+=== Module 3: actual-day cadence fixtures ===
+PASS: Q1 actual days
+PASS: Q1 flow
+PASS: Q2 actual days
+PASS: Q2 flow
+PASS: Q3 actual days
+PASS: Q3 flow
+PASS: Q4 actual days
+PASS: Q4 flow
+PASS: monthly actual-day sum
+PASS: monthly annual flow additivity
+PASS: weekly actual-day sum
+PASS: weekly annual flow additivity
+PASS: leap-year elapsed days
+PASS: full-year flow
+=== Module 4: actual post-clamp policy outcomes ===
+PASS: infra request 0.26 realized value
+PASS: infra request 0.0125 realized value
+PASS: infra request -0.1 realized value
+PASS: infra request 4 realized value
+=== Module 5: canonical fields and bounded replay fixture ===
+PASS: two-turn trace repeats with expected JSON serialization SHA-256 d9b512f8180d7bb101d3f08b083a1e4fe57d8195c1c752d0da11868e523329ec
+PASS: production sources remain unchanged
+Formal fixture conformance complete; empirical calibration and full JavaScript refinement remain unproven.

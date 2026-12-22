@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-18",
+  "mode": "foundation",
+  "domain": "international",
+  "queries": [
+    {
+      "query": "China local government debt dataset institutional details",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 3,
+      "duplicates": 0,
+      "screenedOut": 5
+    },
+    {
+      "query": "Europe fiscal rules debt dynamics official research",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 4,
+      "duplicates": 0,
+      "screenedOut": 4
+    }
+  ],
+  "newRecords": 16,
+  "relevantNewRecords": 7,
+  "duplicates": 0,
+  "screenedOut": 9,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

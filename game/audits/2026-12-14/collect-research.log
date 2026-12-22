@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "mode": "foundation",
+  "domain": "judgment",
+  "queries": [
+    {
+      "query": "heuristics biases 1974 Science original",
+      "returned": 8,
+      "new": 7,
+      "relevantNew": 0,
+      "duplicates": 1,
+      "screenedOut": 7
+    },
+    {
+      "query": "prospect theory bounded rationality original",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 7,
+      "duplicates": 0,
+      "screenedOut": 1
+    }
+  ],
+  "newRecords": 15,
+  "relevantNewRecords": 7,
+  "duplicates": 1,
+  "screenedOut": 8,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

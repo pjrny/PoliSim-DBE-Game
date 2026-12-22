@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T17:07:04.165719Z",
+  "hash_algorithm": "sha256",
+  "scope": "Post-weekly diagnostic orchestration optimization; no simulator candidate.",
+  "decision": "integrated",
+  "equivalent": true,
+  "integration_passed": true,
+  "production_pins_unchanged": true,
+  "production_hashes": {
+    "game/js/engine.js": {
+      "expected": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "actual": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "matches": true
+    },
+    "game/js/data.js": {
+      "expected": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "actual": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "matches": true
+    },
+    "game/run_nightly.js": {
+      "expected": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "actual": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "matches": true
+    },
+    "game/replay_historical_decisions.js": {
+      "expected": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "actual": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "matches": true
+    },
+    "game/observatory/run_accuracy.js": {
+      "expected": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "actual": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "matches": true
+    },
+    "game/observatory/lib/counterfactuals.js": {
+      "expected": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "actual": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "matches": true
+    },
+    "game/observatory/lib/error_scorer.js": {
+      "expected": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "actual": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "matches": true
+    },
+    "game/observatory/lib/promotion_gates.js": {
+      "expected": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "actual": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "matches": true
+    },
+    "game/observatory/scripts/collect_research.py": {
+      "expected": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "actual": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "matches": true
+    },
+    "game/observatory/scripts/build_deck_data.py": {
+      "expected": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "actual": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "matches": true
+    },
+    "game/package-lock.json": {
+      "expected": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+      "actual": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+      "matches": true
+    }
+  },
+  "scripts": [
+    {
+      "path": "batch_syntax_check.js",
+      "bytes": 2664,
+      "sha256": "cfa54a31046c89574ddfa359a90e0f974df8546265110409cc683a0c6ef319ac"
+    },
+    {
+      "path": "benchmark_syntax_optimization.py",
+      "bytes": 11301,
+      "sha256": "aa978006849cdc2fa722cf536846e70dce8428c351346ca8de2fa5378a559f8d"
+    },
+    {
+      "path": "run_daily_backlog.py",
+      "bytes": 30438,
+      "sha256": "179ac2478ae904a622346e70c5ca347a6508c78e9f2499d981d711987a483044"
+    },
+    {
+      "path": "verify_syntax_integration.py",
+      "bytes": 3455,
+      "sha256": "baad0808cb6931f7f6c991374fe764426239477af95b95efe7ce8746f7f1bb54"
+    },
+    {
+      "path": "finalize_optimization.py",
+      "bytes": 6221,
+      "sha256": "b423cb3dca75336918a3b35075882f479413b009adfc8ef3af7b46bb67c90d78"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/baseline-equivalence.json",
+      "bytes": 19225,
+      "sha256": "6003d3c876545978bbfb2f4268a5689f63c9935b5c364802e04f4ef007f1952b"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/fixtures/invalid-syntax.js",
+      "bytes": 11,
+      "sha256": "ed128723991b92a592b95bdc1193cd7fb34ae5dc3604ab7a3ca286e57fceb71f"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/fixtures/valid-shebang.js",
+      "bytes": 42,
+      "sha256": "252bff69002c0267c99db6be3490351d34b302fd73e8fd8663d29035b070bc8b"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/integrated-smoke/commands.jsonl",
+      "bytes": 874,
+      "sha256": "3471384b24ccdc998e900a3aa27ca1bedaf0fc518320d8a1bb88319bc380c979"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/integrated-smoke/syntax-batch.log",
+      "bytes": 96,
+      "sha256": "803c6479744003600972c4d27e828e31c034a693819af867c9f47a7de8e38e6e"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/integrated-smoke/syntax-check.json",
+      "bytes": 15694,
+      "sha256": "842d1e09cb9ca9546a7d5646e453d61ffba7850aaa5dcb6f74bff26e2fb07070"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/integrated-smoke/syntax-inventory.json",
+      "bytes": 9395,
+      "sha256": "8762bfe202bef95c9152558189a3b80fe64d674d6c23799b6e524a4d3893abee"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/integration-verification.json",
+      "bytes": 4689,
+      "sha256": "fd8a9fe82ad123620652b3e84f2ff603ee8e2d12f17d129b0c042fbcf3dd80e5"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimization.md",
+      "bytes": 2308,
+      "sha256": "7faa24b4787f55a41baff7851387d8b6a04bdfe0fa299fb942c57de24fe9148e"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-equivalence.json",
+      "bytes": 16195,
+      "sha256": "8ec6a951e6be1ab637bfe755481089209b2c26d010ba8114cb205ed32cadefd2"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-iteration-1.json",
+      "bytes": 16196,
+      "sha256": "c911fea4d80972e9c60150cfa2a86b9153bc4ffb618bac289406271b22ed7bfb"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-iteration-2.json",
+      "bytes": 16197,
+      "sha256": "1f2fdf04e5ad4c4c8bbb3ee3df59204f6ec606d6bd3e2db3908ae083e0df210f"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-iteration-3.json",
+      "bytes": 16197,
+      "sha256": "c0dcd55d48b3fdb6a0ae7027f51d8695811b63c12aff4fe98fca6730c40296da"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-iteration-4.json",
+      "bytes": 16197,
+      "sha256": "4b8c84dcdc1f8ff7f207a8136845f354757887fbf5c49903aa0e979259d97fd9"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-iteration-5.json",
+      "bytes": 16197,
+      "sha256": "491f31ba28f3000910d369376aedd6e957b933a5ac8a74494ab8ab729b6c1425"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/optimized-memory-sample.json",
+      "bytes": 16197,
+      "sha256": "321d366c7a457937a725afd9fe3f27ac496b5c27edb2fe261cda789bedef9302"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/results.json",
+      "bytes": 5187,
+      "sha256": "91b5a31030b81f10cce443762ea16892b836ad587ef9f64dc5a88917fe62e4ec"
+    },
+    {
+      "path": "repo/game/calibration/2026-W50/optimization/syntax-inventory.json",
+      "bytes": 9978,
+      "sha256": "c353ef9963a4618df08b40faee2f2ef3607a157be533e9585b11a4314aa07727"
+    }
+  ],
+  "unsupported_claims": [
+    "memory reduction",
+    "runtime correctness from syntax checks alone",
+    "empirical or causal validation",
+    "release availability",
+    "GitHub synchronization or publication"
+  ]
+}

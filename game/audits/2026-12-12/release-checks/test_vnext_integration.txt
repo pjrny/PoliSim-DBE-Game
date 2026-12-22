@@ -35,7 +35,7 @@
   init deterministic=true hysteresis flips=0/20 elapsed stage q=Rising w=Rising coupling innov 59.55->59.75 engine stage=Rising elapsed=1.00
 
 === TEST 9: Full weekly 2008-2030 campaign ===
-  era=dbe2030 year=2030 turns=1148 reports=2 news=7395 exportKB=14018 runtimeMs=6647.3
+  era=dbe2030 year=2030 turns=1148 reports=2 news=7395 exportKB=14018 runtimeMs=4332.9
 
 === SUMMARY ===
 All vNext integration tests PASSED

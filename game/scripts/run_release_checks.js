@@ -13,7 +13,10 @@ const suites = [
   'test_vnext_integration.js', 'test_nightly_rules.js', 'test_ai_isolation.js',
   'test_candidate_elections.js', 'test_election_resolution.js', 'test_court.js',
   'support_vnext_test.js', 'test_theme_static.js', 'test_vice_balance.js',
-  'test_weekly_events.js', 'validate.js', 'observatory/tests/test_accuracy.js', 'test_browser_controls.js'
+  'test_weekly_events.js', 'validate.js', 'observatory/tests/test_accuracy.js',
+  'observatory/tests/test_diagnostics.js', 'observatory/tests/test_formal_fixtures.js',
+  'observatory/tests/test_static_server.js', 'observatory/tests/test_browser_observatory.js',
+  'test_browser_controls.js'
 ];
 const records = [];
 for (const suite of suites) {

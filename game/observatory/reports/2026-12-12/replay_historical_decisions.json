@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-12-13T04:55:08.012Z",
+    "timestamp": "2026-12-13T05:31:06.822Z",
     "gameRoot": "C:\\Users\\oscar\\OneDrive\\Documents\\Kimi\\Workspaces\\PsyPoliEcoBusSim\\repo\\game",
     "cadence": "quarterly",
     "policyMode": "two-arm: control (no player actions) + bounded_decisions (IIJA 2021 Q4 only)",

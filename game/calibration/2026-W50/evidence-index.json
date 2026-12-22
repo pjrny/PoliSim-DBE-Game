@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0.0",
+  "week": "2026-W50",
+  "period": {
+    "start": "2026-12-08",
+    "end": "2026-12-14",
+    "timezone": "America/Chicago"
+  },
+  "generated_at": "2026-12-18T16:49:57.650277Z",
+  "daily": [
+    {
+      "date": "2026-12-08",
+      "run_log": {
+        "path": "game/audits/2026-12-08/run-log.json",
+        "sha256": "6345c293fa05cbda8997f0e4685da96b7477b00e8cff10d08ee798302dcb7131",
+        "bytes": 51754,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-08/source-manifest.json",
+        "sha256": "2369b08601b68b6679c792e54455da3050a7485a807c9b2c9b47a900fade7f36",
+        "bytes": 10356,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-08/findings.md",
+        "sha256": "5c490b88f7b9101d72df8e047c00badb221b49302e4988dab0a2c59acb57d1da",
+        "bytes": 5948,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-08/traces.json",
+        "sha256": "ccd7956fa36a545777354f8f157f6997d45d4f8e8e2afab78ea9fe7ff1184500",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-08/accuracy.json",
+        "sha256": "2453eded9348ae08058f72a00714002fc2f701364855994ecf81c0fc07ab9fe6",
+        "bytes": 24556,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "5ee7c2ae61192396ea39aa94117d34dd23effd925e7187eefc80869fa2023b24",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 22,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": [
+        "Observatory orchestration version differs; retained as dated evidence but excluded from cross-day counterfactual trend claims."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "run_log": {
+        "path": "game/audits/2026-12-09/run-log.json",
+        "sha256": "d2dd5c99def62cf387f9d71262d4ef62f345a71e1c7fd0a771c8dd297c85e490",
+        "bytes": 93428,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-09/source-manifest.json",
+        "sha256": "660fca99b0c87151206266e2830484b095c4f45d9fc12718e28c3bf20cc0da58",
+        "bytes": 13034,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-09/findings.md",
+        "sha256": "e6e5fe710bcd3b2c433b61c3ff0950efcfc339fea80a63d1ebfa7a64129aafba",
+        "bytes": 2888,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-09/traces.json",
+        "sha256": "89de6b6213511919f09c48028f8c6a34d6ee93abdbfd31757f0a548f611bccae",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-09/accuracy.json",
+        "sha256": "5d9355f877229d70f401b5d6766229275f530857b4f987fddea843727ec96386",
+        "bytes": 24481,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 26,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": []
+    },
+    {
+      "date": "2026-12-10",
+      "run_log": {
+        "path": "game/audits/2026-12-10/run-log.json",
+        "sha256": "7eefbf22e27473611194c161b36479d1d16c3bb5bbde62074268f9e95263acd6",
+        "bytes": 93417,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-10/source-manifest.json",
+        "sha256": "b503017260d0c05414ea6affd0716e32c82a099e4e739339626449183a52a144",
+        "bytes": 13034,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-10/findings.md",
+        "sha256": "c7dd335e89fb116c5b95a97e787db24a5140d0a2af1d566fb0d600d5de4e69be",
+        "bytes": 2887,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-10/traces.json",
+        "sha256": "013c6b1ca6df7f715be406da00a1b4dad45be81b2d79e48dc0586dccaf56cad8",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-10/accuracy.json",
+        "sha256": "3dcf4fc13b187a142eb7883d037dd2cdf22befffa2dc41f6df41afe5ce237fb9",
+        "bytes": 24481,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 26,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": []
+    },
+    {
+      "date": "2026-12-11",
+      "run_log": {
+        "path": "game/audits/2026-12-11/run-log.json",
+        "sha256": "ec6c7db599550bf95e05f9c89dc7342e7b922a1342b712b05eb9268b12ef3274",
+        "bytes": 93425,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-11/source-manifest.json",
+        "sha256": "5cb35f5aa2671cb1b72163651f6ef3a545ec66f43387374fca96b75854701782",
+        "bytes": 13034,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-11/findings.md",
+        "sha256": "39bd036c9e23d0442be4eb5f1fdf56f790889fb8af0615a2bfa05da3b572dd62",
+        "bytes": 2887,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-11/traces.json",
+        "sha256": "18faf179a1f524b786d9bd9bce8823877fcd7ddb178647b34195e28bfb220e9b",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-11/accuracy.json",
+        "sha256": "fb65d0d5c5b76a9186152034d80dc38784d3d777d187c1e305c4736d3db0aa61",
+        "bytes": 24481,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 26,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": []
+    },
+    {
+      "date": "2026-12-12",
+      "run_log": {
+        "path": "game/audits/2026-12-12/run-log.json",
+        "sha256": "2a1098d6571a584c2e0fda989cb274fb7d88eb10f988fc1d99fdf0eadb7fc36f",
+        "bytes": 51154,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-12/source-manifest.json",
+        "sha256": "7beb69f7b4d5874aa24f56b944c11a88a72983279bccda6d752544876ab1b75f",
+        "bytes": 9710,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-12/findings.md",
+        "sha256": "04dcd3e4abc7e5729687e25e7080c91da06600af161858568788c5a42e14396a",
+        "bytes": 3250,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-12/traces.json",
+        "sha256": "b5da6b50675f9d951fe5a0c9be312b10a43323d23bae2546fd21957be94deaa9",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-12/accuracy.json",
+        "sha256": "c245adee1532acc10aa9b7658910eb5ea68224cdc9ce6ad8cf4c4a7bd9cd4fb5",
+        "bytes": 25343,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete_with_failures",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "5ee7c2ae61192396ea39aa94117d34dd23effd925e7187eefc80869fa2023b24",
+      "counterfactual_branch_count": 0,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 22,
+        "failed": 1,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": [
+        "Observatory orchestration version differs; retained as dated evidence but excluded from cross-day counterfactual trend claims.",
+        "Counterfactual evidence unavailable; zero branches is not a passed gate."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "run_log": {
+        "path": "game/audits/2026-12-13/run-log.json",
+        "sha256": "4a05af1b57f7f01942df3ab874e0e57d995be7ec616c92e5a034aeb62392b116",
+        "bytes": 93397,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-13/source-manifest.json",
+        "sha256": "426f5fb2babe1a6bb1c0fc4674d010d2860a61927ccbac017cd66ab5fbe44924",
+        "bytes": 13035,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-13/findings.md",
+        "sha256": "6c45d31d6cd76fa7cb0ad2a2d249c5b8608a6299d537fa9dd26db677e598da5e",
+        "bytes": 2886,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-13/traces.json",
+        "sha256": "d535cbebc0487b9b2aa7f7df273f4075808e71c9b625260a206b5932c4d14551",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-13/accuracy.json",
+        "sha256": "cf0a75f9786069083d729a03be6b4d21640e2c5e1c3180b64ad5e8efcf16938c",
+        "bytes": 24481,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 26,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": []
+    },
+    {
+      "date": "2026-12-14",
+      "run_log": {
+        "path": "game/audits/2026-12-14/run-log.json",
+        "sha256": "5da673be3ece37f42e4a9dc3bade1623574ec0aa0e23d3ce24ac4971f3be1aa8",
+        "bytes": 93401,
+        "role": "daily-run-log"
+      },
+      "source_manifest": {
+        "path": "game/audits/2026-12-14/source-manifest.json",
+        "sha256": "940f46dd3912ceb7068519e4dfb50a61c330ac8682002c6422d1b33c0d1ff6f5",
+        "bytes": 13034,
+        "role": "daily-source-manifest"
+      },
+      "findings": {
+        "path": "game/audits/2026-12-14/findings.md",
+        "sha256": "72892db066b374939b0d95fab89d12ace3f221be5068889f36b30cdf4f5c9689",
+        "bytes": 2887,
+        "role": "daily-findings"
+      },
+      "nightly_traces": {
+        "path": "game/reports/2026-12-14/traces.json",
+        "sha256": "e880a5380bc138cbd5741c498e2913fa0572f375e6cf0f622ef13581a7a59382",
+        "bytes": 11506572,
+        "role": "nightly-data-of-record"
+      },
+      "accuracy": {
+        "path": "game/observatory/reports/2026-12-14/accuracy.json",
+        "sha256": "29ad6b4a13ed786cbdaff760f97c8887153a78726e6a18d5ee033b32eb8282ea",
+        "bytes": 24481,
+        "role": "historical-replay-scores"
+      },
+      "status": "complete",
+      "run_count": 150,
+      "production_hashes": {
+        "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+        "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+        "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+      },
+      "nightly_comparable_to_latest": true,
+      "observatory_orchestration_hash": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "counterfactual_branch_count": 33,
+      "deterministic_replay_observed": true,
+      "tests": {
+        "passed": 26,
+        "failed": 0,
+        "blocked": 0,
+        "not_run": 0
+      },
+      "quarantine_notes": []
+    }
+  ],
+  "totals": {
+    "daily_logs": 7,
+    "nightly_runs": 1050,
+    "new_pending_review": 66,
+    "metadata_screened_relevant": 34,
+    "approved": 0,
+    "query_errors": 1,
+    "distinct_findings": 9
+  },
+  "quarantine_policy": "Only identical engine/data/nightly hashes support pooled nightly claims. Observatory version changes and missing counterfactuals remain explicitly scoped rather than hidden."
+}

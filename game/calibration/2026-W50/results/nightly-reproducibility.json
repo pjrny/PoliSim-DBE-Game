@@ -1,0 +1,86 @@
+{
+  "week": "2026-W50",
+  "daily_count": 7,
+  "total_runs": 1050,
+  "expected_runs": 1050,
+  "reference_production_hashes": {
+    "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+    "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+    "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+  },
+  "all_nightly_sources_comparable": true,
+  "all_daily_batches_complete": true,
+  "all_repeat_comparisons_150": true,
+  "decision_trace_mismatches": 0,
+  "runs_with_scalar_end_state_differences": 0,
+  "largest_absolute_numeric_difference": 0,
+  "largest_relative_numeric_difference": 0,
+  "noop_debt_gdp_delta_points": {
+    "2026-12-08": {
+      "gfc2008": 49.579386243876,
+      "realign2016": 71.69524602090934,
+      "dbe2030": 98.8151200063619
+    },
+    "2026-12-09": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "2026-12-10": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "2026-12-11": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "2026-12-12": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "2026-12-13": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "2026-12-14": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    }
+  },
+  "flags_by_date": {
+    "2026-12-08": {
+      "B": 1,
+      "C": 150
+    },
+    "2026-12-09": {
+      "B": 1,
+      "C": 150
+    },
+    "2026-12-10": {
+      "B": 1,
+      "C": 150
+    },
+    "2026-12-11": {
+      "B": 1,
+      "C": 150
+    },
+    "2026-12-12": {
+      "C": 150,
+      "B": 1
+    },
+    "2026-12-13": {
+      "B": 1,
+      "C": 150
+    },
+    "2026-12-14": {
+      "B": 1,
+      "C": 150
+    }
+  },
+  "deterministic_nightly_replay_established": true
+}

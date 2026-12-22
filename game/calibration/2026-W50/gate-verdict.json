@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "week": "2026-W50",
+  "generated_at": "2026-12-18T16:49:57.648822Z",
+  "overall": "needs_more_evidence",
+  "candidate": null,
+  "gates": {
+    "seven_complete_daily_logs": {
+      "status": "passed",
+      "evidence": "evidence-index.json"
+    },
+    "comparable_nightly_sources": {
+      "status": "passed",
+      "evidence": "results/nightly-reproducibility.json"
+    },
+    "nightly_reproducibility": {
+      "status": "passed",
+      "evidence": "results/nightly-reproducibility.json"
+    },
+    "latest_structural_suites": {
+      "status": "passed",
+      "evidence": "game/audits/2026-12-14/release-checks/verification.json"
+    },
+    "counterfactual_isolation_and_debt_checks": {
+      "status": "passed",
+      "limitation": "The diagnostic horizon is 12 turns, not a full-lag policy evaluation.",
+      "evidence": "game/observatory/reports/2026-12-14/counterfactuals.json"
+    },
+    "cadence_and_small_perturbations": {
+      "status": "passed",
+      "evidence": "game/observatory/reports/2026-12-14/cadence_perturbations.json"
+    },
+    "real_browser_offline_controls": {
+      "status": "passed",
+      "evidence": "game/audits/2026-12-14/release-checks/test_browser_controls.txt"
+    },
+    "multi_era_candidate_improvement": {
+      "status": "not_applicable",
+      "reason": "No mechanics candidate was implemented."
+    },
+    "untouched_empirical_holdout": {
+      "status": "blocked",
+      "reason": "Annual observations through 2024 were inspected; no pristine holdout exists."
+    },
+    "full_lag_counterfactual_horizon": {
+      "status": "blocked",
+      "reason": "Only the 12-turn diagnostic window ran; full-lag promotion evidence is absent."
+    },
+    "candidate_patch": {
+      "status": "not_applicable",
+      "reason": "No production change is justified by the current evidence."
+    },
+    "legal_formal": {
+      "status": "not_applicable",
+      "reason": "No legal, statutory, tax, or formal module changed."
+    },
+    "runtime_conformance": {
+      "status": "not_applicable",
+      "reason": "No runtime mechanic changed."
+    },
+    "empirical_calibration": {
+      "status": "blocked",
+      "reason": "Inspected references and missing full-lag/holdout evidence block promotion."
+    }
+  },
+  "unsupported_claims": [
+    "empirical validation",
+    "causal identification",
+    "release availability",
+    "Lean verification of empirical or runtime behavior",
+    "GitHub synchronization or publication"
+  ]
+}

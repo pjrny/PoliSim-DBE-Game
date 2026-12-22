@@ -1,0 +1,10 @@
+PoliSimDBE/Refinement.lean:32:4: error: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'PoliSimDBE.debtToGDP', and it does not have executable code
+PoliSimDBE/Refinement.lean:48:4: error: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', and it does not have executable code
+✖ [6654/6656] Building PoliSimDBE.Refinement
+trace: .> LEAN_PATH=.\.\.lake/packages\Cli\.lake\build\lib\lean;.\.\.lake/packages\batteries\.lake\build\lib\lean;.\.\.lake/packages\Qq\.lake\build\lib\lean;.\.\.lake/packages\aesop\.lake\build\lib\lean;.\.\.lake/packages\proofwidgets\.lake\build\lib\lean;.\.\.lake/packages\importGraph\.lake\build\lib\lean;.\.\.lake/packages\LeanSearchClient\.lake\build\lib\lean;.\.\.lake/packages\plausible\.lake\build\lib\lean;.\.\.lake/packages\mathlib\.lake\build\lib\lean;.\.\.lake\build\lib\lean c:\Users\oscar\OneDrive\Documents\Kimi\Workspaces\PsyPoliEcoBusSim\repo\game\formal\verification\toolchain\elan-home\toolchains\leanprover--lean4---v4.19.0\bin\lean.exe .\.\.\.\PoliSimDBE\Refinement.lean -R .\.\.\. -o .\.\.lake\build\lib\lean\PoliSimDBE\Refinement.olean -i .\.\.lake\build\lib\lean\PoliSimDBE\Refinement.ilean -c .\.\.lake\build\ir\PoliSimDBE\Refinement.c --json
+error: .\.\.\.\PoliSimDBE\Refinement.lean:32:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'PoliSimDBE.debtToGDP', and it does not have executable code
+error: .\.\.\.\PoliSimDBE\Refinement.lean:48:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', and it does not have executable code
+error: Lean exited with code 1
+Some required builds logged failures:
+- PoliSimDBE.Refinement
+error: build failed

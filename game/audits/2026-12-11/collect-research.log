@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "mode": "foundation",
+  "domain": "labor",
+  "queries": [
+    {
+      "query": "Okun potential GNP original",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 0,
+      "duplicates": 0,
+      "screenedOut": 8
+    },
+    {
+      "query": "labor supply taxes elasticity survey identification",
+      "returned": 8,
+      "new": 7,
+      "relevantNew": 3,
+      "duplicates": 1,
+      "screenedOut": 4
+    }
+  ],
+  "newRecords": 15,
+  "relevantNewRecords": 3,
+  "duplicates": 1,
+  "screenedOut": 12,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

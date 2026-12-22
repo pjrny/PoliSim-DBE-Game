@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T16:49:57.653406Z",
+  "hash_algorithm": "sha256",
+  "source_identity": {
+    "repository": "pjrny/PoliSim-DBE-Game",
+    "branch": "release/v0.8.3-audit (local recovered copy)",
+    "commit": null,
+    "dirty": true,
+    "source_root": "game",
+    "candidate_version": "v0.8.3",
+    "matches_audited_candidate": true
+  },
+  "base_candidate": {
+    "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+    "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+    "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801"
+  },
+  "candidate": null,
+  "outputs": [
+    {
+      "path": "game/calibration/2026-W50/proposal.md",
+      "sha256": "bea31b945d2a2375fdce5b5dcab213f43450caa677c6da2a83046082e2a50d95",
+      "bytes": 2182,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/evidence-index.json",
+      "sha256": "cc6a8ed18399f53bd9ab41c26dba7fe775d34909f40930024de09fd01fafeae0",
+      "bytes": 15354,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/results/deduplicated-findings.json",
+      "sha256": "aa3c8edc69ef994ae645fd6c0a0a16e6019a381528d8b9a608780de2c9838b92",
+      "bytes": 8409,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/results/nightly-reproducibility.json",
+      "sha256": "67ed10cdc35cc18fa2f4c90e24ae18e639bf120f919bf850bd8846fae7fbfb82",
+      "bytes": 2019,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/results/replay-gaps.json",
+      "sha256": "f301d25bdd53fbb816f4d76faba1413ce1b0a97e3ac43150386e953482304d6a",
+      "bytes": 23260,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/results/runtime-summary.json",
+      "sha256": "06d56ea09477e5edd75349f26d964b8455f87bfa11b2bc98a8302045f2c6f0b5",
+      "bytes": 5866,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/gate-verdict.json",
+      "sha256": "22929f6e5dd0f347bed02873b6712713dd35a27d4f46813f7914abe9cdad00e8",
+      "bytes": 2564,
+      "role": "weekly-review-output"
+    },
+    {
+      "path": "game/calibration/2026-W50/review.md",
+      "sha256": "a8a8da621a9bedb7b3e1f06392f012ee9bb7d56beb4701372133d6c5d865dcea",
+      "bytes": 2202,
+      "role": "weekly-review-output"
+    }
+  ],
+  "notes": [
+    "No production source changed; candidate.diff is intentionally absent.",
+    "Weekly evidence does not establish empirical or causal validity."
+  ]
+}

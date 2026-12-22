@@ -1,0 +1,219 @@
+{
+  "week": "2026-W50",
+  "distinct_issue_count": 9,
+  "issues": [
+    {
+      "key": "C",
+      "class": "calibration",
+      "severity": "S1",
+      "occurrence_count": 7,
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "representative_summary": "All 150 nightly runs triggered RULE C; no-op debt/GDP also escalated in every scenario.",
+      "representative_reproduction": "node run_nightly.js 10 2026-12-08 reports; compare each scenario baseline with its exact createGame starting debt/GDP.",
+      "disposition": "weekly_candidate",
+      "summary_variants": [
+        "All 150 nightly runs triggered RULE C; no-op debt/GDP also escalated in every scenario."
+      ],
+      "reproduction_variants": [
+        "node run_nightly.js 10 2026-12-08 reports; compare each scenario baseline with its exact createGame starting debt/GDP.",
+        "Run the recorded nightly command and inspect summary.md and traces.json."
+      ],
+      "dispositions": [
+        "weekly_candidate"
+      ]
+    },
+    {
+      "key": "HOLDOUT",
+      "class": "evidence",
+      "severity": "S1",
+      "occurrence_count": 7,
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "representative_summary": "No pristine empirical holdout exists through 2024; replay scores are in-sample diagnostics.",
+      "representative_reproduction": "Read the calibrationDisclosure in observatory/reports/2026-12-08/accuracy.json.",
+      "disposition": "weekly_candidate",
+      "summary_variants": [
+        "No pristine empirical holdout exists through 2024; replay scores are in-sample diagnostics."
+      ],
+      "reproduction_variants": [
+        "Read the calibrationDisclosure in observatory/reports/2026-12-08/accuracy.json.",
+        "Read calibrationDisclosure in the dated accuracy.json."
+      ],
+      "dispositions": [
+        "weekly_candidate",
+        "document_only"
+      ]
+    },
+    {
+      "key": "B",
+      "class": "inference",
+      "severity": "S2",
+      "occurrence_count": 7,
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "representative_summary": "The remaining RULE B window is a diagnostic screen, not an isolated real-world policy effect.",
+      "representative_reproduction": "Inspect the RULE B entry in reports/2026-12-08/summary.md and all trace decisions/events in the stated window before attribution.",
+      "disposition": "reproduce",
+      "summary_variants": [
+        "The remaining RULE B window is a diagnostic screen, not an isolated real-world policy effect.",
+        "1 RULE B policy-window association remains a screening signal, not a causal estimate.",
+        "One RULE B policy-window association remains a screening signal, not a causal estimate."
+      ],
+      "reproduction_variants": [
+        "Inspect the RULE B entry in reports/2026-12-08/summary.md and all trace decisions/events in the stated window before attribution.",
+        "Inspect realign2016/nationalist/s2 and isolate frozen co-decisions before attribution."
+      ],
+      "dispositions": [
+        "reproduce"
+      ]
+    },
+    {
+      "key": "ACCURACY-PATH",
+      "class": "test_infrastructure",
+      "severity": "S2",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-12"
+      ],
+      "representative_summary": "Accuracy orchestration failed after replay because a relative --game-root reached counterfactual module loading unresolved.",
+      "representative_reproduction": "node run_accuracy.js --date 2026-12-12 --game-root .. from game/observatory.",
+      "disposition": "release_blocker",
+      "summary_variants": [
+        "Accuracy orchestration failed after replay because a relative --game-root reached counterfactual module loading unresolved."
+      ],
+      "reproduction_variants": [
+        "node run_accuracy.js --date 2026-12-12 --game-root .. from game/observatory."
+      ],
+      "dispositions": [
+        "release_blocker"
+      ]
+    },
+    {
+      "key": "CAP",
+      "class": "implementation",
+      "severity": "S2",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-08"
+      ],
+      "representative_summary": "The homelessness floor now precedes realized deltas consumed by immigrant approval and sentiment.",
+      "representative_reproduction": "Run test.js section (ii-b) binding-floor regression.",
+      "disposition": "resolved",
+      "summary_variants": [
+        "The homelessness floor now precedes realized deltas consumed by immigrant approval and sentiment."
+      ],
+      "reproduction_variants": [
+        "Run test.js section (ii-b) binding-floor regression."
+      ],
+      "dispositions": [
+        "resolved"
+      ]
+    },
+    {
+      "key": "FD",
+      "class": "accounting_contract",
+      "severity": "S2",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-08"
+      ],
+      "representative_summary": "Freedom Dividend copy now discloses outlays +2.9% GDP, zero automatic added revenue, and no automatic VAT enactment.",
+      "representative_reproduction": "Run test.js section (ii-b); inspect the Act and separate Tax Reform behavior.",
+      "disposition": "resolved",
+      "summary_variants": [
+        "Freedom Dividend copy now discloses outlays +2.9% GDP, zero automatic added revenue, and no automatic VAT enactment."
+      ],
+      "reproduction_variants": [
+        "Run test.js section (ii-b); inspect the Act and separate Tax Reform behavior."
+      ],
+      "dispositions": [
+        "resolved"
+      ]
+    },
+    {
+      "key": "PATHS",
+      "class": "test_infrastructure",
+      "severity": "S2",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-08"
+      ],
+      "representative_summary": "Campaign, Observatory, dependency, and browser portability defects were corrected and rerun.",
+      "representative_reproduction": "Run npm run test:release and the archived Observatory Python unittest command.",
+      "disposition": "resolved",
+      "summary_variants": [
+        "Campaign, Observatory, dependency, and browser portability defects were corrected and rerun."
+      ],
+      "reproduction_variants": [
+        "Run npm run test:release and the archived Observatory Python unittest command."
+      ],
+      "dispositions": [
+        "resolved"
+      ]
+    },
+    {
+      "key": "REFINEMENT",
+      "class": "design_limitation",
+      "severity": "S2",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-08"
+      ],
+      "representative_summary": "Lean real-number invariants do not establish JavaScript floating-point equivalence or empirical policy validity.",
+      "representative_reproduction": "Read formal/PROOF_ROADMAP.md and the recorded Lean verification status.",
+      "disposition": "document_only",
+      "summary_variants": [
+        "Lean real-number invariants do not establish JavaScript floating-point equivalence or empirical policy validity."
+      ],
+      "reproduction_variants": [
+        "Read formal/PROOF_ROADMAP.md and the recorded Lean verification status."
+      ],
+      "dispositions": [
+        "document_only"
+      ]
+    },
+    {
+      "key": "RESEARCH-429",
+      "class": "evidence",
+      "severity": "S3",
+      "occurrence_count": 1,
+      "dates": [
+        "2026-12-12"
+      ],
+      "representative_summary": "One Crossref query was rate-limited; collection yield is inconclusive and no record was approved.",
+      "representative_reproduction": "Read the dated collect-research log; do not retry in a tight loop.",
+      "disposition": "daily_monitor",
+      "summary_variants": [
+        "One Crossref query was rate-limited; collection yield is inconclusive and no record was approved."
+      ],
+      "reproduction_variants": [
+        "Read the dated collect-research log; do not retry in a tight loop."
+      ],
+      "dispositions": [
+        "daily_monitor"
+      ]
+    }
+  ]
+}

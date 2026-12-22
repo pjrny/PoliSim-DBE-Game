@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "fixtureVersion": "refinement-v1",
+  "independentAuthorship": "Expected values are authored independently of production equations and validated with Python decimal arithmetic; JavaScript conformance uses the actual runtime with explicit floating-point tolerances.",
+  "scope": "Legal/formal correctness, JavaScript conformance, and empirical calibration remain separate gates.",
+  "budgetAggregation": {
+    "categories": ["health", "education", "science"],
+    "amounts": {"health": "12.50", "education": "7.25", "science": "1.25"},
+    "expectedTotal": "21.00",
+    "subcategories": {"health": ["10.00", "2.50"], "education": ["5.00", "2.25"], "science": ["1.25"]},
+    "overlappingCategoryControl": ["health", "health"],
+    "overlapAllowedAsDisjoint": false
+  },
+  "debtRatio": {
+    "debtBn": "100", "deficitBnAnnual": "50", "dtYears": "0.25",
+    "realGdpBn": "200", "priceIndex": "1.25", "expectedNominalGdpBn": "250",
+    "expectedNextDebtBn": "112.5", "expectedDebtToGDP": "45"
+  },
+  "cadence": {
+    "year": 2020, "annualFlow": "1461", "daysPerGregorianMeanYear": "365.2425",
+    "quarters": [
+      {"start": "2020-01-01T12:00:00.000Z", "end": "2020-04-01T12:00:00.000Z", "days": 91, "expectedFlow": "364.00747448612907862584447319246801782377461549518"},
+      {"start": "2020-04-01T12:00:00.000Z", "end": "2020-07-01T12:00:00.000Z", "days": 91, "expectedFlow": "364.00747448612907862584447319246801782377461549518"},
+      {"start": "2020-07-01T12:00:00.000Z", "end": "2020-10-01T12:00:00.000Z", "days": 92, "expectedFlow": "368.00755662333928828107353333744019384381609478634"},
+      {"start": "2020-10-01T12:00:00.000Z", "end": "2021-01-01T12:00:00.000Z", "days": 92, "expectedFlow": "368.00755662333928828107353333744019384381609478634"}
+    ],
+    "yearStart": "2020-01-01T12:00:00.000Z", "yearEnd": "2021-01-01T12:00:00.000Z", "yearDays": 366, "expectedYearFlow": "1464.0300622189367338138360130598164233351814205631",
+    "expectedMonthlyDaysSum": 366, "expectedWeeklyDaysSum": 366
+  },
+  "postClamp": {
+    "policy": "infra", "min": 0, "max": 3, "step": 0.25, "before": 0,
+    "requests": [
+      {"requested": 0.26, "expectedRealized": 0.25, "expectedAccepted": true},
+      {"requested": 0.0125, "expectedRealized": 0, "expectedAccepted": false},
+      {"requested": -0.1, "expectedRealized": 0, "expectedAccepted": false},
+      {"requested": 4, "expectedRealized": 3, "expectedAccepted": true}
+    ]
+  },
+  "replay": {
+    "scenario": "gfc2008", "persona": "statesman", "seed": "s0", "turns": 2,
+    "canonicalInputA": {"b": 2, "a": 1}, "canonicalInputB": {"a": 1, "b": 2},
+    "expectedCanonical": "{\"a\":1,\"b\":2}",
+    "canonicalFields": ["decision:budget", "turn:1", "value:1.1"], "expectedFields": "decision:budget,turn:1,value:1.1",
+    "expectedTraceSha256": "d9b512f8180d7bb101d3f08b083a1e4fe57d8195c1c752d0da11868e523329ec",
+    "traceSerialization": "JSON.stringify(result.trace), without canonical key sorting; canonical key ordering is tested separately"
+  },
+  "gates": {"legalFormal": "separate", "javascriptConformance": "separate", "empiricalCalibration": "not_established", "externalLegalTax": "not_applicable_no_legal_or_tax_mechanics_changed"}
+}
