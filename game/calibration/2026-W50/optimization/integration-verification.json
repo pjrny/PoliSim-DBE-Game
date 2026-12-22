@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T17:05:33.236213Z",
+  "passed": true,
+  "integrated_command_exit_code": 0,
+  "integrated_duration_seconds": 0.515,
+  "file_count": 91,
+  "expected_file_count": 91,
+  "failed_files": 0,
+  "baseline_status_mismatches": [],
+  "production_pin_mismatches": [],
+  "production_hashes": {
+    "game/js/engine.js": {
+      "expected": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "actual": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "matches": true
+    },
+    "game/js/data.js": {
+      "expected": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "actual": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "matches": true
+    },
+    "game/run_nightly.js": {
+      "expected": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "actual": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "matches": true
+    },
+    "game/replay_historical_decisions.js": {
+      "expected": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "actual": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "matches": true
+    },
+    "game/observatory/run_accuracy.js": {
+      "expected": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "actual": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "matches": true
+    },
+    "game/observatory/lib/counterfactuals.js": {
+      "expected": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "actual": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "matches": true
+    },
+    "game/observatory/lib/error_scorer.js": {
+      "expected": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "actual": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "matches": true
+    },
+    "game/observatory/lib/promotion_gates.js": {
+      "expected": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "actual": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "matches": true
+    },
+    "game/observatory/scripts/collect_research.py": {
+      "expected": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "actual": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "matches": true
+    },
+    "game/observatory/scripts/build_deck_data.py": {
+      "expected": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "actual": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "matches": true
+    },
+    "game/package-lock.json": {
+      "expected": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+      "actual": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+      "matches": true
+    }
+  },
+  "integrated_orchestrator": {
+    "path": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\run_daily_backlog.py",
+    "sha256": "179ac2478ae904a622346e70c5ca347a6508c78e9f2499d981d711987a483044"
+  },
+  "batch_checker": {
+    "path": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\batch_syntax_check.js",
+    "sha256": "cfa54a31046c89574ddfa359a90e0f974df8546265110409cc683a0c6ef319ac"
+  },
+  "commands": [
+    {
+      "name": "syntax-batch",
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\batch_syntax_check.js",
+        "--files",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\calibration\\2026-W50\\optimization\\integrated-smoke\\syntax-inventory.json",
+        "--output",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\calibration\\2026-W50\\optimization\\integrated-smoke\\syntax-check.json"
+      ],
+      "cwd": "game",
+      "started_at": "2026-12-18T17:05:32.574757Z",
+      "finished_at": "2026-12-18T17:05:33.093048Z",
+      "exit_code": 0,
+      "duration_seconds": 0.515,
+      "log_path": "game/calibration/2026-W50/optimization/integrated-smoke/syntax-batch.log",
+      "log_sha256": "803c6479744003600972c4d27e828e31c034a693819af867c9f47a7de8e38e6e",
+      "launcher_error": null
+    }
+  ],
+  "scope": "The integrated function was smoke-tested in isolation; daily diagnostics were not rerun and dated evidence was not overwritten."
+}

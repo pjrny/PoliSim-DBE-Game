@@ -1,0 +1,335 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T15:58:18.454194Z",
+  "hash_algorithm": "sha256",
+  "source_identity": {
+    "repository": "pjrny/PoliSim-DBE-Game",
+    "branch": "release/v0.8.3-audit (local recovered copy)",
+    "commit": null,
+    "dirty": true,
+    "source_root": "game",
+    "candidate_version": "v0.8.3",
+    "matches_audited_candidate": true,
+    "commit_note": "Local source-only recovery; no Git metadata was copied. Audited source pins are authoritative."
+  },
+  "files": [
+    {
+      "path": "game/js/engine.js",
+      "bytes": 176332,
+      "sha256": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/js/data.js",
+      "bytes": 63422,
+      "sha256": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/run_nightly.js",
+      "bytes": 71887,
+      "sha256": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/replay_historical_decisions.js",
+      "bytes": 50653,
+      "sha256": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/run_accuracy.js",
+      "bytes": 17598,
+      "sha256": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/counterfactuals.js",
+      "bytes": 14176,
+      "sha256": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/error_scorer.js",
+      "bytes": 7103,
+      "sha256": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/promotion_gates.js",
+      "bytes": 13880,
+      "sha256": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/scripts/collect_research.py",
+      "bytes": 18109,
+      "sha256": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/scripts/build_deck_data.py",
+      "bytes": 9882,
+      "sha256": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/package-lock.json",
+      "bytes": 3518,
+      "sha256": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/diagnostic_runtime.js",
+      "bytes": 5705,
+      "sha256": "2aecf34def038d26d41408815bbd25544ad737db84add84cb684735644e49abc",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/official_references.js",
+      "bytes": 4382,
+      "sha256": "df8ffd821f369101909a400dc8fab09f1788704e40d5f279e1333a5ea22c2c1f",
+      "role": "production-or-verification-source"
+    },
+    {
+      "path": "game/observatory/lib/projection_statistics.js",
+      "bytes": 4092,
+      "sha256": "500a12016fe5f98ea8fba53e3aa9a344b4a1321393773b9c1a6125efa5387c45",
+      "role": "production-or-verification-source"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "game/observatory/data/historical_decision_coverage.json",
+      "sha256": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "bytes": 51312,
+      "media_type": "application/json",
+      "role": "research-or-replay-input"
+    },
+    {
+      "path": "game/observatory/data/foundations.json",
+      "sha256": "3682a00bc4c4878f9792998747fb54ee180669337947560f81ee7584e1fadeb1",
+      "bytes": 82625,
+      "media_type": "application/json",
+      "role": "research-or-replay-input"
+    },
+    {
+      "path": "game/observatory/data/discovered_online.json",
+      "sha256": "c329018083ceb1d28a2f3561d1d1653d703e7a96bef1ffcc0439c8afe3f3d07b",
+      "bytes": 179683,
+      "media_type": "application/json",
+      "role": "research-or-replay-input"
+    },
+    {
+      "path": "game/observatory/data/discovery_state.json",
+      "sha256": "3a269ca7605a96a1b0445a27c9894909212c375d1f20c6f289e54e0b0fd48d37",
+      "bytes": 6195,
+      "media_type": "application/json",
+      "role": "research-or-replay-input"
+    },
+    {
+      "path": "game/observatory/data/observatory_data.js",
+      "sha256": "610abf4df7228b59ab5a25c189c7a66b6c8e8ef8e21feaff411497c912f98ba1",
+      "bytes": 608999,
+      "media_type": "application/javascript",
+      "role": "research-or-replay-input"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "game/reports/2026-12-14/traces.json",
+      "sha256": "e880a5380bc138cbd5741c498e2913fa0572f375e6cf0f622ef13581a7a59382",
+      "bytes": 11506572,
+      "media_type": "application/json",
+      "role": "nightly-data-of-record-local"
+    },
+    {
+      "path": "game/reports/2026-12-14/summary.md",
+      "sha256": "0ab2594963298c7046d9253231184e55fdfa2280eb2a08666a25239d003307f0",
+      "bytes": 8144,
+      "media_type": "text/markdown",
+      "role": "nightly-digest"
+    },
+    {
+      "path": "game/reports/2026-12-14/meta.json",
+      "sha256": "193bd2455078b427bf006acc08d9b7f8056712a433603b5513df6822b428faca",
+      "bytes": 243,
+      "media_type": "application/json",
+      "role": "nightly-metadata"
+    },
+    {
+      "path": "game/reports/2026-12-14/report.html",
+      "sha256": "f5237bab956b1f7c6f525f032077fda4de4738e73ec8c72ea1dbcf340c6d2a9a",
+      "bytes": 776888,
+      "media_type": "text/html",
+      "role": "nightly-full-report"
+    },
+    {
+      "path": "game/reports/2026-12-14/report-committed.html",
+      "sha256": "af6a7034e5b57c097404b7352e624371bcb68de810aef1635b4c8efddd96a060",
+      "bytes": 30862,
+      "media_type": "text/html",
+      "role": "nightly-compact-report"
+    },
+    {
+      "path": "game/audits/2026-12-14/reproducibility-reports/2026-12-14/traces.json",
+      "sha256": "e880a5380bc138cbd5741c498e2913fa0572f375e6cf0f622ef13581a7a59382",
+      "bytes": 11506572,
+      "media_type": "application/json",
+      "role": "same-source-repeat-traces-local"
+    },
+    {
+      "path": "game/audits/2026-12-14/nightly-comparison.json",
+      "sha256": "079ef5d8afb21ce6d01d0d4e0462312bbe81f4bf2c4b22695c97aba7313f8323",
+      "bytes": 2251,
+      "media_type": "application/json",
+      "role": "cross-run-reproducibility"
+    },
+    {
+      "path": "game/audits/2026-12-14/release-checks/verification.json",
+      "sha256": "6e4e8acb110924522a4d790d941b84f08beedc5c6d85902df0cd907dcf9dba9f",
+      "bytes": 11082,
+      "media_type": "application/json",
+      "role": "structural-test-ledger"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/accuracy.json",
+      "sha256": "29ad6b4a13ed786cbdaff760f97c8887153a78726e6a18d5ee033b32eb8282ea",
+      "bytes": 24481,
+      "media_type": "application/json",
+      "role": "historical-replay-scores"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/accuracy.md",
+      "sha256": "489bb2c2fc26af33c6d8b5672d0c1fee54a7c94baa22a9394e6e59236fa1419d",
+      "bytes": 15934,
+      "media_type": "text/markdown",
+      "role": "historical-replay-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/replay_historical_decisions.json",
+      "sha256": "229bbaba7aea6c1157daa7fc9d789842ef7b8103a37720cc7d14b9c18005beed",
+      "bytes": 212829,
+      "media_type": "application/json",
+      "role": "historical-replay-data"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/historical_decision_coverage.json",
+      "sha256": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "bytes": 51312,
+      "media_type": "application/json",
+      "role": "coverage-input-snapshot"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/counterfactuals.json",
+      "sha256": "6f9739f5028e96e72f9c8d15cbfea9679125cc0dffc1a7e779a549a810e7e988",
+      "bytes": 141369,
+      "media_type": "application/json",
+      "role": "paired-counterfactuals"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/counterfactuals_trajectories.json",
+      "sha256": "dbfae8cc1b50bb4a54625c6abb846dff2d13cbf13aa9fc8aa87f086f1dbe44d5",
+      "bytes": 576223,
+      "media_type": "application/json",
+      "role": "counterfactual-trajectories"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/promotion_gate_tests.json",
+      "sha256": "2b4787703c2f32c68b4aae2de6afd7dd9e13983f31e13a180559df6b4cccfce2",
+      "bytes": 3224,
+      "media_type": "application/json",
+      "role": "promotion-gate-negative-controls"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/monte_carlo.json",
+      "sha256": "29759eda1c78bac369048398dbf943874dac62beffc65f5806c8ae8390e4b99b",
+      "bytes": 322056,
+      "media_type": "application/json",
+      "role": "monte-carlo-scenario-quantiles"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/monte_carlo_samples.json",
+      "sha256": "1ed5554d07c2640f9ee46668a269c318e4a5c2a24ed77eb3f582227c736da9b9",
+      "bytes": 4634560,
+      "media_type": "application/json",
+      "role": "monte-carlo-raw-ledger-local"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/monte_carlo_summary.csv",
+      "sha256": "a3e308640f25fcfc4c53d38f91c8742b2f33d8d952c4154b2927b91ec6832c9a",
+      "bytes": 72590,
+      "media_type": "text/csv",
+      "role": "monte-carlo-summary-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/monte_carlo.md",
+      "sha256": "236fa4d9f4a05b3648458d4acd5d7d41acbfb464e64280c20703adb4688d56a6",
+      "bytes": 20653,
+      "media_type": "text/markdown",
+      "role": "monte-carlo-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/cadence_perturbations.json",
+      "sha256": "12cb9663b7bf082344ac6b079dee51de874be2fa4a2210d32e93af4248f310be",
+      "bytes": 67106,
+      "media_type": "application/json",
+      "role": "cadence-perturbation-results"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/cadence_trajectories.json",
+      "sha256": "d2b08b33b5146d2e3ef3dda7e22eded3d4732746a792d39b055d94e5dcbb1cc5",
+      "bytes": 194482,
+      "media_type": "application/json",
+      "role": "cadence-full-trajectories-local"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/cadence_perturbations.csv",
+      "sha256": "45df5049123b0b74768edb19c983c5610a29f28ed4fd2f46812bf777d84e6be6",
+      "bytes": 12263,
+      "media_type": "text/csv",
+      "role": "cadence-summary-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/cadence_perturbations.md",
+      "sha256": "3ec260d24ad7fa829192f48a475e838d1a73cbac912b6feaf7a1e93387795d00",
+      "bytes": 1434,
+      "media_type": "text/markdown",
+      "role": "cadence-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/research_priority_queue.json",
+      "sha256": "3ea30c38b21249d5ffc66b2da5af4c4a552681c8a08df2b2214f4ec369af7538",
+      "bytes": 82811,
+      "media_type": "application/json",
+      "role": "drift-ranked-pending-research-queue"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/research_priority_queue.csv",
+      "sha256": "be3b904c868f6f408e6a5912442e3373b5477f63a90b621deedb505ed2dc53f1",
+      "bytes": 1661,
+      "media_type": "text/csv",
+      "role": "research-queue-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-14/research_priority_queue.md",
+      "sha256": "4b3f4777e5c61fb08c1d990edbb70c94ffba588a762fee50178d6be18bcc3c79",
+      "bytes": 1156,
+      "media_type": "text/markdown",
+      "role": "research-queue-digest"
+    },
+    {
+      "path": "game/observatory/data/observatory_data.js",
+      "sha256": "610abf4df7228b59ab5a25c189c7a66b6c8e8ef8e21feaff411497c912f98ba1",
+      "bytes": 608999,
+      "media_type": "application/javascript",
+      "role": "compiled-observatory-payload"
+    }
+  ],
+  "notes": [
+    "Catch-up diagnostics for the scheduled date were executed on 2026-12-18 in America/Chicago.",
+    "A hash binds bytes, not empirical validity. No production mechanics or coefficients were edited.",
+    "Monte Carlo quantiles use authored diagnostic priors and are not empirical confidence intervals.",
+    "Raw traces and sampled ledgers remain local artifacts; compact summaries and hashes are preserved."
+  ]
+}

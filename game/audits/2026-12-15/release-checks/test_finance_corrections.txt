@@ -1,0 +1,53 @@
+=== PoliSim-DBE v0.8.1 Fiscal Corrections Tests ===
+
+(C1) Basic PAC receipt: OK
+(C2) Per-receipt cap atomic rejection: OK
+(C3) Annual cap atomic rejection: OK
+(C4) Year/cadence reset: OK
+(C5) Court modifier isolation: OK
+(C6) Source multipliers: OK
+(C7) Invalid input rejection: OK
+(C8) Legacy PAC migration: OK
+(C9) Treasury establishment: OK
+(C10) Treasury opposition gating: OK
+(C11) Treasury legal funding routes: OK
+(C12) Treasury debt issuance: OK
+(C13) Treasury net cash-flow reconciliation: OK
+(C14) Treasury legacy migration: OK
+(C15) VAT partial replacement: OK
+(C16) VAT full replacement: OK
+(C17) VAT restoration: OK
+(C18) No double-counting in full replacement: OK
+(C19) Transition cost once-only: OK
+(C20) Legacy VAT backward compatibility: OK
+(C21) Tax replacement status detail: OK
+(C22) Determinism and finite checks: OK
+(C23) Repeated PAC receipt rejection: OK (succeeded 8/10)
+(C24) Treasury annual debt cap reset: OK
+(C25) Baseline aggregateTaxRevenue at $14715.1bn GDP:
+      totalGrossRevenue=1615.0bn
+      totalNetRevenue=1175.7bn
+      totalDedicated=0.0bn
+      individual_income: gross=468.7 net=351.5
+      corporate_income: gross=293.6 net=173.2
+      social_security: gross=638.6 net=504.5
+      medicare_payroll: gross=149.4 net=121.0
+      estate_gift: gross=29.4 net=6.8
+      excise: gross=35.3 net=18.7
+      vice: gross=0.0 net=0.0
+      sales_tax: gross=0.0 net=0.0
+      property: gross=0.0 net=0.0
+(C25) Baseline revenue documented (units: $bn)
+(C26) Treasury debt ceiling uses authoritative debt: OK
+(C27) VAT transition cost ledger booking: OK
+(C28) oneTime cadence and expiry: OK
+(C29) VAT transition cost hits budget/deficit/debt: OK
+(C30) No post-expiry impact: OK
+(C31) Cadence conservation (quarterly): delivered=1250 vs value=1250 diff=0
+(C31) Cadence conservation (monthly): delivered=1250.0000000000002 vs value=1250 diff=2.2737367544323206e-13
+(C31) Cadence conservation (weekly): delivered=1250.0000000000048 vs value=1250 diff=4.774847184307873e-12
+(C32) Preview purity: OK
+(C33) Sub-year one-time entry: OK
+
+=== Fiscal Corrections Test Summary ===
+All fiscal correction checks passed ✔

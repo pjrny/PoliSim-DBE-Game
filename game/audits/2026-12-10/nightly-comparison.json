@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-18T16:10:24.258457Z",
+  "runDate": "2026-12-10",
+  "previousDate": "2026-12-09",
+  "source": {
+    "productionPins": {
+      "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+      "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+      "game/replay_historical_decisions.js": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+      "game/observatory/run_accuracy.js": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+      "game/observatory/lib/counterfactuals.js": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+      "game/observatory/lib/error_scorer.js": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+      "game/observatory/lib/promotion_gates.js": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+      "game/observatory/scripts/collect_research.py": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+      "game/observatory/scripts/build_deck_data.py": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+      "game/package-lock.json": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2"
+    },
+    "catchUpExecutionDate": "2026-12-18"
+  },
+  "mainRepeat": {
+    "compared_runs": 150,
+    "missing_run_keys": [],
+    "decision_trace_mismatches": [],
+    "s_track_mismatches": [],
+    "event_subsequence_mismatches": [],
+    "end_state_exact_mismatch_runs": [],
+    "runs_with_scalar_end_state_differences": 0,
+    "largest_absolute_numeric_difference": 0.0,
+    "largest_relative_numeric_difference": 0.0
+  },
+  "mainPrevious": {
+    "compared_runs": 150,
+    "missing_run_keys": [],
+    "decision_trace_mismatches": [],
+    "s_track_mismatches": [],
+    "event_subsequence_mismatches": [],
+    "end_state_exact_mismatch_runs": [],
+    "runs_with_scalar_end_state_differences": 0,
+    "largest_absolute_numeric_difference": 0.0,
+    "largest_relative_numeric_difference": 0.0
+  },
+  "deterministicReplayVerified": true
+}

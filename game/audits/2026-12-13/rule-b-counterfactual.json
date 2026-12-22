@@ -1,0 +1,3529 @@
+{
+  "runKey": "realign2016/nationalist/s2",
+  "target": {
+    "traceIndex": 56,
+    "decision": {
+      "turn": 15,
+      "move": "act",
+      "detail": {
+        "id": "ubi",
+        "from": "off",
+        "to": "dividend",
+        "cost": 30
+      },
+      "reason": "enact Freedom Dividend Act → Enact $1,000/mo dividend: workers +8 (+22.6), capitalists -10 (-21.1), youth +8 (+16.9) → score 5.95 · upkeep 6 PC×12 (−37.3)"
+    },
+    "horizonStartTurn": 15,
+    "horizonEndTurn": 23
+  },
+  "sourceTraceSha256": "72ac989c08179b1cf3ad3e1b4a63cae3898901c2eceada775ab9c1dfcabcff90",
+  "sourceTraceFnv1a": "92be710b",
+  "window": {
+    "allDecisions": [
+      {
+        "turn": 15,
+        "move": "misinfo",
+        "detail": {
+          "target": "national",
+          "heat": "low"
+        },
+        "reason": "ran misinfo on a national blast: win 0.8 × ethics 0.6, election in 1 turn · heat low"
+      },
+      {
+        "turn": 15,
+        "move": "act",
+        "detail": {
+          "id": "ubi",
+          "from": "off",
+          "to": "dividend",
+          "cost": 30
+        },
+        "reason": "enact Freedom Dividend Act → Enact $1,000/mo dividend: workers +8 (+22.6), capitalists -10 (-21.1), youth +8 (+16.9) → score 5.95 · upkeep 6 PC×12 (−37.3)"
+      },
+      {
+        "turn": 16,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "tech",
+          "industry": "Tech platform lobby"
+        },
+        "reason": "declined Tech platform lobby offer: gain $22M/+14 PC ×darkGate 0.73 (+2.2) vs fallout youth -1, technocrats -1 + inflation drift +0.02/turn, innovation +0.1/turn, trade -0.2/turn (-2.7) → -0.5"
+      },
+      {
+        "turn": 16,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+2) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.42"
+      },
+      {
+        "turn": 16,
+        "move": "budget",
+        "detail": {
+          "cat": "medicare",
+          "from": 1.9,
+          "to": 2,
+          "cost": 2
+        },
+        "reason": "raise budget Medicare → 200%: seniors drift +0.25/qtr (+2.9), outlay +0.27 (-0.7), odPct -0.05 (+0.1) → score 2.15"
+      },
+      {
+        "turn": 16,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.1,
+          "to": 1.2,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 120%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.14 · persona line bias +0.6 · second line of the turn"
+      },
+      {
+        "turn": 17,
+        "move": "event",
+        "detail": {
+          "event": "jan6",
+          "option": "defend-certification"
+        },
+        "reason": "responded to Capitol attack with \"Defend the certification\" (score 4.9 vs silence -6.2)"
+      },
+      {
+        "turn": 17,
+        "move": "event",
+        "detail": {
+          "event": "arp-checks",
+          "option": "celebrate-checks"
+        },
+        "reason": "responded to ARP $1,400 checks with \"Celebrate the checks\" (score 5.1 vs silence -2.9)"
+      },
+      {
+        "turn": 17,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+2) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.41"
+      },
+      {
+        "turn": 17,
+        "move": "lobby_accept",
+        "detail": {
+          "offer": "defense",
+          "industry": "Defense contractors"
+        },
+        "reason": "accepted Defense contractors offer: gain $25M/+12 PC ×darkGate 0.73 (+2.1) vs fallout workers -1 + inflation drift +0.03/turn, military +0.2/turn, trade -0.15/turn (-1) → 1.11"
+      },
+      {
+        "turn": 17,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.2,
+          "to": 1.3,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 130%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.13 · persona line bias +0.6"
+      },
+      {
+        "turn": 17,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1,
+          "to": 1.1,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 110%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.5), demand +0.03 (+0.2) → score 1.25 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 18,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+1.9) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.57"
+      },
+      {
+        "turn": 18,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.3,
+          "to": 1.4,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 140%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.06 · persona line bias +0.6"
+      },
+      {
+        "turn": 18,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.1,
+          "to": 1.2,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 120%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.23 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 19,
+        "move": "event",
+        "detail": {
+          "event": "afghanistan",
+          "option": "condemn-execution"
+        },
+        "reason": "responded to Afghanistan withdrawal with \"Condemn the execution\" (score 4.7 vs silence -3.8)"
+      },
+      {
+        "turn": 19,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "fossil",
+          "industry": "Fossil coalition"
+        },
+        "reason": "declined Fossil coalition offer: gain $25M/+15 PC ×darkGate 0.73 (+2.3) vs fallout workers -2 + inflation drift +0.05/turn, trade -0.3/turn (-4.4) → -2.13"
+      },
+      {
+        "turn": 19,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "tech",
+          "industry": "Tech platform lobby"
+        },
+        "reason": "declined Tech platform lobby offer: gain $22M/+14 PC ×darkGate 0.73 (+2.1) vs fallout youth -1, technocrats -1 + inflation drift +0.02/turn, innovation +0.1/turn, trade -0.2/turn (-2.7) → -0.57"
+      },
+      {
+        "turn": 19,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.4,
+          "to": 1.5,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 150%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2 · persona line bias +0.6"
+      },
+      {
+        "turn": 19,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.2,
+          "to": 1.3,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 130%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.3 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 20,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "ag",
+          "industry": "Agribusiness council"
+        },
+        "reason": "declined Agribusiness council offer: gain $15M/+10 PC ×darkGate 0.73 (+1.5) vs fallout youth -1 + inflation drift +0.04/turn, trade -0.15/turn (-2) → -0.45"
+      },
+      {
+        "turn": 20,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.8) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.36"
+      },
+      {
+        "turn": 20,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.5,
+          "to": 1.6,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 160%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.04 · persona line bias +0.6"
+      },
+      {
+        "turn": 20,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.3,
+          "to": 1.4,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 140%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.24 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 21,
+        "move": "event",
+        "detail": {
+          "event": "ukraine",
+          "option": "stand-with-kyiv"
+        },
+        "reason": "responded to Russia invades Ukraine with \"Stand with Kyiv\" (score 5.1 vs silence -3.3)"
+      },
+      {
+        "turn": 21,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "pharma",
+          "industry": "Pharma roundtable"
+        },
+        "reason": "declined Pharma roundtable offer: gain $20M/+12 PC ×darkGate 0.73 (+1.9) vs fallout seniors -2 + inflation drift +0.04/turn, innovation -0.15/turn (-3.1) → -1.23"
+      },
+      {
+        "turn": 21,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.33"
+      },
+      {
+        "turn": 21,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.6,
+          "to": 1.7,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 170%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.01 · persona line bias +0.6"
+      },
+      {
+        "turn": 21,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.4,
+          "to": 1.5,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 150%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.24 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 22,
+        "move": "event",
+        "detail": {
+          "event": "dobbs",
+          "option": "codify-roe"
+        },
+        "reason": "responded to Dobbs decision with \"Vow to codify Roe\" (score 2 vs silence -4.5)"
+      },
+      {
+        "turn": 22,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.3"
+      },
+      {
+        "turn": 22,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "pharma",
+          "industry": "Pharma roundtable"
+        },
+        "reason": "declined Pharma roundtable offer: gain $20M/+12 PC ×darkGate 0.73 (+1.9) vs fallout seniors -2 + inflation drift +0.04/turn, innovation -0.15/turn (-3.1) → -1.2"
+      },
+      {
+        "turn": 22,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.7,
+          "to": 1.8,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 180%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.12 · persona line bias +0.6"
+      },
+      {
+        "turn": 22,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.5,
+          "to": 1.6,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 160%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.33 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 23,
+        "move": "event",
+        "detail": {
+          "event": "chips-ira",
+          "option": "champion-industrial-policy"
+        },
+        "reason": "responded to CHIPS + IRA signed with \"Champion the industrial policy\" (score 5.5 vs silence -2.5)"
+      },
+      {
+        "turn": 23,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.28"
+      },
+      {
+        "turn": 23,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.8,
+          "to": 1.9,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 190%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 1.95 · persona line bias +0.6"
+      },
+      {
+        "turn": 23,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.6,
+          "to": 1.7,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 170%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.28 · persona line bias -0.4 · second line of the turn"
+      }
+    ],
+    "actsAndSliders": [
+      {
+        "turn": 15,
+        "move": "act",
+        "detail": {
+          "id": "ubi",
+          "from": "off",
+          "to": "dividend",
+          "cost": 30
+        },
+        "reason": "enact Freedom Dividend Act → Enact $1,000/mo dividend: workers +8 (+22.6), capitalists -10 (-21.1), youth +8 (+16.9) → score 5.95 · upkeep 6 PC×12 (−37.3)"
+      }
+    ],
+    "budgets": [
+      {
+        "turn": 16,
+        "move": "budget",
+        "detail": {
+          "cat": "medicare",
+          "from": 1.9,
+          "to": 2,
+          "cost": 2
+        },
+        "reason": "raise budget Medicare → 200%: seniors drift +0.25/qtr (+2.9), outlay +0.27 (-0.7), odPct -0.05 (+0.1) → score 2.15"
+      },
+      {
+        "turn": 16,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.1,
+          "to": 1.2,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 120%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.14 · persona line bias +0.6 · second line of the turn"
+      },
+      {
+        "turn": 17,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.2,
+          "to": 1.3,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 130%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.13 · persona line bias +0.6"
+      },
+      {
+        "turn": 17,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1,
+          "to": 1.1,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 110%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.5), demand +0.03 (+0.2) → score 1.25 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 18,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.3,
+          "to": 1.4,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 140%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.06 · persona line bias +0.6"
+      },
+      {
+        "turn": 18,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.1,
+          "to": 1.2,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 120%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.23 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 19,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.4,
+          "to": 1.5,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 150%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2 · persona line bias +0.6"
+      },
+      {
+        "turn": 19,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.2,
+          "to": 1.3,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 130%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.3 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 20,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.5,
+          "to": 1.6,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 160%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.04 · persona line bias +0.6"
+      },
+      {
+        "turn": 20,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.3,
+          "to": 1.4,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 140%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.24 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 21,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.6,
+          "to": 1.7,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 170%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.01 · persona line bias +0.6"
+      },
+      {
+        "turn": 21,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.4,
+          "to": 1.5,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 150%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.24 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 22,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.7,
+          "to": 1.8,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 180%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 2.12 · persona line bias +0.6"
+      },
+      {
+        "turn": 22,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.5,
+          "to": 1.6,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 160%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.33 · persona line bias -0.4 · second line of the turn"
+      },
+      {
+        "turn": 23,
+        "move": "budget",
+        "detail": {
+          "cat": "veterans",
+          "from": 1.8,
+          "to": 1.9,
+          "cost": 2
+        },
+        "reason": "raise budget Veterans → 190%: religious drift +0.1/qtr (+0.9), workers drift +0.05/qtr (+0.7), outlay +0.03 (-0.1) → score 1.95 · persona line bias +0.6"
+      },
+      {
+        "turn": 23,
+        "move": "budget",
+        "detail": {
+          "cat": "income_security",
+          "from": 1.6,
+          "to": 1.7,
+          "cost": 2
+        },
+        "reason": "raise budget Income Security → 170%: workers drift +0.15/qtr (+2), outlay +0.18 (-0.6), demand +0.03 (+0.2) → score 1.28 · persona line bias -0.4 · second line of the turn"
+      }
+    ],
+    "publicStatementsAndEvents": [
+      {
+        "turn": 17,
+        "move": "event",
+        "detail": {
+          "event": "jan6",
+          "option": "defend-certification"
+        },
+        "reason": "responded to Capitol attack with \"Defend the certification\" (score 4.9 vs silence -6.2)"
+      },
+      {
+        "turn": 17,
+        "move": "event",
+        "detail": {
+          "event": "arp-checks",
+          "option": "celebrate-checks"
+        },
+        "reason": "responded to ARP $1,400 checks with \"Celebrate the checks\" (score 5.1 vs silence -2.9)"
+      },
+      {
+        "turn": 19,
+        "move": "event",
+        "detail": {
+          "event": "afghanistan",
+          "option": "condemn-execution"
+        },
+        "reason": "responded to Afghanistan withdrawal with \"Condemn the execution\" (score 4.7 vs silence -3.8)"
+      },
+      {
+        "turn": 21,
+        "move": "event",
+        "detail": {
+          "event": "ukraine",
+          "option": "stand-with-kyiv"
+        },
+        "reason": "responded to Russia invades Ukraine with \"Stand with Kyiv\" (score 5.1 vs silence -3.3)"
+      },
+      {
+        "turn": 22,
+        "move": "event",
+        "detail": {
+          "event": "dobbs",
+          "option": "codify-roe"
+        },
+        "reason": "responded to Dobbs decision with \"Vow to codify Roe\" (score 2 vs silence -4.5)"
+      },
+      {
+        "turn": 23,
+        "move": "event",
+        "detail": {
+          "event": "chips-ira",
+          "option": "champion-industrial-policy"
+        },
+        "reason": "responded to CHIPS + IRA signed with \"Champion the industrial policy\" (score 5.5 vs silence -2.5)"
+      }
+    ],
+    "otherMoves": [
+      {
+        "turn": 15,
+        "move": "misinfo",
+        "detail": {
+          "target": "national",
+          "heat": "low"
+        },
+        "reason": "ran misinfo on a national blast: win 0.8 × ethics 0.6, election in 1 turn · heat low"
+      },
+      {
+        "turn": 16,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "tech",
+          "industry": "Tech platform lobby"
+        },
+        "reason": "declined Tech platform lobby offer: gain $22M/+14 PC ×darkGate 0.73 (+2.2) vs fallout youth -1, technocrats -1 + inflation drift +0.02/turn, innovation +0.1/turn, trade -0.2/turn (-2.7) → -0.5"
+      },
+      {
+        "turn": 16,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+2) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.42"
+      },
+      {
+        "turn": 17,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+2) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.41"
+      },
+      {
+        "turn": 17,
+        "move": "lobby_accept",
+        "detail": {
+          "offer": "defense",
+          "industry": "Defense contractors"
+        },
+        "reason": "accepted Defense contractors offer: gain $25M/+12 PC ×darkGate 0.73 (+2.1) vs fallout workers -1 + inflation drift +0.03/turn, military +0.2/turn, trade -0.15/turn (-1) → 1.11"
+      },
+      {
+        "turn": 18,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "finance",
+          "industry": "Wall Street PAC"
+        },
+        "reason": "declined Wall Street PAC offer: gain $30M/+10 PC ×darkGate 0.73 (+1.9) vs fallout workers -2 + inflation drift +0.03/turn, fincenter +0.2/turn, trade -0.1/turn (-2.4) → -0.57"
+      },
+      {
+        "turn": 19,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "fossil",
+          "industry": "Fossil coalition"
+        },
+        "reason": "declined Fossil coalition offer: gain $25M/+15 PC ×darkGate 0.73 (+2.3) vs fallout workers -2 + inflation drift +0.05/turn, trade -0.3/turn (-4.4) → -2.13"
+      },
+      {
+        "turn": 19,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "tech",
+          "industry": "Tech platform lobby"
+        },
+        "reason": "declined Tech platform lobby offer: gain $22M/+14 PC ×darkGate 0.73 (+2.1) vs fallout youth -1, technocrats -1 + inflation drift +0.02/turn, innovation +0.1/turn, trade -0.2/turn (-2.7) → -0.57"
+      },
+      {
+        "turn": 20,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "ag",
+          "industry": "Agribusiness council"
+        },
+        "reason": "declined Agribusiness council offer: gain $15M/+10 PC ×darkGate 0.73 (+1.5) vs fallout youth -1 + inflation drift +0.04/turn, trade -0.15/turn (-2) → -0.45"
+      },
+      {
+        "turn": 20,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.8) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.36"
+      },
+      {
+        "turn": 21,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "pharma",
+          "industry": "Pharma roundtable"
+        },
+        "reason": "declined Pharma roundtable offer: gain $20M/+12 PC ×darkGate 0.73 (+1.9) vs fallout seniors -2 + inflation drift +0.04/turn, innovation -0.15/turn (-3.1) → -1.23"
+      },
+      {
+        "turn": 21,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.33"
+      },
+      {
+        "turn": 22,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.3"
+      },
+      {
+        "turn": 22,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "pharma",
+          "industry": "Pharma roundtable"
+        },
+        "reason": "declined Pharma roundtable offer: gain $20M/+12 PC ×darkGate 0.73 (+1.9) vs fallout seniors -2 + inflation drift +0.04/turn, innovation -0.15/turn (-3.1) → -1.2"
+      },
+      {
+        "turn": 23,
+        "move": "lobby_decline",
+        "detail": {
+          "offer": "media",
+          "industry": "Media conglomerates"
+        },
+        "reason": "declined Media conglomerates offer: gain $18M/+12 PC ×darkGate 0.73 (+1.9) vs fallout technocrats -2 + inflation drift +0.02/turn, education -0.1/turn (-2.2) → -0.28"
+      }
+    ]
+  },
+  "isolation": {
+    "controlPreDigest": "edfc6e8804a492cdfb975c7d812655b6a9a1a0005a87cc43bd17aaac7973b789",
+    "treatmentPreDigest": "edfc6e8804a492cdfb975c7d812655b6a9a1a0005a87cc43bd17aaac7973b789",
+    "preDecisionDigestsMatch": true,
+    "immediatePostDecisionTurn": 15,
+    "immediatePostDecisionDigestsDiffer": true,
+    "firstSDifference": {
+      "turn": 16,
+      "control": 51.758671181961944,
+      "treatment": 51.499783646596924,
+      "treatmentMinusControl": -0.2588875353650195,
+      "original": 51.499783646596924,
+      "treatmentMinusOriginal": 0
+    },
+    "allOtherDecisionsFrozenByConstruction": true,
+    "expectedNonTargetDecisionSha256": "67cf1bebc72165a5dd6a570d90fbedf95bf8ef62be807f70ba99d9df9e7b545d",
+    "controlNonTargetDecisionSha256": "67cf1bebc72165a5dd6a570d90fbedf95bf8ef62be807f70ba99d9df9e7b545d",
+    "treatmentNonTargetDecisionSha256": "67cf1bebc72165a5dd6a570d90fbedf95bf8ef62be807f70ba99d9df9e7b545d",
+    "nonTargetSequencesMatch": true,
+    "controlFailures": [],
+    "treatmentFailures": []
+  },
+  "observedOriginal": {
+    "sAtTurn15": 52.745001250340984,
+    "sAtTurn23": 44.73706009996015,
+    "sChange15To23": -8.00794115038083,
+    "sAtTurn60": 49.32164465518339
+  },
+  "pairedResult": {
+    "controlSTurn15": 52.745001250340984,
+    "controlSTurn23": 44.92254711459431,
+    "treatmentSTurn15": 52.745001250340984,
+    "treatmentSTurn23": 44.73706009996015,
+    "controlSChange15To23": -7.822454135746675,
+    "treatmentSChange15To23": -8.00794115038083,
+    "treatmentMinusControlSTurn23": -0.1854870146341554,
+    "treatmentMinusControlSChange15To23": -0.1854870146341554,
+    "endpointDeltas": {
+      "debt_gdp": -3.4856224947426426,
+      "debt_bn": 13039.359093025792,
+      "gdp_nominal": 5562.387059010995,
+      "revenue_bn": 1830.7230266389888,
+      "outlays_bn": 3997.5381682169354,
+      "sentiment": 2.23013340516858,
+      "legitimacy": 2.2530029692526483,
+      "homelessness": 54.834480407931835,
+      "overdoses": 0,
+      "med_income": 10691.499695717823,
+      "S": -0.12710692470095353
+    },
+    "maximumAbsTreatmentMinusOriginalS": 0,
+    "treatmentMatchesOriginalSExactly": true
+  },
+  "limitation": "This is a within-engine paired diagnostic with all non-target recorded decisions frozen and post-decision feedback allowed. It is not real-world causal identification and does not validate the authored policy coefficients.",
+  "sDifferences": [
+    {
+      "turn": 0,
+      "control": 59.55,
+      "treatment": 59.55,
+      "treatmentMinusControl": 0,
+      "original": 59.55,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 1,
+      "control": 56.989778698208966,
+      "treatment": 56.989778698208966,
+      "treatmentMinusControl": 0,
+      "original": 56.989778698208966,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 2,
+      "control": 57.169131075798305,
+      "treatment": 57.169131075798305,
+      "treatmentMinusControl": 0,
+      "original": 57.169131075798305,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 3,
+      "control": 57.09807836243713,
+      "treatment": 57.09807836243713,
+      "treatmentMinusControl": 0,
+      "original": 57.09807836243713,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 4,
+      "control": 56.83516953093882,
+      "treatment": 56.83516953093882,
+      "treatmentMinusControl": 0,
+      "original": 56.83516953093882,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 5,
+      "control": 56.48437873585232,
+      "treatment": 56.48437873585232,
+      "treatmentMinusControl": 0,
+      "original": 56.48437873585232,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 6,
+      "control": 56.10666138748468,
+      "treatment": 56.10666138748468,
+      "treatmentMinusControl": 0,
+      "original": 56.10666138748468,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 7,
+      "control": 55.508708362464034,
+      "treatment": 55.508708362464034,
+      "treatmentMinusControl": 0,
+      "original": 55.508708362464034,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 8,
+      "control": 55.02524172721915,
+      "treatment": 55.02524172721915,
+      "treatmentMinusControl": 0,
+      "original": 55.02524172721915,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 9,
+      "control": 54.36707902030447,
+      "treatment": 54.36707902030447,
+      "treatmentMinusControl": 0,
+      "original": 54.36707902030447,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 10,
+      "control": 53.54553061170609,
+      "treatment": 53.54553061170609,
+      "treatmentMinusControl": 0,
+      "original": 53.54553061170609,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 11,
+      "control": 53.37694333054969,
+      "treatment": 53.37694333054969,
+      "treatmentMinusControl": 0,
+      "original": 53.37694333054969,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 12,
+      "control": 53.40506776822385,
+      "treatment": 53.40506776822385,
+      "treatmentMinusControl": 0,
+      "original": 53.40506776822385,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 13,
+      "control": 52.725373198036,
+      "treatment": 52.725373198036,
+      "treatmentMinusControl": 0,
+      "original": 52.725373198036,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 14,
+      "control": 52.987352304028605,
+      "treatment": 52.987352304028605,
+      "treatmentMinusControl": 0,
+      "original": 52.987352304028605,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 15,
+      "control": 52.745001250340984,
+      "treatment": 52.745001250340984,
+      "treatmentMinusControl": 0,
+      "original": 52.745001250340984,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 16,
+      "control": 51.758671181961944,
+      "treatment": 51.499783646596924,
+      "treatmentMinusControl": -0.2588875353650195,
+      "original": 51.499783646596924,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 17,
+      "control": 50.39216283425732,
+      "treatment": 49.871230941346454,
+      "treatmentMinusControl": -0.5209318929108662,
+      "original": 49.871230941346454,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 18,
+      "control": 49.03818867784524,
+      "treatment": 48.50107817367834,
+      "treatmentMinusControl": -0.537110504166904,
+      "original": 48.50107817367834,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 19,
+      "control": 48.1557265029243,
+      "treatment": 47.59785230706833,
+      "treatmentMinusControl": -0.5578741958559732,
+      "original": 47.59785230706833,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 20,
+      "control": 47.34149128381802,
+      "treatment": 46.76971002519413,
+      "treatmentMinusControl": -0.5717812586238935,
+      "original": 46.76971002519413,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 21,
+      "control": 46.542218401117964,
+      "treatment": 45.95567238900584,
+      "treatmentMinusControl": -0.5865460121121231,
+      "original": 45.95567238900584,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 22,
+      "control": 45.7890632492952,
+      "treatment": 45.206252457633866,
+      "treatmentMinusControl": -0.5828107916613305,
+      "original": 45.206252457633866,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 23,
+      "control": 44.92254711459431,
+      "treatment": 44.73706009996015,
+      "treatmentMinusControl": -0.1854870146341554,
+      "original": 44.73706009996015,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 24,
+      "control": 44.989580832170134,
+      "treatment": 44.836540334150754,
+      "treatmentMinusControl": -0.15304049801937936,
+      "original": 44.836540334150754,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 25,
+      "control": 45.05617999072952,
+      "treatment": 44.93366624933837,
+      "treatmentMinusControl": -0.12251374139114546,
+      "original": 44.93366624933837,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 26,
+      "control": 45.19323354642777,
+      "treatment": 45.102255942135876,
+      "treatmentMinusControl": -0.0909776042918935,
+      "original": 45.102255942135876,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 27,
+      "control": 46.08630039176008,
+      "treatment": 46.02697658303198,
+      "treatmentMinusControl": -0.05932380872810228,
+      "original": 46.02697658303198,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 28,
+      "control": 47.06287541049463,
+      "treatment": 47.01200854079589,
+      "treatmentMinusControl": -0.050866869698737105,
+      "original": 47.01200854079589,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 29,
+      "control": 47.52249328389087,
+      "treatment": 47.46171113519908,
+      "treatmentMinusControl": -0.060782148691785665,
+      "original": 47.46171113519908,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 30,
+      "control": 47.90177578236608,
+      "treatment": 47.819109507212886,
+      "treatmentMinusControl": -0.08266627515319414,
+      "original": 47.819109507212886,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 31,
+      "control": 48.29495043473983,
+      "treatment": 48.1808771581553,
+      "treatmentMinusControl": -0.11407327658453426,
+      "original": 48.1808771581553,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 32,
+      "control": 47.92165968401619,
+      "treatment": 47.61249423578437,
+      "treatmentMinusControl": -0.30916544823182335,
+      "original": 47.61249423578437,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 33,
+      "control": 47.60224529807791,
+      "treatment": 47.17209221661055,
+      "treatmentMinusControl": -0.43015308146735975,
+      "original": 47.17209221661055,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 34,
+      "control": 47.835378898125605,
+      "treatment": 47.40985398358005,
+      "treatmentMinusControl": -0.4255249145455551,
+      "original": 47.40985398358005,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 35,
+      "control": 48.04302485430317,
+      "treatment": 47.62774391617191,
+      "treatmentMinusControl": -0.41528093813126077,
+      "original": 47.62774391617191,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 36,
+      "control": 46.553887060872825,
+      "treatment": 46.15212291630583,
+      "treatmentMinusControl": -0.4017641445669966,
+      "original": 46.15212291630583,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 37,
+      "control": 46.480771677764125,
+      "treatment": 46.09432672763385,
+      "treatmentMinusControl": -0.3864449501302758,
+      "original": 46.09432672763385,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 38,
+      "control": 47.58120168050806,
+      "treatment": 47.210602393188154,
+      "treatmentMinusControl": -0.3705992873199051,
+      "original": 47.210602393188154,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 39,
+      "control": 47.7659380868303,
+      "treatment": 47.381422643032934,
+      "treatmentMinusControl": -0.384515443797369,
+      "original": 47.381422643032934,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 40,
+      "control": 47.88188788109646,
+      "treatment": 47.53898813739765,
+      "treatmentMinusControl": -0.3428997436988084,
+      "original": 47.53898813739765,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 41,
+      "control": 48.01808729020878,
+      "treatment": 47.691656725141065,
+      "treatmentMinusControl": -0.3264305650677173,
+      "original": 47.691656725141065,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 42,
+      "control": 48.135100148829636,
+      "treatment": 47.82936798163061,
+      "treatmentMinusControl": -0.3057321671990252,
+      "original": 47.82936798163061,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 43,
+      "control": 49.037495159159604,
+      "treatment": 48.74160860057504,
+      "treatmentMinusControl": -0.2958865585845629,
+      "original": 48.74160860057504,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 44,
+      "control": 49.91124157069097,
+      "treatment": 49.63013302796882,
+      "treatmentMinusControl": -0.28110854272215136,
+      "original": 49.63013302796882,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 45,
+      "control": 50.27925002671108,
+      "treatment": 50.01380081880595,
+      "treatmentMinusControl": -0.26544920790513515,
+      "original": 50.01380081880595,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 46,
+      "control": 50.749481350654044,
+      "treatment": 50.49392520125181,
+      "treatmentMinusControl": -0.25555614940223137,
+      "original": 50.49392520125181,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 47,
+      "control": 50.39851194579475,
+      "treatment": 50.15254815128517,
+      "treatmentMinusControl": -0.24596379450958494,
+      "original": 50.15254815128517,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 48,
+      "control": 50.116532548604994,
+      "treatment": 49.884001100049005,
+      "treatmentMinusControl": -0.23253144855598862,
+      "original": 49.884001100049005,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 49,
+      "control": 48.82726773352633,
+      "treatment": 48.607379309732856,
+      "treatmentMinusControl": -0.21988842379347062,
+      "original": 48.607379309732856,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 50,
+      "control": 48.97895882456002,
+      "treatment": 48.769620582787624,
+      "treatmentMinusControl": -0.20933824177239302,
+      "original": 48.769620582787624,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 51,
+      "control": 50.2584480066905,
+      "treatment": 50.05726392891125,
+      "treatmentMinusControl": -0.20118407777925285,
+      "original": 50.05726392891125,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 52,
+      "control": 50.55432919078575,
+      "treatment": 50.36434794820734,
+      "treatmentMinusControl": -0.18998124257841198,
+      "original": 50.36434794820734,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 53,
+      "control": 50.96751105465975,
+      "treatment": 50.77822506347276,
+      "treatmentMinusControl": -0.18928599118699196,
+      "original": 50.77822506347276,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 54,
+      "control": 50.89756105145949,
+      "treatment": 50.72677047745631,
+      "treatmentMinusControl": -0.17079057400317765,
+      "original": 50.72677047745631,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 55,
+      "control": 51.56699624687617,
+      "treatment": 51.412823393973525,
+      "treatmentMinusControl": -0.15417285290264715,
+      "original": 51.412823393973525,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 56,
+      "control": 52.112543334700604,
+      "treatment": 51.97783930537221,
+      "treatmentMinusControl": -0.13470402932839676,
+      "original": 51.97783930537221,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 57,
+      "control": 51.8010004259153,
+      "treatment": 51.6860826010781,
+      "treatmentMinusControl": -0.11491782483719959,
+      "original": 51.6860826010781,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 58,
+      "control": 50.98607158856997,
+      "treatment": 50.87960884735305,
+      "treatmentMinusControl": -0.10646274121692301,
+      "original": 50.87960884735305,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 59,
+      "control": 48.86977882397519,
+      "treatment": 48.75402149498715,
+      "treatmentMinusControl": -0.11575732898803892,
+      "original": 48.75402149498715,
+      "treatmentMinusOriginal": 0
+    },
+    {
+      "turn": 60,
+      "control": 49.448751579884345,
+      "treatment": 49.32164465518339,
+      "treatmentMinusControl": -0.12710692470095353,
+      "original": 49.32164465518339,
+      "treatmentMinusOriginal": 0
+    }
+  ],
+  "trajectories": {
+    "control": [
+      {
+        "turn": 0,
+        "year": 2016,
+        "quarter": 4,
+        "S": 59.55,
+        "debtGdp": 104.6,
+        "debtBn": 19967.490434000003,
+        "nominalGdpBn": 19089.379,
+        "primaryDeficitBnAnnual": 0,
+        "interestBnAnnual": 0,
+        "revenueBn": 0,
+        "sentiment": 48,
+        "legitimacy": 58,
+        "homelessness": 550,
+        "overdoses": 63632,
+        "medIncome": 77230
+      },
+      {
+        "turn": 1,
+        "year": 2017,
+        "quarter": 1,
+        "S": 56.989778698208966,
+        "debtGdp": 105.19882269041186,
+        "debtBn": 20263.01979189002,
+        "nominalGdpBn": 19261.641217717595,
+        "primaryDeficitBnAnnual": 157.74919088352272,
+        "interestBnAnnual": 1041.5828257736357,
+        "revenueBn": 3452.4383176680576,
+        "outlaysBn": 4651.770334325216,
+        "sentiment": 37.99707522658372,
+        "legitimacy": 53.06134451118463,
+        "homelessness": 551.0164889629003,
+        "overdoses": 62713.80543091465,
+        "medIncome": 77333.520683126
+      },
+      {
+        "turn": 2,
+        "year": 2017,
+        "quarter": 2,
+        "S": 57.169131075798305,
+        "debtGdp": 105.93782667581519,
+        "debtBn": 20589.483044660905,
+        "nominalGdpBn": 19435.44028675201,
+        "primaryDeficitBnAnnual": 247.18783758823656,
+        "interestBnAnnual": 1063.1226525235197,
+        "revenueBn": 3473.0519282023556,
+        "outlaysBn": 4783.362418314112,
+        "sentiment": 38.552092989391014,
+        "legitimacy": 49.944686464808626,
+        "homelessness": 549.6644462635269,
+        "overdoses": 61952.32014959771,
+        "medIncome": 77480.48882584134
+      },
+      {
+        "turn": 3,
+        "year": 2017,
+        "quarter": 3,
+        "S": 57.09807836243713,
+        "debtGdp": 106.97888340490407,
+        "debtBn": 20981.842384543073,
+        "nominalGdpBn": 19613.069156021156,
+        "primaryDeficitBnAnnual": 469.8407158441464,
+        "interestBnAnnual": 1087.8365254266491,
+        "revenueBn": 3498.0509884891467,
+        "outlaysBn": 5055.728229759942,
+        "sentiment": 39.02657792122341,
+        "legitimacy": 47.19739355465131,
+        "homelessness": 546.0498111866114,
+        "overdoses": 61294.142729061336,
+        "medIncome": 77688.2838620764
+      },
+      {
+        "turn": 4,
+        "year": 2017,
+        "quarter": 4,
+        "S": 56.83516953093882,
+        "debtGdp": 108.25635968471714,
+        "debtBn": 21418.452832788807,
+        "nominalGdpBn": 19784.93725003069,
+        "primaryDeficitBnAnnual": 614.9176915997455,
+        "interestBnAnnual": 1118.4376523501703,
+        "revenueBn": 3523.858702210259,
+        "outlaysBn": 5257.214046160175,
+        "sentiment": 39.12749952086989,
+        "legitimacy": 44.16678884173569,
+        "homelessness": 542.6844796313494,
+        "overdoses": 60728.51421521856,
+        "medIncome": 77915.779782533
+      },
+      {
+        "turn": 5,
+        "year": 2018,
+        "quarter": 1,
+        "S": 56.48437873585232,
+        "debtGdp": 109.65443135609233,
+        "debtBn": 21890.712084155926,
+        "nominalGdpBn": 19963.3629151456,
+        "primaryDeficitBnAnnual": 762.348539400406,
+        "interestBnAnnual": 1154.197567460209,
+        "revenueBn": 3551.094224393801,
+        "outlaysBn": 5467.640331254416,
+        "sentiment": 39.215926808458995,
+        "legitimacy": 42.944437499020836,
+        "homelessness": 539.6224200296414,
+        "overdoses": 60695.56008426372,
+        "medIncome": 78138.28100804014
+      },
+      {
+        "turn": 6,
+        "year": 2018,
+        "quarter": 2,
+        "S": 56.10666138748468,
+        "debtGdp": 111.23048924284774,
+        "debtBn": 22415.286602981017,
+        "nominalGdpBn": 20152.106455310182,
+        "primaryDeficitBnAnnual": 912.5358514824584,
+        "interestBnAnnual": 1192.9246835941701,
+        "revenueBn": 3580.328655918095,
+        "outlaysBn": 5685.789190994724,
+        "sentiment": 39.26653008948598,
+        "legitimacy": 41.827661509126365,
+        "homelessness": 536.7387369776636,
+        "overdoses": 60640.834831498934,
+        "medIncome": 78363.0042354243
+      },
+      {
+        "turn": 7,
+        "year": 2018,
+        "quarter": 3,
+        "S": 55.508708362464034,
+        "debtGdp": 112.9990433571059,
+        "debtBn": 22994.95882021066,
+        "nominalGdpBn": 20349.69335761605,
+        "primaryDeficitBnAnnual": 1065.743821793676,
+        "interestBnAnnual": 1235.5706325704246,
+        "revenueBn": 3611.1718709231063,
+        "outlaysBn": 5912.486325287207,
+        "sentiment": 39.34898757150595,
+        "legitimacy": 41.203959765529284,
+        "homelessness": 534.027225390166,
+        "overdoses": 60567.95938440174,
+        "medIncome": 78589.6609393078
+      },
+      {
+        "turn": 8,
+        "year": 2018,
+        "quarter": 4,
+        "S": 55.02524172721915,
+        "debtGdp": 114.95179534374772,
+        "debtBn": 23625.692638723707,
+        "nominalGdpBn": 20552.69564783593,
+        "primaryDeficitBnAnnual": 1221.979237531089,
+        "interestBnAnnual": 1282.0511614716434,
+        "revenueBn": 3642.9881754978223,
+        "outlaysBn": 6147.018574500555,
+        "sentiment": 39.45911713256312,
+        "legitimacy": 39.76490992683679,
+        "homelessness": 531.5095693102575,
+        "overdoses": 60480.8780648829,
+        "medIncome": 78815.50496257479
+      },
+      {
+        "turn": 9,
+        "year": 2019,
+        "quarter": 1,
+        "S": 54.36707902030447,
+        "debtGdp": 117.04907392436988,
+        "debtBn": 24294.1097868734,
+        "nominalGdpBn": 20755.49081453716,
+        "primaryDeficitBnAnnual": 1380.9553318559415,
+        "interestBnAnnual": 1331.648559622544,
+        "revenueBn": 3674.806536006188,
+        "outlaysBn": 6387.410427484673,
+        "sentiment": 39.52225427468817,
+        "legitimacy": 39.70499905470431,
+        "homelessness": 529.2254497126128,
+        "overdoses": 60830.76174763035,
+        "medIncome": 79035.42764927319
+      },
+      {
+        "turn": 10,
+        "year": 2019,
+        "quarter": 2,
+        "S": 53.54553061170609,
+        "debtGdp": 119.30452765288729,
+        "debtBn": 25011.09734058738,
+        "nominalGdpBn": 20964.080603341703,
+        "primaryDeficitBnAnnual": 1493.936376506571,
+        "interestBnAnnual": 1383.8034761019815,
+        "revenueBn": 3707.6380875439763,
+        "outlaysBn": 6585.377940152529,
+        "sentiment": 39.88683111352166,
+        "legitimacy": 39.675543845752976,
+        "homelessness": 527.0796641479112,
+        "overdoses": 61119.924173010535,
+        "medIncome": 79256.68138118714
+      },
+      {
+        "turn": 11,
+        "year": 2019,
+        "quarter": 3,
+        "S": 53.37694333054969,
+        "debtGdp": 121.7838067798044,
+        "debtBn": 25791.348460778074,
+        "nominalGdpBn": 21177.978536515162,
+        "primaryDeficitBnAnnual": 1659.032129047504,
+        "interestBnAnnual": 1438.5860205856425,
+        "revenueBn": 3741.3123518348148,
+        "outlaysBn": 6838.930501467961,
+        "sentiment": 41.96984987664831,
+        "legitimacy": 40.25285361211478,
+        "homelessness": 525.0664221248311,
+        "overdoses": 61330.34731654298,
+        "medIncome": 79479.19362392883
+      },
+      {
+        "turn": 12,
+        "year": 2019,
+        "quarter": 4,
+        "S": 53.40506776822385,
+        "debtGdp": 124.46529647871331,
+        "debtBn": 26628.666726623745,
+        "nominalGdpBn": 21394.450887101622,
+        "primaryDeficitBnAnnual": 1827.3734730776578,
+        "interestBnAnnual": 1496.8027955434077,
+        "revenueBn": 3775.358311837652,
+        "outlaysBn": 7099.534580458718,
+        "sentiment": 44.278944197774294,
+        "legitimacy": 41.265927449719385,
+        "homelessness": 523.2012520798594,
+        "overdoses": 61473.591675023585,
+        "medIncome": 79700.44484345758
+      },
+      {
+        "turn": 13,
+        "year": 2020,
+        "quarter": 1,
+        "S": 52.725373198036,
+        "debtGdp": 127.15453685574036,
+        "debtBn": 27477.698877873252,
+        "nominalGdpBn": 21609.688145887638,
+        "primaryDeficitBnAnnual": 1850.1089310307266,
+        "interestBnAnnual": 1557.6122283401305,
+        "revenueBn": 3808.9887142407138,
+        "outlaysBn": 7216.70987361157,
+        "sentiment": 45.42743096866575,
+        "legitimacy": 41.30324733932309,
+        "homelessness": 521.5037202002621,
+        "overdoses": 62039.81993167777,
+        "medIncome": 79916.09714632224
+      },
+      {
+        "turn": 14,
+        "year": 2020,
+        "quarter": 2,
+        "S": 52.987352304028605,
+        "debtGdp": 129.9110875468248,
+        "debtBn": 28354.282135448928,
+        "nominalGdpBn": 21825.91391610742,
+        "primaryDeficitBnAnnual": 1900.4381903343442,
+        "interestBnAnnual": 1617.8635729083283,
+        "revenueBn": 3842.4737662986895,
+        "outlaysBn": 7360.775529541362,
+        "sentiment": 48.874923226112415,
+        "legitimacy": 44.18720421952815,
+        "homelessness": 519.9395777199524,
+        "overdoses": 62501.643455250494,
+        "medIncome": 80131.95276227733
+      },
+      {
+        "turn": 15,
+        "year": 2020,
+        "quarter": 3,
+        "S": 52.745001250340984,
+        "debtGdp": 132.82462968003767,
+        "debtBn": 29281.9581916563,
+        "nominalGdpBn": 22045.578641697586,
+        "primaryDeficitBnAnnual": 2004.0485306904106,
+        "interestBnAnnual": 1678.85062104134,
+        "revenueBn": 3876.255452466496,
+        "outlaysBn": 7559.1546041982465,
+        "sentiment": 49.52944612217163,
+        "legitimacy": 45.53485935652843,
+        "homelessness": 518.4815742442744,
+        "overdoses": 62737.57231025224,
+        "medIncome": 80353.82489835295
+      },
+      {
+        "turn": 16,
+        "year": 2020,
+        "quarter": 4,
+        "S": 51.758671181961944,
+        "debtGdp": 135.8644344308799,
+        "debtBn": 30252.11017434801,
+        "nominalGdpBn": 22266.39392499629,
+        "primaryDeficitBnAnnual": 2109.614523311264,
+        "interestBnAnnual": 1741.915210800447,
+        "revenueBn": 3909.978682325377,
+        "outlaysBn": 7761.508416437088,
+        "sentiment": 47.45665768209009,
+        "legitimacy": 57.018436057885715,
+        "homelessness": 517.1393730359811,
+        "overdoses": 62639.132752932055,
+        "medIncome": 80579.61210453587
+      },
+      {
+        "turn": 17,
+        "year": 2021,
+        "quarter": 1,
+        "S": 50.39216283425732,
+        "debtGdp": 139.03175106390557,
+        "debtBn": 31259.508916261286,
+        "nominalGdpBn": 22483.719493609005,
+        "primaryDeficitBnAnnual": 2282.016826765779,
+        "interestBnAnnual": 1806.2591176037686,
+        "revenueBn": 3942.9595647898695,
+        "outlaysBn": 8031.235509159417,
+        "sentiment": 45.442216990739915,
+        "legitimacy": 53.16030613522218,
+        "homelessness": 515.9323687717363,
+        "overdoses": 62695.69097312962,
+        "medIncome": 80804.53603142445
+      },
+      {
+        "turn": 18,
+        "year": 2021,
+        "quarter": 2,
+        "S": 49.03818867784524,
+        "debtGdp": 142.33647560142504,
+        "debtBn": 32320.541274474705,
+        "nominalGdpBn": 22707.138938145185,
+        "primaryDeficitBnAnnual": 2385.8521421386254,
+        "interestBnAnnual": 1872.7644632983497,
+        "revenueBn": 3977.144665147381,
+        "outlaysBn": 8235.761270584357,
+        "sentiment": 43.44913834560354,
+        "legitimacy": 51.43624371114733,
+        "homelessness": 514.3764301349814,
+        "overdoses": 62601.053625930675,
+        "medIncome": 81039.31155548643
+      },
+      {
+        "turn": 19,
+        "year": 2021,
+        "quarter": 3,
+        "S": 48.1557265029243,
+        "debtGdp": 145.77863415607527,
+        "debtBn": 33437.31808601718,
+        "nominalGdpBn": 22937.049917903685,
+        "primaryDeficitBnAnnual": 2491.8678345528906,
+        "interestBnAnnual": 1941.7664544666802,
+        "revenueBn": 4012.802983491986,
+        "outlaysBn": 8446.437272511557,
+        "sentiment": 43.43235174325464,
+        "legitimacy": 50.42564876168214,
+        "homelessness": 512.48901280265,
+        "overdoses": 62524.3179935819,
+        "medIncome": 81284.51236678787
+      },
+      {
+        "turn": 20,
+        "year": 2021,
+        "quarter": 4,
+        "S": 47.34149128381802,
+        "debtGdp": 149.31707831531753,
+        "debtBn": 34599.223712731946,
+        "nominalGdpBn": 23171.645268646153,
+        "primaryDeficitBnAnnual": 2599.5215167407778,
+        "interestBnAnnual": 2013.2753948393072,
+        "revenueBn": 4049.7161265656296,
+        "outlaysBn": 8662.513038145715,
+        "sentiment": 43.43547043273843,
+        "legitimacy": 47.66672987136524,
+        "homelessness": 510.3099889906431,
+        "overdoses": 62462.85096076811,
+        "medIncome": 81538.44712868765
+      },
+      {
+        "turn": 21,
+        "year": 2022,
+        "quarter": 1,
+        "S": 46.542218401117964,
+        "debtGdp": 152.8683032610861,
+        "debtBn": 35780.50816990564,
+        "nominalGdpBn": 23406.10015720235,
+        "primaryDeficitBnAnnual": 2707.5298655196793,
+        "interestBnAnnual": 2086.417782805475,
+        "revenueBn": 4087.173145884918,
+        "outlaysBn": 8881.120794210072,
+        "sentiment": 43.444157138286556,
+        "legitimacy": 46.62419073064639,
+        "homelessness": 507.916663817886,
+        "overdoses": 62857.58243397577,
+        "medIncome": 81795.73940394241
+      },
+      {
+        "turn": 22,
+        "year": 2022,
+        "quarter": 2,
+        "S": 45.7890632492952,
+        "debtGdp": 156.51870546693715,
+        "debtBn": 37013.612393094016,
+        "nominalGdpBn": 23648.044035805506,
+        "primaryDeficitBnAnnual": 2788.455630995397,
+        "interestBnAnnual": 2160.797877113174,
+        "revenueBn": 4126.499409994013,
+        "outlaysBn": 9075.752918102584,
+        "sentiment": 43.84976148347042,
+        "legitimacy": 45.83291455336009,
+        "homelessness": 505.24672763647897,
+        "overdoses": 63178.45740818565,
+        "medIncome": 82061.97842290257
+      },
+      {
+        "turn": 23,
+        "year": 2022,
+        "quarter": 3,
+        "S": 44.92254711459431,
+        "debtGdp": 160.26668790342185,
+        "debtBn": 38300.40689498522,
+        "nominalGdpBn": 23897.921268620332,
+        "primaryDeficitBnAnnual": 2870.690869225192,
+        "interestBnAnnual": 2237.9182705247986,
+        "revenueBn": 4167.7175580331195,
+        "outlaysBn": 9276.32669778311,
+        "sentiment": 43.45165037782898,
+        "legitimacy": 43.233723753915996,
+        "homelessness": 502.31778195321783,
+        "overdoses": 63438.63528488724,
+        "medIncome": 82334.31029633858
+      },
+      {
+        "turn": 24,
+        "year": 2022,
+        "quarter": 4,
+        "S": 44.989580832170134,
+        "debtGdp": 164.06949942191454,
+        "debtBn": 39628.31708488851,
+        "nominalGdpBn": 24153.372335818447,
+        "primaryDeficitBnAnnual": 2954.137527540247,
+        "interestBnAnnual": 2317.702010891841,
+        "revenueBn": 4210.431325968005,
+        "outlaysBn": 9482.270864400092,
+        "sentiment": 43.45755952778221,
+        "legitimacy": 42.29004691942835,
+        "homelessness": 499.1829133545105,
+        "overdoses": 63647.04383766948,
+        "medIncome": 82609.95148872983
+      },
+      {
+        "turn": 25,
+        "year": 2023,
+        "quarter": 1,
+        "S": 45.05617999072952,
+        "debtGdp": 167.8406793280956,
+        "debtBn": 40968.12064621327,
+        "nominalGdpBn": 24408.934002303835,
+        "primaryDeficitBnAnnual": 3038.1337718202776,
+        "interestBnAnnual": 2399.124030925911,
+        "revenueBn": 4253.7057358657175,
+        "outlaysBn": 9690.963538611906,
+        "sentiment": 43.467486579775496,
+        "legitimacy": 42.58075284904572,
+        "homelessness": 495.93619748335595,
+        "overdoses": 64253.7443891732,
+        "medIncome": 82882.94677612907
+      },
+      {
+        "turn": 26,
+        "year": 2023,
+        "quarter": 2,
+        "S": 45.19323354642777,
+        "debtGdp": 171.57941716998667,
+        "debtBn": 42330.93021213537,
+        "nominalGdpBn": 24671.333491124635,
+        "primaryDeficitBnAnnual": 2988.1903625125324,
+        "interestBnAnnual": 2481.655493325953,
+        "revenueBn": 4483.395634415571,
+        "outlaysBn": 9953.241490254057,
+        "sentiment": 43.744428423964436,
+        "legitimacy": 41.796037504687426,
+        "homelessness": 492.8944868285002,
+        "overdoses": 64746.92782406606,
+        "medIncome": 83159.39430486035
+      },
+      {
+        "turn": 27,
+        "year": 2023,
+        "quarter": 3,
+        "S": 46.08630039176008,
+        "debtGdp": 175.17670141406336,
+        "debtBn": 43691.226098885985,
+        "nominalGdpBn": 24941.23119467439,
+        "primaryDeficitBnAnnual": 2834.960549660039,
+        "interestBnAnnual": 2565.4510853020593,
+        "revenueBn": 4718.3675687326795,
+        "outlaysBn": 10118.779203694778,
+        "sentiment": 45.42243521589024,
+        "legitimacy": 42.70853774972773,
+        "homelessness": 490.04689580870223,
+        "overdoses": 65146.82008500285,
+        "medIncome": 83439.44648575659
+      },
+      {
+        "turn": 28,
+        "year": 2023,
+        "quarter": 4,
+        "S": 47.06287541049463,
+        "debtGdp": 178.81345297710683,
+        "debtBn": 45092.78628330375,
+        "nominalGdpBn": 25217.78173428422,
+        "primaryDeficitBnAnnual": 2915.3873528464046,
+        "interestBnAnnual": 2648.844665166707,
+        "revenueBn": 4769.927962432283,
+        "outlaysBn": 10334.159980445394,
+        "sentiment": 47.40883231131642,
+        "legitimacy": 43.89125963540549,
+        "homelessness": 486.99892826609016,
+        "overdoses": 65467.143121024244,
+        "medIncome": 83723.30694507131
+      },
+      {
+        "turn": 29,
+        "year": 2024,
+        "quarter": 1,
+        "S": 47.52249328389087,
+        "debtGdp": 182.45184062487488,
+        "debtBn": 46521.81114509799,
+        "nominalGdpBn": 25498.131992402254,
+        "primaryDeficitBnAnnual": 3001.2746724779163,
+        "interestBnAnnual": 2734.336460312018,
+        "revenueBn": 4822.732360590813,
+        "outlaysBn": 10558.343493380748,
+        "sentiment": 47.450182198011206,
+        "legitimacy": 44.778376789804774,
+        "homelessness": 483.806917800788,
+        "overdoses": 66168.64715633765,
+        "medIncome": 84007.8655244613
+      },
+      {
+        "turn": 30,
+        "year": 2024,
+        "quarter": 2,
+        "S": 47.90177578236608,
+        "debtGdp": 185.9039294303483,
+        "debtBn": 47932.450269253786,
+        "nominalGdpBn": 25783.451923867156,
+        "primaryDeficitBnAnnual": 2840.283872418936,
+        "interestBnAnnual": 2821.5332737840536,
+        "revenueBn": 5070.138339647436,
+        "outlaysBn": 10731.955485850425,
+        "sentiment": 47.24435729294046,
+        "legitimacy": 45.4429141591973,
+        "homelessness": 480.8568699579359,
+        "overdoses": 66731.92501636472,
+        "medIncome": 84293.11361811837
+      },
+      {
+        "turn": 31,
+        "year": 2024,
+        "quarter": 3,
+        "S": 48.29495043473983,
+        "debtGdp": 189.4045541361743,
+        "debtBn": 49390.116499730866,
+        "nominalGdpBn": 26076.52003141453,
+        "primaryDeficitBnAnnual": 2879.127536554938,
+        "interestBnAnnual": 2907.8470089344714,
+        "revenueBn": 5127.738727795596,
+        "outlaysBn": 10914.713273285006,
+        "sentiment": 47.43633165011463,
+        "legitimacy": 45.94451218947136,
+        "homelessness": 478.0984322279089,
+        "overdoses": 67149.76318784416,
+        "medIncome": 84582.2692775309
+      },
+      {
+        "turn": 32,
+        "year": 2024,
+        "quarter": 4,
+        "S": 47.92165968401619,
+        "debtGdp": 192.94139609814806,
+        "debtBn": 50888.21821358165,
+        "nominalGdpBn": 26374.961124306956,
+        "primaryDeficitBnAnnual": 2950.7967975177053,
+        "interestBnAnnual": 2996.707715755603,
+        "revenueBn": 5186.3949701554375,
+        "outlaysBn": 11133.899483428746,
+        "sentiment": 45.770153226524265,
+        "legitimacy": 57.90063873457625,
+        "homelessness": 469.41862782871823,
+        "overdoses": 67406.03019940051,
+        "medIncome": 84872.2464367264
+      },
+      {
+        "turn": 33,
+        "year": 2025,
+        "quarter": 1,
+        "S": 47.60224529807791,
+        "debtGdp": 196.24900616037925,
+        "debtBn": 52343.87021125098,
+        "nominalGdpBn": 26672.170848332527,
+        "primaryDeficitBnAnnual": 2820.177595518625,
+        "interestBnAnnual": 3087.2221240229255,
+        "revenueBn": 5444.760816480974,
+        "outlaysBn": 11352.160536022524,
+        "sentiment": 44.13488771538937,
+        "legitimacy": 52.50192066716024,
+        "homelessness": 455.90684518513746,
+        "overdoses": 67973.14067452958,
+        "medIncome": 85156.74887306301
+      },
+      {
+        "turn": 34,
+        "year": 2025,
+        "quarter": 2,
+        "S": 47.835378898125605,
+        "debtGdp": 199.41156651156214,
+        "debtBn": 53797.2807489876,
+        "nominalGdpBn": 26978.014209556077,
+        "primaryDeficitBnAnnual": 2657.218697640543,
+        "interestBnAnnual": 3176.2680971865907,
+        "revenueBn": 5709.407119075946,
+        "outlaysBn": 11542.893913903079,
+        "sentiment": 44.07455007043339,
+        "legitimacy": 50.101266637373534,
+        "homelessness": 443.5399239300738,
+        "overdoses": 68355.37777040429,
+        "medIncome": 85445.28338438463
+      },
+      {
+        "turn": 35,
+        "year": 2025,
+        "quarter": 3,
+        "S": 48.04302485430317,
+        "debtGdp": 202.41759241647935,
+        "debtBn": 55245.347039490356,
+        "nominalGdpBn": 27292.75967566181,
+        "primaryDeficitBnAnnual": 2483.668265427409,
+        "interestBnAnnual": 3265.1942574959953,
+        "revenueBn": 5980.518223319013,
+        "outlaysBn": 11729.380746242417,
+        "sentiment": 44.01366501321569,
+        "legitimacy": 47.56946058185147,
+        "homelessness": 432.2711549111878,
+        "overdoses": 68624.27068009479,
+        "medIncome": 85737.90716151994
+      },
+      {
+        "turn": 36,
+        "year": 2025,
+        "quarter": 4,
+        "S": 46.553887060872825,
+        "debtGdp": 205.2481082570671,
+        "debtBn": 56670.3280096188,
+        "nominalGdpBn": 27610.64571598434,
+        "primaryDeficitBnAnnual": 2304.127884655132,
+        "interestBnAnnual": 3353.0852890637825,
+        "revenueBn": 6257.1462018001475,
+        "outlaysBn": 11914.359375519063,
+        "sentiment": 39.95509588212299,
+        "legitimacy": 37.42137845935592,
+        "homelessness": 422.127416498456,
+        "overdoses": 68838.55269938217,
+        "medIncome": 86031.47673418245
+      },
+      {
+        "turn": 37,
+        "year": 2026,
+        "quarter": 1,
+        "S": 46.480771677764125,
+        "debtGdp": 207.73928321057056,
+        "debtBn": 58014.97283001004,
+        "nominalGdpBn": 27926.818622554107,
+        "primaryDeficitBnAnnual": 2017.9475264661205,
+        "interestBnAnnual": 3438.9573158866224,
+        "revenueBn": 6538.024327596037,
+        "outlaysBn": 11994.92916994878,
+        "sentiment": 39.89933683336699,
+        "legitimacy": 38.033178126829036,
+        "homelessness": 413.19988564984885,
+        "overdoses": 69447.93537154052,
+        "medIncome": 86319.59611715739
+      },
+      {
+        "turn": 38,
+        "year": 2026,
+        "quarter": 2,
+        "S": 47.58120168050806,
+        "debtGdp": 210.06795746916123,
+        "debtBn": 59348.173285150755,
+        "nominalGdpBn": 28251.892387663782,
+        "primaryDeficitBnAnnual": 1829.7551030693166,
+        "interestBnAnnual": 3521.250031400276,
+        "revenueBn": 6825.80997793227,
+        "outlaysBn": 12176.815112401862,
+        "sentiment": 43.62114266692272,
+        "legitimacy": 39.475918883967765,
+        "homelessness": 405.0526326109902,
+        "overdoses": 69940.79511576722,
+        "medIncome": 86611.86960999288
+      },
+      {
+        "turn": 39,
+        "year": 2026,
+        "quarter": 3,
+        "S": 47.7659380868303,
+        "debtGdp": 212.22828467595883,
+        "debtBn": 60668.07146711459,
+        "nominalGdpBn": 28586.232772764364,
+        "primaryDeficitBnAnnual": 1637.1422997641685,
+        "interestBnAnnual": 3602.889349430685,
+        "revenueBn": 7120.855033305207,
+        "outlaysBn": 12360.88668250006,
+        "sentiment": 43.80013768733387,
+        "legitimacy": 40.56400988553933,
+        "homelessness": 397.62607204012494,
+        "overdoses": 70338.38259760701,
+        "medIncome": 86908.3399127013
+      },
+      {
+        "turn": 40,
+        "year": 2026,
+        "quarter": 4,
+        "S": 47.88188788109646,
+        "debtGdp": 214.39212355059405,
+        "debtBn": 62017.27267625875,
+        "nominalGdpBn": 28927.029430548737,
+        "primaryDeficitBnAnnual": 1673.0069213813913,
+        "interestBnAnnual": 3683.3585419972633,
+        "revenueBn": 7205.638237544405,
+        "outlaysBn": 12562.003700923058,
+        "sentiment": 43.7541703794278,
+        "legitimacy": 41.36674098792181,
+        "homelessness": 390.9408451314833,
+        "overdoses": 70655.222333946,
+        "medIncome": 87205.80994687024
+      },
+      {
+        "turn": 41,
+        "year": 2027,
+        "quarter": 1,
+        "S": 48.01808729020878,
+        "debtGdp": 216.51093299288894,
+        "debtBn": 63366.09136816776,
+        "nominalGdpBn": 29266.92453459103,
+        "primaryDeficitBnAnnual": 1709.189262607756,
+        "interestBnAnnual": 3764.6541938320192,
+        "revenueBn": 7290.2090975370365,
+        "outlaysBn": 12764.052553976811,
+        "sentiment": 43.71064423098462,
+        "legitimacy": 41.94544289015504,
+        "homelessness": 385.06222849851366,
+        "overdoses": 71344.7472611006,
+        "medIncome": 87497.78629085615
+      },
+      {
+        "turn": 42,
+        "year": 2027,
+        "quarter": 2,
+        "S": 48.135100148829636,
+        "debtGdp": 218.65467120445777,
+        "debtBn": 64759.761603874475,
+        "nominalGdpBn": 29617.369364736533,
+        "primaryDeficitBnAnnual": 1746.3096268649351,
+        "interestBnAnnual": 3847.4002749494475,
+        "revenueBn": 7377.473417343543,
+        "outlaysBn": 12971.183319157926,
+        "sentiment": 43.67199163440929,
+        "legitimacy": 42.37581218928727,
+        "homelessness": 379.6947672403767,
+        "overdoses": 71902.42488267078,
+        "medIncome": 87793.99092275182
+      },
+      {
+        "turn": 43,
+        "year": 2027,
+        "quarter": 3,
+        "S": 49.037495159159604,
+        "debtGdp": 220.82238716931877,
+        "debtBn": 66199.9256022274,
+        "nominalGdpBn": 29978.810776765877,
+        "primaryDeficitBnAnnual": 1784.5637511485693,
+        "interestBnAnnual": 3932.926457203814,
+        "revenueBn": 7467.3911326008165,
+        "outlaysBn": 13184.8813409532,
+        "sentiment": 45.63572760697623,
+        "legitimacy": 43.19609552673323,
+        "homelessness": 374.79944943103203,
+        "overdoses": 72352.30062082094,
+        "medIncome": 88094.46173281387
+      },
+      {
+        "turn": 44,
+        "year": 2027,
+        "quarter": 4,
+        "S": 49.91124157069097,
+        "debtGdp": 222.99261401701187,
+        "debtBn": 67672.03538689621,
+        "nominalGdpBn": 30347.20933928941,
+        "primaryDeficitBnAnnual": 1823.5767536431258,
+        "interestBnAnnual": 4020.73909447531,
+        "revenueBn": 7559.106740679455,
+        "outlaysBn": 13403.42258879789,
+        "sentiment": 47.571438394756804,
+        "legitimacy": 44.29705073274196,
+        "homelessness": 370.39277566004745,
+        "overdoses": 72710.80916742115,
+        "medIncome": 88395.95429481953
+      },
+      {
+        "turn": 45,
+        "year": 2028,
+        "quarter": 1,
+        "S": 50.27925002671108,
+        "debtGdp": 225.16898048373605,
+        "debtBn": 69169.49289546862,
+        "nominalGdpBn": 30718.926180182592,
+        "primaryDeficitBnAnnual": 1900.2773266833037,
+        "interestBnAnnual": 4109.9987620503125,
+        "revenueBn": 7651.586388811201,
+        "outlaysBn": 13661.862477544817,
+        "sentiment": 47.576455553148385,
+        "legitimacy": 45.11449371477533,
+        "homelessness": 366.284076438322,
+        "overdoses": 73386.5096022246,
+        "medIncome": 88695.17965399478
+      },
+      {
+        "turn": 46,
+        "year": 2028,
+        "quarter": 2,
+        "S": 50.749481350654044,
+        "debtGdp": 227.3739772667751,
+        "debtBn": 70709.2608514154,
+        "nominalGdpBn": 31098.220518196365,
+        "primaryDeficitBnAnnual": 1978.7321364934487,
+        "interestBnAnnual": 4201.363442076809,
+        "revenueBn": 7745.994360498606,
+        "outlaysBn": 13926.089939068865,
+        "sentiment": 47.77006018993015,
+        "legitimacy": 45.72658209420967,
+        "homelessness": 362.39469193357473,
+        "overdoses": 73871.88245588419,
+        "medIncome": 88995.41378946579
+      },
+      {
+        "turn": 47,
+        "year": 2028,
+        "quarter": 3,
+        "S": 50.39851194579475,
+        "debtGdp": 229.63045247640068,
+        "debtBn": 72310.06361514685,
+        "nominalGdpBn": 31489.753573767928,
+        "primaryDeficitBnAnnual": 2059.302441718086,
+        "interestBnAnnual": 4295.928030370876,
+        "revenueBn": 7843.475388497085,
+        "outlaysBn": 14198.705860586046,
+        "sentiment": 45.56211600444868,
+        "legitimacy": 45.68519795513852,
+        "homelessness": 358.6601103874472,
+        "overdoses": 74207.94956560235,
+        "medIncome": 89299.97702794075
+      },
+      {
+        "turn": 48,
+        "year": 2028,
+        "quarter": 4,
+        "S": 50.116532548604994,
+        "debtGdp": 231.87208328739607,
+        "debtBn": 73943.3877165319,
+        "nominalGdpBn": 31889.73276480294,
+        "primaryDeficitBnAnnual": 2090.6649058546964,
+        "interestBnAnnual": 4393.676160451066,
+        "revenueBn": 7943.037736645562,
+        "outlaysBn": 14427.378802951325,
+        "sentiment": 43.52826618573243,
+        "legitimacy": 57.142455287383676,
+        "homelessness": 355.30359613261976,
+        "overdoses": 74475.09916096876,
+        "medIncome": 89605.5799979322
+      },
+      {
+        "turn": 49,
+        "year": 2029,
+        "quarter": 1,
+        "S": 48.82726773352633,
+        "debtGdp": 234.1550315857738,
+        "debtBn": 75608.04636537912,
+        "nominalGdpBn": 32289.738065134417,
+        "primaryDeficitBnAnnual": 2263.3785098632297,
+        "interestBnAnnual": 4492.222451821008,
+        "revenueBn": 8042.958519392659,
+        "outlaysBn": 14798.559481076896,
+        "sentiment": 39.514231922101814,
+        "legitimacy": 45.259072351157954,
+        "homelessness": 352.34984015651094,
+        "overdoses": 75124.76538192337,
+        "medIncome": 89908.82780170783
+      },
+      {
+        "turn": 50,
+        "year": 2029,
+        "quarter": 2,
+        "S": 48.97895882456002,
+        "debtGdp": 236.4581672532867,
+        "debtBn": 77329.64174520993,
+        "nominalGdpBn": 32703.30758437149,
+        "primaryDeficitBnAnnual": 2315.3277900796747,
+        "interestBnAnnual": 4594.560127698939,
+        "revenueBn": 8146.585637543201,
+        "outlaysBn": 15056.473555321814,
+        "sentiment": 39.095095901571625,
+        "legitimacy": 43.8223110010493,
+        "homelessness": 349.65337732916663,
+        "overdoses": 75648.92447291868,
+        "medIncome": 90216.40514297594
+      },
+      {
+        "turn": 51,
+        "year": 2029,
+        "quarter": 3,
+        "S": 50.2584480066905,
+        "debtGdp": 238.71915223933811,
+        "debtBn": 79076.39125087275,
+        "nominalGdpBn": 33125.28153233023,
+        "primaryDeficitBnAnnual": 2235.019348447424,
+        "interestBnAnnual": 4699.623655053171,
+        "revenueBn": 8367.225221502116,
+        "outlaysBn": 15301.868225002712,
+        "sentiment": 43.37131930829085,
+        "legitimacy": 43.70882923128039,
+        "homelessness": 347.23467340230223,
+        "overdoses": 76070.71842641062,
+        "medIncome": 90519.3571276532
+      },
+      {
+        "turn": 52,
+        "year": 2029,
+        "quarter": 4,
+        "S": 50.55432919078575,
+        "debtGdp": 241.04606847786638,
+        "debtBn": 80896.26147731631,
+        "nominalGdpBn": 33560.49820192129,
+        "primaryDeficitBnAnnual": 2418.0331317423697,
+        "interestBnAnnual": 4806.901120233856,
+        "revenueBn": 8476.154599218196,
+        "outlaysBn": 15701.088851194423,
+        "sentiment": 43.42814763443813,
+        "legitimacy": 43.638202111396204,
+        "homelessness": 345.0449190975805,
+        "overdoses": 76406.01480247633,
+        "medIncome": 90826.87048261128
+      },
+      {
+        "turn": 53,
+        "year": 2030,
+        "quarter": 1,
+        "S": 50.96751105465975,
+        "debtGdp": 242.33714937119146,
+        "debtBn": 82684.8006322701,
+        "nominalGdpBn": 34119.738078465445,
+        "primaryDeficitBnAnnual": 2323.69805927939,
+        "interestBnAnnual": 4934.640966311801,
+        "revenueBn": 8752.026434486515,
+        "outlaysBn": 16010.365460077706,
+        "sentiment": 44.03380402571074,
+        "legitimacy": 43.735874906132295,
+        "homelessness": 342.42821895717077,
+        "overdoses": 77108.80260145408,
+        "medIncome": 91285.77777357442
+      },
+      {
+        "turn": 54,
+        "year": 2030,
+        "quarter": 2,
+        "S": 50.89756105145949,
+        "debtGdp": 243.69272757408288,
+        "debtBn": 84491.42114055969,
+        "nominalGdpBn": 34671.29363344427,
+        "primaryDeficitBnAnnual": 2209.8788603768207,
+        "interestBnAnnual": 5041.270491260088,
+        "revenueBn": 9044.88796237482,
+        "outlaysBn": 16296.037314011728,
+        "sentiment": 43.62430063370992,
+        "legitimacy": 43.80776953328509,
+        "homelessness": 340.2446510362273,
+        "overdoses": 77675.82086713132,
+        "medIncome": 91705.95367237739
+      },
+      {
+        "turn": 55,
+        "year": 2030,
+        "quarter": 3,
+        "S": 51.56699624687617,
+        "debtGdp": 245.210379822437,
+        "debtBn": 86317.93932999442,
+        "nominalGdpBn": 35201.584611752325,
+        "primaryDeficitBnAnnual": 2104.318473310812,
+        "interestBnAnnual": 5147.008372391527,
+        "revenueBn": 9322.587911701316,
+        "outlaysBn": 16573.914757403654,
+        "sentiment": 45.9166852275177,
+        "legitimacy": 44.338430051245304,
+        "homelessness": 338.4945473533538,
+        "overdoses": 78132.10385466476,
+        "medIncome": 92077.95122465224
+      },
+      {
+        "turn": 56,
+        "year": 2030,
+        "quarter": 4,
+        "S": 52.112543334700604,
+        "debtGdp": 247.29455264901816,
+        "debtBn": 88216.90573665852,
+        "nominalGdpBn": 35672.80588742429,
+        "primaryDeficitBnAnnual": 2290.5552670643883,
+        "interestBnAnnual": 5248.392969740116,
+        "revenueBn": 9445.846129815689,
+        "outlaysBn": 16984.794366620194,
+        "sentiment": 47.576129673122985,
+        "legitimacy": 45.15312329054541,
+        "homelessness": 337.31148424933,
+        "overdoses": 78494.81657473536,
+        "medIncome": 92363.10279794465
+      },
+      {
+        "turn": 57,
+        "year": 2031,
+        "quarter": 1,
+        "S": 51.8010004259153,
+        "debtGdp": 250.3494645649306,
+        "debtBn": 90207.45306047238,
+        "nominalGdpBn": 36032.61273885257,
+        "primaryDeficitBnAnnual": 2731.7480587057908,
+        "interestBnAnnual": 5346.390618161804,
+        "revenueBn": 9504.71458746964,
+        "outlaysBn": 17582.853264337235,
+        "sentiment": 46.91912991214228,
+        "legitimacy": 45.589144442143436,
+        "homelessness": 336.6924068343685,
+        "overdoses": 79161.69174693612,
+        "medIncome": 92510.70223168179
+      },
+      {
+        "turn": 58,
+        "year": 2031,
+        "quarter": 2,
+        "S": 50.98607158856997,
+        "debtGdp": 254.0896264254442,
+        "debtBn": 92350.18713918634,
+        "nominalGdpBn": 36345.51651650526,
+        "primaryDeficitBnAnnual": 3140.753066518706,
+        "interestBnAnnual": 5459.439809796477,
+        "revenueBn": 9514.277641567327,
+        "outlaysBn": 18114.47051788251,
+        "sentiment": 44.307114836663615,
+        "legitimacy": 45.76957849614089,
+        "homelessness": 336.21383969925614,
+        "overdoses": 79641.00516932122,
+        "medIncome": 92598.79337057404
+      },
+      {
+        "turn": 59,
+        "year": 2031,
+        "quarter": 3,
+        "S": 48.86977882397519,
+        "debtGdp": 257.80048304434945,
+        "debtBn": 94628.7112430723,
+        "nominalGdpBn": 36706.18073543071,
+        "primaryDeficitBnAnnual": 3449.813255843512,
+        "interestBnAnnual": 5595.989352999619,
+        "revenueBn": 9536.084327881415,
+        "outlaysBn": 18581.886936724546,
+        "sentiment": 38.157900717754615,
+        "legitimacy": 33.37705402884673,
+        "homelessness": 335.3365651319913,
+        "overdoses": 79966.89536027079,
+        "medIncome": 92747.16389061372
+      },
+      {
+        "turn": 60,
+        "year": 2031,
+        "quarter": 4,
+        "S": 49.448751579884345,
+        "debtGdp": 261.1767301979099,
+        "debtBn": 96990.3630718476,
+        "nominalGdpBn": 37135.912911671716,
+        "primaryDeficitBnAnnual": 3631.6331197261316,
+        "interestBnAnnual": 5744.188815833264,
+        "revenueBn": 9602.578920692586,
+        "outlaysBn": 18978.40085625198,
+        "sentiment": 40.225993972485725,
+        "legitimacy": 35.1004335019614,
+        "homelessness": 334.026700275274,
+        "overdoses": 80165.91407209527,
+        "medIncome": 92975.36334736928
+      }
+    ],
+    "treatment": [
+      {
+        "turn": 0,
+        "year": 2016,
+        "quarter": 4,
+        "S": 59.55,
+        "debtGdp": 104.6,
+        "debtBn": 19967.490434000003,
+        "nominalGdpBn": 19089.379,
+        "primaryDeficitBnAnnual": 0,
+        "interestBnAnnual": 0,
+        "revenueBn": 0,
+        "sentiment": 48,
+        "legitimacy": 58,
+        "homelessness": 550,
+        "overdoses": 63632,
+        "medIncome": 77230
+      },
+      {
+        "turn": 1,
+        "year": 2017,
+        "quarter": 1,
+        "S": 56.989778698208966,
+        "debtGdp": 105.19882269041186,
+        "debtBn": 20263.01979189002,
+        "nominalGdpBn": 19261.641217717595,
+        "primaryDeficitBnAnnual": 157.74919088352272,
+        "interestBnAnnual": 1041.5828257736357,
+        "revenueBn": 3452.4383176680576,
+        "outlaysBn": 4651.770334325216,
+        "sentiment": 37.99707522658372,
+        "legitimacy": 53.06134451118463,
+        "homelessness": 551.0164889629003,
+        "overdoses": 62713.80543091465,
+        "medIncome": 77333.520683126
+      },
+      {
+        "turn": 2,
+        "year": 2017,
+        "quarter": 2,
+        "S": 57.169131075798305,
+        "debtGdp": 105.93782667581519,
+        "debtBn": 20589.483044660905,
+        "nominalGdpBn": 19435.44028675201,
+        "primaryDeficitBnAnnual": 247.18783758823656,
+        "interestBnAnnual": 1063.1226525235197,
+        "revenueBn": 3473.0519282023556,
+        "outlaysBn": 4783.362418314112,
+        "sentiment": 38.552092989391014,
+        "legitimacy": 49.944686464808626,
+        "homelessness": 549.6644462635269,
+        "overdoses": 61952.32014959771,
+        "medIncome": 77480.48882584134
+      },
+      {
+        "turn": 3,
+        "year": 2017,
+        "quarter": 3,
+        "S": 57.09807836243713,
+        "debtGdp": 106.97888340490407,
+        "debtBn": 20981.842384543073,
+        "nominalGdpBn": 19613.069156021156,
+        "primaryDeficitBnAnnual": 469.8407158441464,
+        "interestBnAnnual": 1087.8365254266491,
+        "revenueBn": 3498.0509884891467,
+        "outlaysBn": 5055.728229759942,
+        "sentiment": 39.02657792122341,
+        "legitimacy": 47.19739355465131,
+        "homelessness": 546.0498111866114,
+        "overdoses": 61294.142729061336,
+        "medIncome": 77688.2838620764
+      },
+      {
+        "turn": 4,
+        "year": 2017,
+        "quarter": 4,
+        "S": 56.83516953093882,
+        "debtGdp": 108.25635968471714,
+        "debtBn": 21418.452832788807,
+        "nominalGdpBn": 19784.93725003069,
+        "primaryDeficitBnAnnual": 614.9176915997455,
+        "interestBnAnnual": 1118.4376523501703,
+        "revenueBn": 3523.858702210259,
+        "outlaysBn": 5257.214046160175,
+        "sentiment": 39.12749952086989,
+        "legitimacy": 44.16678884173569,
+        "homelessness": 542.6844796313494,
+        "overdoses": 60728.51421521856,
+        "medIncome": 77915.779782533
+      },
+      {
+        "turn": 5,
+        "year": 2018,
+        "quarter": 1,
+        "S": 56.48437873585232,
+        "debtGdp": 109.65443135609233,
+        "debtBn": 21890.712084155926,
+        "nominalGdpBn": 19963.3629151456,
+        "primaryDeficitBnAnnual": 762.348539400406,
+        "interestBnAnnual": 1154.197567460209,
+        "revenueBn": 3551.094224393801,
+        "outlaysBn": 5467.640331254416,
+        "sentiment": 39.215926808458995,
+        "legitimacy": 42.944437499020836,
+        "homelessness": 539.6224200296414,
+        "overdoses": 60695.56008426372,
+        "medIncome": 78138.28100804014
+      },
+      {
+        "turn": 6,
+        "year": 2018,
+        "quarter": 2,
+        "S": 56.10666138748468,
+        "debtGdp": 111.23048924284774,
+        "debtBn": 22415.286602981017,
+        "nominalGdpBn": 20152.106455310182,
+        "primaryDeficitBnAnnual": 912.5358514824584,
+        "interestBnAnnual": 1192.9246835941701,
+        "revenueBn": 3580.328655918095,
+        "outlaysBn": 5685.789190994724,
+        "sentiment": 39.26653008948598,
+        "legitimacy": 41.827661509126365,
+        "homelessness": 536.7387369776636,
+        "overdoses": 60640.834831498934,
+        "medIncome": 78363.0042354243
+      },
+      {
+        "turn": 7,
+        "year": 2018,
+        "quarter": 3,
+        "S": 55.508708362464034,
+        "debtGdp": 112.9990433571059,
+        "debtBn": 22994.95882021066,
+        "nominalGdpBn": 20349.69335761605,
+        "primaryDeficitBnAnnual": 1065.743821793676,
+        "interestBnAnnual": 1235.5706325704246,
+        "revenueBn": 3611.1718709231063,
+        "outlaysBn": 5912.486325287207,
+        "sentiment": 39.34898757150595,
+        "legitimacy": 41.203959765529284,
+        "homelessness": 534.027225390166,
+        "overdoses": 60567.95938440174,
+        "medIncome": 78589.6609393078
+      },
+      {
+        "turn": 8,
+        "year": 2018,
+        "quarter": 4,
+        "S": 55.02524172721915,
+        "debtGdp": 114.95179534374772,
+        "debtBn": 23625.692638723707,
+        "nominalGdpBn": 20552.69564783593,
+        "primaryDeficitBnAnnual": 1221.979237531089,
+        "interestBnAnnual": 1282.0511614716434,
+        "revenueBn": 3642.9881754978223,
+        "outlaysBn": 6147.018574500555,
+        "sentiment": 39.45911713256312,
+        "legitimacy": 39.76490992683679,
+        "homelessness": 531.5095693102575,
+        "overdoses": 60480.8780648829,
+        "medIncome": 78815.50496257479
+      },
+      {
+        "turn": 9,
+        "year": 2019,
+        "quarter": 1,
+        "S": 54.36707902030447,
+        "debtGdp": 117.04907392436988,
+        "debtBn": 24294.1097868734,
+        "nominalGdpBn": 20755.49081453716,
+        "primaryDeficitBnAnnual": 1380.9553318559415,
+        "interestBnAnnual": 1331.648559622544,
+        "revenueBn": 3674.806536006188,
+        "outlaysBn": 6387.410427484673,
+        "sentiment": 39.52225427468817,
+        "legitimacy": 39.70499905470431,
+        "homelessness": 529.2254497126128,
+        "overdoses": 60830.76174763035,
+        "medIncome": 79035.42764927319
+      },
+      {
+        "turn": 10,
+        "year": 2019,
+        "quarter": 2,
+        "S": 53.54553061170609,
+        "debtGdp": 119.30452765288729,
+        "debtBn": 25011.09734058738,
+        "nominalGdpBn": 20964.080603341703,
+        "primaryDeficitBnAnnual": 1493.936376506571,
+        "interestBnAnnual": 1383.8034761019815,
+        "revenueBn": 3707.6380875439763,
+        "outlaysBn": 6585.377940152529,
+        "sentiment": 39.88683111352166,
+        "legitimacy": 39.675543845752976,
+        "homelessness": 527.0796641479112,
+        "overdoses": 61119.924173010535,
+        "medIncome": 79256.68138118714
+      },
+      {
+        "turn": 11,
+        "year": 2019,
+        "quarter": 3,
+        "S": 53.37694333054969,
+        "debtGdp": 121.7838067798044,
+        "debtBn": 25791.348460778074,
+        "nominalGdpBn": 21177.978536515162,
+        "primaryDeficitBnAnnual": 1659.032129047504,
+        "interestBnAnnual": 1438.5860205856425,
+        "revenueBn": 3741.3123518348148,
+        "outlaysBn": 6838.930501467961,
+        "sentiment": 41.96984987664831,
+        "legitimacy": 40.25285361211478,
+        "homelessness": 525.0664221248311,
+        "overdoses": 61330.34731654298,
+        "medIncome": 79479.19362392883
+      },
+      {
+        "turn": 12,
+        "year": 2019,
+        "quarter": 4,
+        "S": 53.40506776822385,
+        "debtGdp": 124.46529647871331,
+        "debtBn": 26628.666726623745,
+        "nominalGdpBn": 21394.450887101622,
+        "primaryDeficitBnAnnual": 1827.3734730776578,
+        "interestBnAnnual": 1496.8027955434077,
+        "revenueBn": 3775.358311837652,
+        "outlaysBn": 7099.534580458718,
+        "sentiment": 44.278944197774294,
+        "legitimacy": 41.265927449719385,
+        "homelessness": 523.2012520798594,
+        "overdoses": 61473.591675023585,
+        "medIncome": 79700.44484345758
+      },
+      {
+        "turn": 13,
+        "year": 2020,
+        "quarter": 1,
+        "S": 52.725373198036,
+        "debtGdp": 127.15453685574036,
+        "debtBn": 27477.698877873252,
+        "nominalGdpBn": 21609.688145887638,
+        "primaryDeficitBnAnnual": 1850.1089310307266,
+        "interestBnAnnual": 1557.6122283401305,
+        "revenueBn": 3808.9887142407138,
+        "outlaysBn": 7216.70987361157,
+        "sentiment": 45.42743096866575,
+        "legitimacy": 41.30324733932309,
+        "homelessness": 521.5037202002621,
+        "overdoses": 62039.81993167777,
+        "medIncome": 79916.09714632224
+      },
+      {
+        "turn": 14,
+        "year": 2020,
+        "quarter": 2,
+        "S": 52.987352304028605,
+        "debtGdp": 129.9110875468248,
+        "debtBn": 28354.282135448928,
+        "nominalGdpBn": 21825.91391610742,
+        "primaryDeficitBnAnnual": 1900.4381903343442,
+        "interestBnAnnual": 1617.8635729083283,
+        "revenueBn": 3842.4737662986895,
+        "outlaysBn": 7360.775529541362,
+        "sentiment": 48.874923226112415,
+        "legitimacy": 44.18720421952815,
+        "homelessness": 519.9395777199524,
+        "overdoses": 62501.643455250494,
+        "medIncome": 80131.95276227733
+      },
+      {
+        "turn": 15,
+        "year": 2020,
+        "quarter": 3,
+        "S": 52.745001250340984,
+        "debtGdp": 132.82462968003767,
+        "debtBn": 29281.9581916563,
+        "nominalGdpBn": 22045.578641697586,
+        "primaryDeficitBnAnnual": 2004.0485306904106,
+        "interestBnAnnual": 1678.85062104134,
+        "revenueBn": 3876.255452466496,
+        "outlaysBn": 7559.1546041982465,
+        "sentiment": 49.52944612217163,
+        "legitimacy": 45.53485935652843,
+        "homelessness": 518.4815742442744,
+        "overdoses": 62737.57231025224,
+        "medIncome": 80353.82489835295
+      },
+      {
+        "turn": 16,
+        "year": 2020,
+        "quarter": 4,
+        "S": 51.499783646596924,
+        "debtGdp": 136.0191722956374,
+        "debtBn": 30334.46378097775,
+        "nominalGdpBn": 22301.608860731674,
+        "primaryDeficitBnAnnual": 2433.805691017042,
+        "interestBnAnnual": 1744.6700992844762,
+        "revenueBn": 3921.1223981097924,
+        "outlaysBn": 8099.598188411311,
+        "sentiment": 48.08405765769333,
+        "legitimacy": 57.17630694714523,
+        "homelessness": 511.5335144875448,
+        "overdoses": 62639.132752932055,
+        "medIncome": 80665.42694835686
+      },
+      {
+        "turn": 17,
+        "year": 2021,
+        "quarter": 1,
+        "S": 49.871230941346454,
+        "debtGdp": 139.48108640939478,
+        "debtBn": 31503.22812518977,
+        "nominalGdpBn": 22586.021471559074,
+        "primaryDeficitBnAnnual": 2926.2728523420924,
+        "interestBnAnnual": 1816.8650475563413,
+        "revenueBn": 3979.793903256475,
+        "outlaysBn": 8722.931803154908,
+        "sentiment": 46.77978782749406,
+        "legitimacy": 53.60944101146586,
+        "homelessness": 500.01671814950527,
+        "overdoses": 62695.69097312962,
+        "medIncome": 81075.61946813231
+      },
+      {
+        "turn": 18,
+        "year": 2021,
+        "quarter": 2,
+        "S": 48.50107817367834,
+        "debtGdp": 143.04644964692253,
+        "debtBn": 32730.33299407699,
+        "nominalGdpBn": 22880.912511190832,
+        "primaryDeficitBnAnnual": 3031.2278448393977,
+        "interestBnAnnual": 1893.9463318039075,
+        "revenueBn": 4044.0102737719676,
+        "outlaysBn": 8969.184450415272,
+        "sentiment": 44.95880512091189,
+        "legitimacy": 52.149732763099486,
+        "homelessness": 488.9349256607265,
+        "overdoses": 62601.053625930675,
+        "medIncome": 81523.21510741106
+      },
+      {
+        "turn": 19,
+        "year": 2021,
+        "quarter": 3,
+        "S": 47.59785230706833,
+        "debtGdp": 146.7171265618043,
+        "debtBn": 34017.9180336983,
+        "nominalGdpBn": 23186.057981696038,
+        "primaryDeficitBnAnnual": 3138.164696750925,
+        "interestBnAnnual": 1973.582899269563,
+        "revenueBn": 4109.517487509225,
+        "outlaysBn": 9221.265083529714,
+        "sentiment": 45.038626715821465,
+        "legitimacy": 51.36378702097654,
+        "homelessness": 478.3138293667984,
+        "overdoses": 62524.3179935819,
+        "medIncome": 81984.27243977433
+      },
+      {
+        "turn": 20,
+        "year": 2021,
+        "quarter": 4,
+        "S": 46.76971002519413,
+        "debtGdp": 150.45441621114165,
+        "debtBn": 35354.03757381239,
+        "nominalGdpBn": 23498.172047138825,
+        "primaryDeficitBnAnnual": 3248.656615816254,
+        "interestBnAnnual": 2055.7742660328922,
+        "revenueBn": 4175.7267646987475,
+        "outlaysBn": 9480.157646547894,
+        "sentiment": 45.12570720037527,
+        "legitimacy": 48.794116560592414,
+        "homelessness": 468.2488499803314,
+        "overdoses": 62462.85096076811,
+        "medIncome": 82454.37425781008
+      },
+      {
+        "turn": 21,
+        "year": 2022,
+        "quarter": 1,
+        "S": 45.95567238900584,
+        "debtGdp": 154.17474982140752,
+        "debtBn": 36709.49052706312,
+        "nominalGdpBn": 23810.31301791412,
+        "primaryDeficitBnAnnual": 3361.2188656038725,
+        "interestBnAnnual": 2139.548081925914,
+        "revenueBn": 4241.32469940896,
+        "outlaysBn": 9742.091646938747,
+        "sentiment": 45.20571282318757,
+        "legitimacy": 47.908151632234926,
+        "homelessness": 458.91369963940394,
+        "overdoses": 62857.58243397577,
+        "medIncome": 82923.44802952759
+      },
+      {
+        "turn": 22,
+        "year": 2022,
+        "quarter": 2,
+        "S": 45.206252457633866,
+        "debtGdp": 157.97324353077616,
+        "debtBn": 38122.90506911349,
+        "nominalGdpBn": 24132.50764309744,
+        "primaryDeficitBnAnnual": 3448.2118062214913,
+        "interestBnAnnual": 2224.7449066887525,
+        "revenueBn": 4308.2485843436325,
+        "outlaysBn": 9981.205297253877,
+        "sentiment": 45.67623229688463,
+        "legitimacy": 47.25210454205184,
+        "homelessness": 449.9362286975257,
+        "overdoses": 63178.45740818565,
+        "medIncome": 83404.28992893115
+      },
+      {
+        "turn": 23,
+        "year": 2022,
+        "quarter": 3,
+        "S": 44.73706009996015,
+        "debtGdp": 161.8496707933474,
+        "debtBn": 39596.74574991185,
+        "nominalGdpBn": 24465.138270481686,
+        "primaryDeficitBnAnnual": 3538.1423010169337,
+        "interestBnAnnual": 2313.0452517710632,
+        "revenueBn": 4376.81171314535,
+        "outlaysBn": 10227.999265933347,
+        "sentiment": 45.33577484229426,
+        "legitimacy": 44.76990389560735,
+        "homelessness": 441.3061562120011,
+        "overdoses": 63438.63528488724,
+        "medIncome": 83894.13365602729
+      },
+      {
+        "turn": 24,
+        "year": 2022,
+        "quarter": 4,
+        "S": 44.836540334150754,
+        "debtGdp": 165.76135600338566,
+        "debtBn": 41116.90982874089,
+        "nominalGdpBn": 24804.882645808644,
+        "primaryDeficitBnAnnual": 3630.7624988140988,
+        "interestBnAnnual": 2404.330202943666,
+        "revenueBn": 4446.404214349218,
+        "outlaysBn": 10481.496916106982,
+        "sentiment": 45.39089433356766,
+        "legitimacy": 43.92616197095742,
+        "homelessness": 433.10497150094284,
+        "overdoses": 63647.04383766948,
+        "medIncome": 84387.73369867307
+      },
+      {
+        "turn": 25,
+        "year": 2023,
+        "quarter": 1,
+        "S": 44.93366624933837,
+        "debtGdp": 169.62089754111457,
+        "debtBn": 42650.2125798272,
+        "nominalGdpBn": 25144.432789886152,
+        "primaryDeficitBnAnnual": 3725.135119276949,
+        "interestBnAnnual": 2497.390770319057,
+        "revenueBn": 4515.613272724882,
+        "outlaysBn": 10738.13916232089,
+        "sentiment": 45.441602394033254,
+        "legitimacy": 44.30031916287681,
+        "homelessness": 425.47898948986455,
+        "overdoses": 64253.7443891732,
+        "medIncome": 84874.47199802824
+      },
+      {
+        "turn": 26,
+        "year": 2023,
+        "quarter": 2,
+        "S": 45.102255942135876,
+        "debtGdp": 173.427285150369,
+        "debtBn": 44213.476455938064,
+        "nominalGdpBn": 25493.956396539943,
+        "primaryDeficitBnAnnual": 3682.403194058732,
+        "interestBnAnnual": 2591.996874846992,
+        "revenueBn": 4777.30876862068,
+        "outlaysBn": 11051.708837526403,
+        "sentiment": 45.75930749010406,
+        "legitimacy": 43.589215144383935,
+        "homelessness": 418.4760712845092,
+        "overdoses": 64746.92782406606,
+        "medIncome": 85368.64408518065
+      },
+      {
+        "turn": 27,
+        "year": 2023,
+        "quarter": 3,
+        "S": 46.02697658303198,
+        "debtGdp": 177.07166966314023,
+        "debtBn": 45780.55782100985,
+        "nominalGdpBn": 25854.25320047099,
+        "primaryDeficitBnAnnual": 3533.035579284109,
+        "interestBnAnnual": 2688.320023783616,
+        "revenueBn": 5045.906180620395,
+        "outlaysBn": 11267.26178368812,
+        "sentiment": 47.474583036854995,
+        "legitimacy": 44.56687932694146,
+        "homelessness": 412.0520078932088,
+        "overdoses": 65146.82008500285,
+        "medIncome": 85870.47660856802
+      },
+      {
+        "turn": 28,
+        "year": 2023,
+        "quarter": 4,
+        "S": 47.01200854079589,
+        "debtGdp": 180.73985816762573,
+        "debtBn": 47395.35344798428,
+        "nominalGdpBn": 26222.967046940936,
+        "primaryDeficitBnAnnual": 3626.3079638533163,
+        "interestBnAnnual": 2784.47455555114,
+        "revenueBn": 5124.814193322996,
+        "outlaysBn": 11535.596712727453,
+        "sentiment": 49.49035868525062,
+        "legitimacy": 45.805760574585385,
+        "homelessness": 405.88244073307123,
+        "overdoses": 65467.143121024244,
+        "medIncome": 86376.82228632682
+      },
+      {
+        "turn": 29,
+        "year": 2024,
+        "quarter": 1,
+        "S": 47.46171113519908,
+        "debtGdp": 184.39457890483018,
+        "debtBn": 49042.09505891646,
+        "nominalGdpBn": 26596.27812823504,
+        "primaryDeficitBnAnnual": 3726.4293519632374,
+        "interestBnAnnual": 2883.021448376278,
+        "revenueBn": 5204.52028514343,
+        "outlaysBn": 11813.971085482945,
+        "sentiment": 49.55586919440068,
+        "legitimacy": 46.74053384626428,
+        "homelessness": 400.0206166684458,
+        "overdoses": 66168.64715633765,
+        "medIncome": 86882.23340767043
+      },
+      {
+        "turn": 30,
+        "year": 2024,
+        "quarter": 2,
+        "S": 47.819109507212886,
+        "debtGdp": 187.8444045739816,
+        "debtBn": 50674.85051256373,
+        "nominalGdpBn": 26977.034864302117,
+        "primaryDeficitBnAnnual": 3569.5778845496798,
+        "interestBnAnnual": 2983.7373218103826,
+        "revenueBn": 5487.733932745489,
+        "outlaysBn": 12041.049139105551,
+        "sentiment": 49.37456627984972,
+        "legitimacy": 47.446960789736984,
+        "homelessness": 394.71240706777235,
+        "overdoses": 66731.92501636472,
+        "medIncome": 87390.17694038225
+      },
+      {
+        "turn": 31,
+        "year": 2024,
+        "quarter": 3,
+        "S": 48.1808771581553,
+        "debtGdp": 191.32492526953513,
+        "debtBn": 52364.011071799505,
+        "nominalGdpBn": 27369.15276356702,
+        "primaryDeficitBnAnnual": 3622.0449533443234,
+        "interestBnAnnual": 3083.9683679238556,
+        "revenueBn": 5573.44081633147,
+        "outlaysBn": 12279.454137599649,
+        "sentiment": 49.589629130662715,
+        "legitimacy": 47.98611439114557,
+        "homelessness": 389.8483124585213,
+        "overdoses": 67149.76318784416,
+        "medIncome": 87906.36326522662
+      },
+      {
+        "turn": 32,
+        "year": 2024,
+        "quarter": 4,
+        "S": 47.61249423578437,
+        "debtGdp": 194.82401245056784,
+        "debtBn": 54101.29322829147,
+        "nominalGdpBn": 27769.31475118779,
+        "primaryDeficitBnAnnual": 3709.8410280709268,
+        "interestBnAnnual": 3187.2163419564354,
+        "revenueBn": 5660.516211336158,
+        "outlaysBn": 12557.57358136352,
+        "sentiment": 47.30158763033182,
+        "legitimacy": 59.81386884977829,
+        "homelessness": 388.8611806832058,
+        "overdoses": 67406.03019940051,
+        "medIncome": 88425.28543462396
+      },
+      {
+        "turn": 33,
+        "year": 2025,
+        "quarter": 1,
+        "S": 47.17209221661055,
+        "debtGdp": 198.0799078228362,
+        "debtBn": 55795.865727953234,
+        "nominalGdpBn": 28168.3621227537,
+        "primaryDeficitBnAnnual": 3584.712786259678,
+        "interestBnAnnual": 3292.286060492674,
+        "revenueBn": 5958.1316775649875,
+        "outlaysBn": 12835.13052431734,
+        "sentiment": 45.28908249834115,
+        "legitimacy": 54.22774748747991,
+        "homelessness": 388.8611806832058,
+        "overdoses": 67973.14067452958,
+        "medIncome": 88935.14720984614
+      },
+      {
+        "turn": 34,
+        "year": 2025,
+        "quarter": 2,
+        "S": 47.40985398358005,
+        "debtGdp": 201.17452989568105,
+        "debtBn": 57495.42817204179,
+        "nominalGdpBn": 28579.874500940063,
+        "primaryDeficitBnAnnual": 3425.1441828962315,
+        "interestBnAnnual": 3396.3111575984285,
+        "revenueBn": 6264.114471421136,
+        "outlaysBn": 13085.569811915797,
+        "sentiment": 45.320692206820375,
+        "legitimacy": 51.70752454200774,
+        "homelessness": 388.8611806832058,
+        "overdoses": 68355.37777040429,
+        "medIncome": 89453.43509301852
+      },
+      {
+        "turn": 35,
+        "year": 2025,
+        "quarter": 3,
+        "S": 47.62774391617191,
+        "debtGdp": 204.09676059248125,
+        "debtBn": 59196.7951330075,
+        "nominalGdpBn": 29004.27961774728,
+        "primaryDeficitBnAnnual": 3253.7998625067867,
+        "interestBnAnnual": 3500.673205324929,
+        "revenueBn": 6578.958387922608,
+        "outlaysBn": 13333.431455754324,
+        "sentiment": 45.350038883886455,
+        "legitimacy": 49.107808326945445,
+        "homelessness": 388.8611806832058,
+        "overdoses": 68624.27068009479,
+        "medIncome": 89980.29244821954
+      },
+      {
+        "turn": 36,
+        "year": 2025,
+        "quarter": 4,
+        "S": 46.15212291630583,
+        "debtGdp": 206.82922879639045,
+        "debtBn": 60879.33997056328,
+        "nominalGdpBn": 29434.592163226076,
+        "primaryDeficitBnAnnual": 3075.4741234076437,
+        "interestBnAnnual": 3604.2746030158773,
+        "revenueBn": 6901.285883050486,
+        "outlaysBn": 13581.034609474007,
+        "sentiment": 41.37695713137877,
+        "legitimacy": 38.93041503549899,
+        "homelessness": 388.8611806832058,
+        "overdoses": 68838.55269938217,
+        "medIncome": 90510.08047046303
+      },
+      {
+        "turn": 37,
+        "year": 2026,
+        "quarter": 1,
+        "S": 46.09432672763385,
+        "debtGdp": 209.2145541807683,
+        "debtBn": 62478.97317848897,
+        "nominalGdpBn": 29863.588325936955,
+        "primaryDeficitBnAnnual": 2785.9023783741977,
+        "interestBnAnnual": 3705.809087690231,
+        "revenueBn": 7229.483920423279,
+        "outlaysBn": 13721.195386487709,
+        "sentiment": 41.401113848676836,
+        "legitimacy": 39.54042234158688,
+        "homelessness": 388.8611806832058,
+        "overdoses": 69447.93537154052,
+        "medIncome": 91031.22181432677
+      },
+      {
+        "turn": 38,
+        "year": 2026,
+        "quarter": 2,
+        "S": 47.210602393188154,
+        "debtGdp": 211.42467915252976,
+        "debtBn": 64073.66446127721,
+        "nominalGdpBn": 30305.66947913022,
+        "primaryDeficitBnAnnual": 2596.4665579381954,
+        "interestBnAnnual": 3804.0722426528405,
+        "revenueBn": 7567.181010614432,
+        "outlaysBn": 13967.719811205468,
+        "sentiment": 45.196284072415516,
+        "legitimacy": 41.0000875362701,
+        "homelessness": 388.8611806832058,
+        "overdoses": 69940.79511576722,
+        "medIncome": 91561.07697338314
+      },
+      {
+        "turn": 39,
+        "year": 2026,
+        "quarter": 3,
+        "S": 47.381422643032934,
+        "debtGdp": 213.45431044003686,
+        "debtBn": 65661.47710488863,
+        "nominalGdpBn": 30761.37322761356,
+        "primaryDeficitBnAnnual": 2401.568818689544,
+        "interestBnAnnual": 3902.0905235304917,
+        "revenueBn": 7914.90864522119,
+        "outlaysBn": 14218.567987441227,
+        "sentiment": 45.444475129848364,
+        "legitimacy": 42.11841627215747,
+        "homelessness": 388.8611806832058,
+        "overdoses": 70338.38259760701,
+        "medIncome": 92099.7738601653
+      },
+      {
+        "turn": 40,
+        "year": 2026,
+        "quarter": 4,
+        "S": 47.53898813739765,
+        "debtGdp": 215.47729270820926,
+        "debtBn": 67286.53184790186,
+        "nominalGdpBn": 31226.739023038772,
+        "primaryDeficitBnAnnual": 2452.342110812222,
+        "interestBnAnnual": 3999.1693780466,
+        "revenueBn": 8037.7340702881265,
+        "outlaysBn": 14489.245559146948,
+        "sentiment": 45.463648400126914,
+        "legitimacy": 42.96016761318078,
+        "homelessness": 388.8611806832058,
+        "overdoses": 70655.222333946,
+        "medIncome": 92641.53540474299
+      },
+      {
+        "turn": 41,
+        "year": 2027,
+        "quarter": 1,
+        "S": 47.691656725141065,
+        "debtGdp": 217.44854217546663,
+        "debtBn": 68913.10611351003,
+        "nominalGdpBn": 31691.684581587906,
+        "primaryDeficitBnAnnual": 2503.8464167325674,
+        "interestBnAnnual": 4097.198596671802,
+        "revenueBn": 8160.2095203566205,
+        "outlaysBn": 14761.25453376099,
+        "sentiment": 45.480862680361824,
+        "legitimacy": 43.58251882782454,
+        "homelessness": 388.8611806832058,
+        "overdoses": 71344.7472611006,
+        "medIncome": 93174.5092942618
+      },
+      {
+        "turn": 42,
+        "year": 2027,
+        "quarter": 2,
+        "S": 47.82936798163061,
+        "debtGdp": 219.43391306005574,
+        "debtBn": 70595.99638494654,
+        "nominalGdpBn": 32171.87143065962,
+        "primaryDeficitBnAnnual": 2557.194469321208,
+        "interestBnAnnual": 4197.344541284823,
+        "revenueBn": 8286.500353287747,
+        "outlaysBn": 15041.039363893778,
+        "sentiment": 45.49687988518664,
+        "legitimacy": 44.05970328571184,
+        "homelessness": 388.8611806832058,
+        "overdoses": 71902.42488267078,
+        "medIncome": 93716.43781563148
+      },
+      {
+        "turn": 43,
+        "year": 2027,
+        "quarter": 3,
+        "S": 48.74160860057504,
+        "debtGdp": 221.43234955174935,
+        "debtBn": 72337.4138692986,
+        "nominalGdpBn": 32667.952092696894,
+        "primaryDeficitBnAnnual": 2612.480687049583,
+        "interestBnAnnual": 4300.9940469554085,
+        "revenueBn": 8416.758119036202,
+        "outlaysBn": 15330.232853041194,
+        "sentiment": 47.5117614588094,
+        "legitimacy": 44.92833496367529,
+        "homelessness": 388.8611806832058,
+        "overdoses": 72352.30062082094,
+        "medIncome": 94267.44619352915
+      },
+      {
+        "turn": 44,
+        "year": 2027,
+        "quarter": 4,
+        "S": 49.63013302796882,
+        "debtGdp": 223.42423088013462,
+        "debtBn": 74119.95995616796,
+        "nominalGdpBn": 33174.53960306246,
+        "primaryDeficitBnAnnual": 2669.276424821619,
+        "interestBnAnnual": 4407.479978802125,
+        "revenueBn": 8549.616475772473,
+        "outlaysBn": 15626.372879396216,
+        "sentiment": 49.4954505884921,
+        "legitimacy": 46.077545408491744,
+        "homelessness": 388.8611806832058,
+        "overdoses": 72710.80916742115,
+        "medIncome": 94821.6204439739
+      },
+      {
+        "turn": 45,
+        "year": 2028,
+        "quarter": 1,
+        "S": 50.01380081880595,
+        "debtGdp": 225.41533778817245,
+        "debtBn": 75934.6662662589,
+        "nominalGdpBn": 33686.55700687781,
+        "primaryDeficitBnAnnual": 2767.828062397255,
+        "interestBnAnnual": 4515.774898738868,
+        "revenueBn": 8683.712606419424,
+        "outlaysBn": 15967.315567555546,
+        "sentiment": 49.529505901454414,
+        "legitimacy": 46.93800059281969,
+        "homelessness": 388.8611806832058,
+        "overdoses": 73386.5096022246,
+        "medIncome": 95372.90902371572
+      },
+      {
+        "turn": 46,
+        "year": 2028,
+        "quarter": 2,
+        "S": 50.49392520125181,
+        "debtGdp": 227.42654831445122,
+        "debtBn": 77802.30192753376,
+        "nominalGdpBn": 34209.859184935805,
+        "primaryDeficitBnAnnual": 2869.2401346099887,
+        "interestBnAnnual": 4626.802920479981,
+        "revenueBn": 8820.613002210406,
+        "outlaysBn": 16316.656057300375,
+        "sentiment": 49.74923460368243,
+        "legitimacy": 47.58889154209934,
+        "homelessness": 388.8611806832058,
+        "overdoses": 73871.88245588419,
+        "medIncome": 95927.34195058612
+      },
+      {
+        "turn": 47,
+        "year": 2028,
+        "quarter": 3,
+        "S": 50.15254815128517,
+        "debtGdp": 229.47872155714305,
+        "debtBn": 79745.8690133355,
+        "nominalGdpBn": 34750.87732414345,
+        "primaryDeficitBnAnnual": 2974.0973673404733,
+        "interestBnAnnual": 4741.916777615434,
+        "revenueBn": 8962.001688005561,
+        "outlaysBn": 16678.015832961468,
+        "sentiment": 47.56510512398936,
+        "legitimacy": 47.58290623268694,
+        "homelessness": 388.8611806832058,
+        "overdoses": 74207.94956560235,
+        "medIncome": 96491.08747210493
+      },
+      {
+        "turn": 48,
+        "year": 2028,
+        "quarter": 4,
+        "S": 49.884001100049005,
+        "debtGdp": 231.50760497566645,
+        "debtBn": 81732.33716094721,
+        "nominalGdpBn": 35304.38543024883,
+        "primaryDeficitBnAnnual": 3025.40981040121,
+        "interestBnAnnual": 4860.922715729969,
+        "revenueBn": 9106.497450277804,
+        "outlaysBn": 16992.829976408982,
+        "sentiment": 45.56956474268224,
+        "legitimacy": 59.07629478262352,
+        "homelessness": 388.8611806832058,
+        "overdoses": 74475.09916096876,
+        "medIncome": 97058.09343004256
+      },
+      {
+        "turn": 49,
+        "year": 2029,
+        "quarter": 1,
+        "S": 48.607379309732856,
+        "debtGdp": 233.57416208568955,
+        "debtBn": 83756.5342701273,
+        "nominalGdpBn": 35858.647001974554,
+        "primaryDeficitBnAnnual": 3233.8034436102535,
+        "interestBnAnnual": 4980.894474719889,
+        "revenueBn": 9251.569582801136,
+        "outlaysBn": 17466.26750113128,
+        "sentiment": 41.590240717273076,
+        "legitimacy": 47.22801297292808,
+        "homelessness": 388.8611806832058,
+        "overdoses": 75124.76538192337,
+        "medIncome": 97619.47487466168
+      },
+      {
+        "turn": 50,
+        "year": 2029,
+        "quarter": 2,
+        "S": 48.769620582787624,
+        "debtGdp": 235.6502062188125,
+        "debtBn": 85853.21656329768,
+        "nominalGdpBn": 36432.480981399545,
+        "primaryDeficitBnAnnual": 3309.57581786383,
+        "interestBnAnnual": 5105.781132282125,
+        "revenueBn": 9401.856419524827,
+        "outlaysBn": 17817.213369670782,
+        "sentiment": 41.20246912204646,
+        "legitimacy": 45.825758114848604,
+        "homelessness": 388.8611806832058,
+        "overdoses": 75648.92447291868,
+        "medIncome": 98190.33459712178
+      },
+      {
+        "turn": 51,
+        "year": 2029,
+        "quarter": 3,
+        "S": 50.05726392891125,
+        "debtGdp": 237.67261016662843,
+        "debtBn": 87987.36268238597,
+        "nominalGdpBn": 37020.40492621318,
+        "primaryDeficitBnAnnual": 3238.325021266637,
+        "interestBnAnnual": 5234.293064614908,
+        "revenueBn": 9684.204117739084,
+        "outlaysBn": 18156.822203620628,
+        "sentiment": 45.51125842194139,
+        "legitimacy": 45.7466214426749,
+        "homelessness": 388.8611806832058,
+        "overdoses": 76070.71842641062,
+        "medIncome": 98761.08107735826
+      },
+      {
+        "turn": 52,
+        "year": 2029,
+        "quarter": 4,
+        "S": 50.36434794820734,
+        "debtGdp": 239.75429754308152,
+        "debtBn": 90210.98030286054,
+        "nominalGdpBn": 37626.428901300715,
+        "primaryDeficitBnAnnual": 3462.1826034866663,
+        "interestBnAnnual": 5365.639774189268,
+        "revenueBn": 9843.0271909247,
+        "outlaysBn": 18670.849568600635,
+        "sentiment": 45.59321109692487,
+        "legitimacy": 45.708019229339016,
+        "homelessness": 388.8611806832058,
+        "overdoses": 76406.01480247633,
+        "medIncome": 99338.80907450628
+      },
+      {
+        "turn": 53,
+        "year": 2030,
+        "quarter": 1,
+        "S": 50.77822506347276,
+        "debtGdp": 240.81289051655685,
+        "debtBn": 92403.51686837761,
+        "nominalGdpBn": 38371.49941191562,
+        "primaryDeficitBnAnnual": 3378.042561084383,
+        "interestBnAnnual": 5519.818955925312,
+        "revenueBn": 10190.63415657299,
+        "outlaysBn": 19088.495673582685,
+        "sentiment": 46.16213100983582,
+        "legitimacy": 45.820137915115744,
+        "homelessness": 388.8611806832058,
+        "overdoses": 77108.80260145408,
+        "medIncome": 100077.70830314225
+      },
+      {
+        "turn": 54,
+        "year": 2030,
+        "quarter": 2,
+        "S": 50.72677047745631,
+        "debtGdp": 241.9088597610857,
+        "debtBn": 94626.72998285049,
+        "nominalGdpBn": 39116.68637366397,
+        "primaryDeficitBnAnnual": 3271.345461394376,
+        "interestBnAnnual": 5651.862406329376,
+        "revenueBn": 10560.839358191293,
+        "outlaysBn": 19484.047225915045,
+        "sentiment": 45.80720132763905,
+        "legitimacy": 45.91661952915748,
+        "homelessness": 388.8611806832058,
+        "overdoses": 77675.82086713132,
+        "medIncome": 100783.07730700838
+      },
+      {
+        "turn": 55,
+        "year": 2030,
+        "quarter": 3,
+        "S": 51.412823393973525,
+        "debtGdp": 243.15237803755764,
+        "debtBn": 96882.62138537667,
+        "nominalGdpBn": 39844.40628025117,
+        "primaryDeficitBnAnnual": 3172.739026993686,
+        "interestBnAnnual": 5783.211142432055,
+        "revenueBn": 10916.777309598578,
+        "outlaysBn": 19872.727479024317,
+        "sentiment": 48.14554111175795,
+        "legitimacy": 46.47747679090111,
+        "homelessness": 388.8611806832058,
+        "overdoses": 78132.10385466476,
+        "medIncome": 101440.91846896954
+      },
+      {
+        "turn": 56,
+        "year": 2030,
+        "quarter": 4,
+        "S": 51.97783930537221,
+        "debtGdp": 244.94444822451473,
+        "debtBn": 99228.67033068647,
+        "nominalGdpBn": 40510.683565170664,
+        "primaryDeficitBnAnnual": 3403.7330983019583,
+        "interestBnAnnual": 5910.1449659079535,
+        "revenueBn": 11099.146422864284,
+        "outlaysBn": 20413.024487074195,
+        "sentiment": 49.86098411785543,
+        "legitimacy": 47.328859212471585,
+        "homelessness": 388.8611806832058,
+        "overdoses": 78494.81657473536,
+        "medIncome": 102006.17411945932
+      },
+      {
+        "turn": 57,
+        "year": 2031,
+        "quarter": 1,
+        "S": 51.6860826010781,
+        "debtGdp": 247.6867559686567,
+        "debtBn": 101682.33789291652,
+        "nominalGdpBn": 41052.795695617984,
+        "primaryDeficitBnAnnual": 3924.218310366856,
+        "interestBnAnnual": 6033.3780740532775,
+        "revenueBn": 11207.599917398418,
+        "outlaysBn": 21165.196301818552,
+        "sentiment": 49.25970508652105,
+        "legitimacy": 47.805578626354695,
+        "homelessness": 388.8611806832058,
+        "overdoses": 79161.69174693612,
+        "medIncome": 102417.50930431749
+      },
+      {
+        "turn": 58,
+        "year": 2031,
+        "quarter": 2,
+        "S": 50.87960884735305,
+        "debtGdp": 251.10974870041738,
+        "debtBn": 104319.42625957319,
+        "nominalGdpBn": 41543.35974587345,
+        "primaryDeficitBnAnnual": 4410.527824860223,
+        "interestBnAnnual": 6173.8320406188805,
+        "revenueBn": 11259.080948164388,
+        "outlaysBn": 21843.44081364349,
+        "sentiment": 46.65773773251512,
+        "legitimacy": 48.019461317103506,
+        "homelessness": 388.8611806832058,
+        "overdoses": 79641.00516932122,
+        "medIncome": 102764.61113237507
+      },
+      {
+        "turn": 59,
+        "year": 2031,
+        "quarter": 3,
+        "S": 48.75402149498715,
+        "debtGdp": 254.54575938215388,
+        "debtBn": 107122.27680707238,
+        "nominalGdpBn": 42083.701204484765,
+        "primaryDeficitBnAnnual": 4786.825601374778,
+        "interestBnAnnual": 6340.567236614101,
+        "revenueBn": 11321.956305896161,
+        "outlaysBn": 22449.34914388504,
+        "sentiment": 40.45074247667382,
+        "legitimacy": 35.637746486405725,
+        "homelessness": 388.8611806832058,
+        "overdoses": 79966.89536027079,
+        "medIncome": 103173.7941309623
+      },
+      {
+        "turn": 60,
+        "year": 2031,
+        "quarter": 4,
+        "S": 49.32164465518339,
+        "debtGdp": 257.69110770316723,
+        "debtBn": 110029.7221648734,
+        "nominalGdpBn": 42698.29997068271,
+        "primaryDeficitBnAnnual": 5021.441663180494,
+        "interestBnAnnual": 6521.195413956849,
+        "revenueBn": 11433.301947331574,
+        "outlaysBn": 22975.939024468917,
+        "sentiment": 42.456127377654305,
+        "legitimacy": 37.353436471214046,
+        "homelessness": 388.8611806832058,
+        "overdoses": 80165.91407209527,
+        "medIncome": 103666.8630430871
+      }
+    ]
+  }
+}

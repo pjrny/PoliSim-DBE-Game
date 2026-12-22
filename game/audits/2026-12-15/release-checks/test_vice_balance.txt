@@ -1,0 +1,28 @@
+=== PoliSim-DBE vNext Vice Balance Tests ===
+
+(V1) Presidential enactment: OK
+(V2) Opposition denial: OK
+(V3) Non-presidential governing-party denial: OK
+(V4) AI admin bypass (opposition): OK
+(V5) AI admin bypass (non-presidential): OK
+(V6) Atomic opposition rejection: OK
+(V7) Atomic non-presidential rejection: OK
+(V8) Atomic same-option rejection: OK
+(V9) Atomic cooldown rejection: OK
+(V10) Side-effect-free preview: OK
+(V11) Current-option-only effects: OK
+(V12) No repeated-click harvesting: OK
+(V13) Cancelling voter deltas: OK
+(V14) Financial consistency: OK
+(V15) Bounded harm: OK
+(V16) Voter transition deltas: OK
+(V17) Queue structure: OK
+(V18) Quarterly queue exhaustion: OK
+(V19) Monthly treatment/control queue integration: OK
+(V20) Weekly treatment/control queue integration: OK
+(V21) Authority labels: OK
+(V22) Harm stack collapse: OK
+(V23) Repeatable delta semantics: OK
+
+=== Vice Balance Test Summary ===
+All vice balance checks passed ✔

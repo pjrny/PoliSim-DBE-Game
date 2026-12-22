@@ -1,0 +1,1930 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-18T16:28:12.895Z",
+  "configuration": {
+    "scenarios": [
+      "gfc2008",
+      "realign2016",
+      "dbe2030"
+    ],
+    "elapsedYears": 1,
+    "requestedElapsedYears": 1,
+    "cadences": [
+      "quarterly",
+      "monthly",
+      "weekly"
+    ],
+    "actualUtcNoonCalendar": true,
+    "horizons": {
+      "gfc2008": {
+        "requestedElapsedYears": 1,
+        "requestedTargetEnd": "2009-01-01T12:00:00.000Z",
+        "targetEnd": "2009-01-01T12:00:00.000Z",
+        "extendedToSharedEndpoint": false,
+        "realizedElapsedYears": 1.0020739645577939
+      },
+      "realign2016": {
+        "requestedElapsedYears": 1,
+        "requestedTargetEnd": "2018-01-01T12:00:00.000Z",
+        "targetEnd": "2018-01-01T12:00:00.000Z",
+        "extendedToSharedEndpoint": false,
+        "realizedElapsedYears": 0.9993360575508052
+      },
+      "dbe2030": {
+        "requestedElapsedYears": 1,
+        "requestedTargetEnd": "2031-01-01T12:00:00.000Z",
+        "targetEnd": "2031-01-01T12:00:00.000Z",
+        "extendedToSharedEndpoint": false,
+        "realizedElapsedYears": 0.9993360575508052
+      }
+    },
+    "horizonRule": "The requested elapsed time is a minimum. Every cadence for a scenario extends to the earliest actual UTC-noon endpoint shared by all three calendars on or after that request.",
+    "perturbationsSkipped": false
+  },
+  "status": "diagnostics_complete",
+  "executionCounts": {
+    "executedPaths": 26,
+    "cadencePathsIncludingRepeats": 18,
+    "perturbationPaths": 8,
+    "repeatPairs": 9
+  },
+  "interpretation": "Exploratory within-engine associations at identical actual calendar endpoints. Any horizon extension to a shared endpoint is disclosed in configuration.horizons. Quarterly/monthly/weekly paths are not independent evidence, causal regression, or historical validation. Small perturbations are diagnostic candidates only; no coefficient was updated or promoted.",
+  "campaignPartyVoters": {
+    "status": "not_measured",
+    "reason": "No validated mapping from party/bloc approval to observed voter outcomes is available."
+  },
+  "repeats": [
+    {
+      "scenario": "gfc2008",
+      "cadence": "quarterly",
+      "firstSha256": "25a650564f39a4cda6e78c6cbf82758002201d727fc1287cac944dfd77564815",
+      "secondSha256": "25a650564f39a4cda6e78c6cbf82758002201d727fc1287cac944dfd77564815",
+      "identical": true,
+      "firstPeriods": 4,
+      "secondPeriods": 4,
+      "sharedCalendarEndpoint": "2009-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "gfc2008",
+      "cadence": "monthly",
+      "firstSha256": "8b6f60bdf13cc74afa35b64df9f9aaae268f5f3cfd19c3927c9595d2558241e9",
+      "secondSha256": "8b6f60bdf13cc74afa35b64df9f9aaae268f5f3cfd19c3927c9595d2558241e9",
+      "identical": true,
+      "firstPeriods": 12,
+      "secondPeriods": 12,
+      "sharedCalendarEndpoint": "2009-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "gfc2008",
+      "cadence": "weekly",
+      "firstSha256": "fc3abbb67e0001414c9e41e91157dae16380c4ffdf3d6bc01bc082341d39ae37",
+      "secondSha256": "fc3abbb67e0001414c9e41e91157dae16380c4ffdf3d6bc01bc082341d39ae37",
+      "identical": true,
+      "firstPeriods": 52,
+      "secondPeriods": 52,
+      "sharedCalendarEndpoint": "2009-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "realign2016",
+      "cadence": "quarterly",
+      "firstSha256": "c24516954f53851aebcb71e2c323dbd6ff922ccdfc7ee50e088e25afb19e8fa8",
+      "secondSha256": "c24516954f53851aebcb71e2c323dbd6ff922ccdfc7ee50e088e25afb19e8fa8",
+      "identical": true,
+      "firstPeriods": 4,
+      "secondPeriods": 4,
+      "sharedCalendarEndpoint": "2018-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "realign2016",
+      "cadence": "monthly",
+      "firstSha256": "f1a6cb95af22dc0e50d71ccc8c199761129ba579f9b9c917d6fb1c60807191d3",
+      "secondSha256": "f1a6cb95af22dc0e50d71ccc8c199761129ba579f9b9c917d6fb1c60807191d3",
+      "identical": true,
+      "firstPeriods": 12,
+      "secondPeriods": 12,
+      "sharedCalendarEndpoint": "2018-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "realign2016",
+      "cadence": "weekly",
+      "firstSha256": "dfdacf1b8e24b1440878d45af3f23e189783d33d545ab9c370310df8f7519f1d",
+      "secondSha256": "dfdacf1b8e24b1440878d45af3f23e189783d33d545ab9c370310df8f7519f1d",
+      "identical": true,
+      "firstPeriods": 52,
+      "secondPeriods": 52,
+      "sharedCalendarEndpoint": "2018-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "dbe2030",
+      "cadence": "quarterly",
+      "firstSha256": "00cd54f0a4261b4869c0f9f4f9a44b0e2e2bf062031efc423d4650c3649133aa",
+      "secondSha256": "00cd54f0a4261b4869c0f9f4f9a44b0e2e2bf062031efc423d4650c3649133aa",
+      "identical": true,
+      "firstPeriods": 4,
+      "secondPeriods": 4,
+      "sharedCalendarEndpoint": "2031-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "dbe2030",
+      "cadence": "monthly",
+      "firstSha256": "b24488cf6531bd8247a886a4bf7ac4ce9a70c929615bf87a9dc6a94bb3ba2dc4",
+      "secondSha256": "b24488cf6531bd8247a886a4bf7ac4ce9a70c929615bf87a9dc6a94bb3ba2dc4",
+      "identical": true,
+      "firstPeriods": 12,
+      "secondPeriods": 12,
+      "sharedCalendarEndpoint": "2031-01-01T12:00:00.000Z"
+    },
+    {
+      "scenario": "dbe2030",
+      "cadence": "weekly",
+      "firstSha256": "7361f30c0678816e58f86845713b62ec15c9d99f76c372a9aae1e01ea0ac99fe",
+      "secondSha256": "7361f30c0678816e58f86845713b62ec15c9d99f76c372a9aae1e01ea0ac99fe",
+      "identical": true,
+      "firstPeriods": 52,
+      "secondPeriods": 52,
+      "sharedCalendarEndpoint": "2031-01-01T12:00:00.000Z"
+    }
+  ],
+  "comparisons": [
+    {
+      "scenario": "gfc2008",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "monthly",
+      "label": "monthly minus quarterly",
+      "sharedCalendarEndpoints": 4,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2008-04-01T12:00:00.000Z",
+          "baselineTurn": 1,
+          "treatmentTurn": 3,
+          "deltas": {
+            "gdp_level": -0.08306711467594141,
+            "gdp_nominal": 7.364602122117503,
+            "unemployment": -0.011333131396852103,
+            "debt_gdp": -0.028234744549507695,
+            "inflation": -0.00021715936052468798,
+            "med_income": -0.30449256028805394,
+            "revenue_bn": -14.617841016630337,
+            "outlays_bn": 7.016580348873958,
+            "deficit_bn": 21.634421365504295,
+            "homelessness": -0.04350850722528321,
+            "overdoses": 0,
+            "incarcerated": 0.000003056926126010495
+          }
+        },
+        {
+          "periodEnd": "2008-07-01T12:00:00.000Z",
+          "baselineTurn": 2,
+          "treatmentTurn": 6,
+          "deltas": {
+            "gdp_level": 0.27777429879279225,
+            "gdp_nominal": 10.512336036435954,
+            "unemployment": -0.01625825730428687,
+            "debt_gdp": -0.045186270535594986,
+            "inflation": 0.0003355961171789268,
+            "med_income": 0.3739488654973684,
+            "revenue_bn": -3.9836949333421217,
+            "outlays_bn": 7.367507670936902,
+            "deficit_bn": 11.351202604279024,
+            "homelessness": -0.046255248940269666,
+            "overdoses": -7.275957614183426e-12,
+            "incarcerated": 0.0000061027754600928574
+          }
+        },
+        {
+          "periodEnd": "2008-10-01T12:00:00.000Z",
+          "baselineTurn": 3,
+          "treatmentTurn": 9,
+          "deltas": {
+            "gdp_level": 2.2506235088912945,
+            "gdp_nominal": 17.645446987369724,
+            "unemployment": -0.0355266395049183,
+            "debt_gdp": -0.07361239662814967,
+            "inflation": 0.003225987236796346,
+            "med_income": 4.531776827236172,
+            "revenue_bn": -17.290399096919373,
+            "outlays_bn": 12.33868497361118,
+            "deficit_bn": 29.629084070530553,
+            "homelessness": -0.11722346926740101,
+            "overdoses": -7.275957614183426e-12,
+            "incarcerated": 0.00000920365148449065
+          }
+        },
+        {
+          "periodEnd": "2009-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 12,
+          "deltas": {
+            "gdp_level": 5.8969238439131,
+            "gdp_nominal": 29.233953697199468,
+            "unemployment": -0.07059291159842562,
+            "debt_gdp": -0.11848407126794314,
+            "inflation": 0.007812708600608065,
+            "med_income": 12.182912882286473,
+            "revenue_bn": -30.773084593745352,
+            "outlays_bn": 21.36376904357803,
+            "deficit_bn": 52.136853637323384,
+            "homelessness": -0.27253249973171023,
+            "overdoses": -7.275957614183426e-12,
+            "incarcerated": 0.000012292009792247427
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 4,
+          "meanDelta": 2.0855636342303114,
+          "maxAbsDelta": 5.8969238439131,
+          "endpointDelta": 5.8969238439131,
+          "signChangesAmongNonzeroDeltas": 1
+        },
+        "gdp_nominal": {
+          "n": 4,
+          "meanDelta": 16.189084710780662,
+          "maxAbsDelta": 29.233953697199468,
+          "endpointDelta": 29.233953697199468,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 4,
+          "meanDelta": -0.033427734951120724,
+          "maxAbsDelta": 0.07059291159842562,
+          "endpointDelta": -0.07059291159842562,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 4,
+          "meanDelta": -0.06637937074529887,
+          "maxAbsDelta": 0.11848407126794314,
+          "endpointDelta": -0.11848407126794314,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 4,
+          "meanDelta": 0.0027892831485146624,
+          "maxAbsDelta": 0.007812708600608065,
+          "endpointDelta": 0.007812708600608065,
+          "signChangesAmongNonzeroDeltas": 1
+        },
+        "med_income": {
+          "n": 4,
+          "meanDelta": 4.19603650368299,
+          "maxAbsDelta": 12.182912882286473,
+          "endpointDelta": 12.182912882286473,
+          "signChangesAmongNonzeroDeltas": 1
+        },
+        "revenue_bn": {
+          "n": 4,
+          "meanDelta": -16.666254910159296,
+          "maxAbsDelta": 30.773084593745352,
+          "endpointDelta": -30.773084593745352,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 4,
+          "meanDelta": 12.021635509250018,
+          "maxAbsDelta": 21.36376904357803,
+          "endpointDelta": 21.36376904357803,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 4,
+          "meanDelta": 28.687890419409314,
+          "maxAbsDelta": 52.136853637323384,
+          "endpointDelta": 52.136853637323384,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 4,
+          "meanDelta": -0.11987993129116603,
+          "maxAbsDelta": 0.27253249973171023,
+          "endpointDelta": -0.27253249973171023,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "overdoses": {
+          "n": 4,
+          "meanDelta": -5.4569682106375694e-12,
+          "maxAbsDelta": 7.275957614183426e-12,
+          "endpointDelta": -7.275957614183426e-12,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 4,
+          "meanDelta": 0.000007663840715710357,
+          "maxAbsDelta": 0.000012292009792247427,
+          "endpointDelta": 0.000012292009792247427,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 1,
+      "duplicateTreatmentEndpointsRemoved": 1,
+      "sparseSharedDateCoverage": false
+    },
+    {
+      "scenario": "gfc2008",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "weekly",
+      "label": "weekly minus quarterly",
+      "sharedCalendarEndpoints": 1,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2009-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 52,
+          "deltas": {
+            "gdp_level": 8.190767329408118,
+            "gdp_nominal": 40.90986943265489,
+            "unemployment": -0.09630874119279742,
+            "debt_gdp": -0.16690466746460686,
+            "inflation": 0.010539895491824214,
+            "med_income": 16.74769746356469,
+            "revenue_bn": -41.69544178738943,
+            "outlays_bn": 30.357685317459072,
+            "deficit_bn": 72.0531271048485,
+            "homelessness": -0.37421227920322053,
+            "overdoses": -1.4551915228366852e-11,
+            "incarcerated": 0.000017016430502447832
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 1,
+          "meanDelta": 8.190767329408118,
+          "maxAbsDelta": 8.190767329408118,
+          "endpointDelta": 8.190767329408118,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "gdp_nominal": {
+          "n": 1,
+          "meanDelta": 40.90986943265489,
+          "maxAbsDelta": 40.90986943265489,
+          "endpointDelta": 40.90986943265489,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 1,
+          "meanDelta": -0.09630874119279742,
+          "maxAbsDelta": 0.09630874119279742,
+          "endpointDelta": -0.09630874119279742,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 1,
+          "meanDelta": -0.16690466746460686,
+          "maxAbsDelta": 0.16690466746460686,
+          "endpointDelta": -0.16690466746460686,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 1,
+          "meanDelta": 0.010539895491824214,
+          "maxAbsDelta": 0.010539895491824214,
+          "endpointDelta": 0.010539895491824214,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "med_income": {
+          "n": 1,
+          "meanDelta": 16.74769746356469,
+          "maxAbsDelta": 16.74769746356469,
+          "endpointDelta": 16.74769746356469,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "revenue_bn": {
+          "n": 1,
+          "meanDelta": -41.69544178738943,
+          "maxAbsDelta": 41.69544178738943,
+          "endpointDelta": -41.69544178738943,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 1,
+          "meanDelta": 30.357685317459072,
+          "maxAbsDelta": 30.357685317459072,
+          "endpointDelta": 30.357685317459072,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 1,
+          "meanDelta": 72.0531271048485,
+          "maxAbsDelta": 72.0531271048485,
+          "endpointDelta": 72.0531271048485,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 1,
+          "meanDelta": -0.37421227920322053,
+          "maxAbsDelta": 0.37421227920322053,
+          "endpointDelta": -0.37421227920322053,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "overdoses": {
+          "n": 1,
+          "meanDelta": -1.4551915228366852e-11,
+          "maxAbsDelta": 1.4551915228366852e-11,
+          "endpointDelta": -1.4551915228366852e-11,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 1,
+          "meanDelta": 0.000017016430502447832,
+          "maxAbsDelta": 0.000017016430502447832,
+          "endpointDelta": 0.000017016430502447832,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 1,
+      "duplicateTreatmentEndpointsRemoved": 1,
+      "sparseSharedDateCoverage": true
+    },
+    {
+      "scenario": "realign2016",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "monthly",
+      "label": "monthly minus quarterly",
+      "sharedCalendarEndpoints": 4,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2017-04-01T12:00:00.000Z",
+          "baselineTurn": 1,
+          "treatmentTurn": 3,
+          "deltas": {
+            "gdp_level": -0.05676930099070887,
+            "gdp_nominal": 5.64056668469857,
+            "unemployment": -0.002046037649443555,
+            "debt_gdp": -0.030252853051763395,
+            "inflation": -0.0013873098990024868,
+            "med_income": -0.2390851325035328,
+            "revenue_bn": -3.129134133578191,
+            "outlays_bn": 8.76474792904446,
+            "deficit_bn": 11.893882062622652,
+            "homelessness": -0.007667478683515583,
+            "overdoses": 0,
+            "incarcerated": 0.0000027941977700507437
+          }
+        },
+        {
+          "periodEnd": "2017-07-01T12:00:00.000Z",
+          "baselineTurn": 2,
+          "treatmentTurn": 6,
+          "deltas": {
+            "gdp_level": -0.15360645958207897,
+            "gdp_nominal": 10.0301726375219,
+            "unemployment": -0.003758179073631851,
+            "debt_gdp": -0.05306193596608466,
+            "inflation": -0.002011108290899566,
+            "med_income": -0.5613409132492961,
+            "revenue_bn": -1.980507678504182,
+            "outlays_bn": 11.07071159647785,
+            "deficit_bn": 13.051219274982031,
+            "homelessness": -0.014721068128551451,
+            "overdoses": 7.275957614183426e-12,
+            "incarcerated": 0.000005642455242593769
+          }
+        },
+        {
+          "periodEnd": "2017-10-01T12:00:00.000Z",
+          "baselineTurn": 3,
+          "treatmentTurn": 9,
+          "deltas": {
+            "gdp_level": -0.31015617215962266,
+            "gdp_nominal": 13.387510982815002,
+            "unemployment": -0.0051343453166019515,
+            "debt_gdp": -0.06978020041628952,
+            "inflation": -0.0018155727626494311,
+            "med_income": -1.0053166281431913,
+            "revenue_bn": -1.0248811081019085,
+            "outlays_bn": 12.94209889945887,
+            "deficit_bn": 13.966980007560778,
+            "homelessness": -0.021043246212343547,
+            "overdoses": 7.275957614183426e-12,
+            "incarcerated": 0.000008542168521863402
+          }
+        },
+        {
+          "periodEnd": "2018-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 12,
+          "deltas": {
+            "gdp_level": -0.4788776698442234,
+            "gdp_nominal": 15.91609728459298,
+            "unemployment": -0.006272005670549419,
+            "debt_gdp": -0.08166832240014799,
+            "inflation": -0.00168522722850728,
+            "med_income": -1.4719464956579031,
+            "revenue_bn": -0.15207361552620569,
+            "outlays_bn": 14.168145079523129,
+            "deficit_bn": 14.320218695049334,
+            "homelessness": -0.027055245714450393,
+            "overdoses": 0,
+            "incarcerated": 0.000011430176405813341
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 4,
+          "meanDelta": -0.24985240064415848,
+          "maxAbsDelta": 0.4788776698442234,
+          "endpointDelta": -0.4788776698442234,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "gdp_nominal": {
+          "n": 4,
+          "meanDelta": 11.243586897407113,
+          "maxAbsDelta": 15.91609728459298,
+          "endpointDelta": 15.91609728459298,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 4,
+          "meanDelta": -0.004302641927556694,
+          "maxAbsDelta": 0.006272005670549419,
+          "endpointDelta": -0.006272005670549419,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 4,
+          "meanDelta": -0.05869082795857139,
+          "maxAbsDelta": 0.08166832240014799,
+          "endpointDelta": -0.08166832240014799,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 4,
+          "meanDelta": -0.001724804545264691,
+          "maxAbsDelta": 0.002011108290899566,
+          "endpointDelta": -0.00168522722850728,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "med_income": {
+          "n": 4,
+          "meanDelta": -0.8194222923884809,
+          "maxAbsDelta": 1.4719464956579031,
+          "endpointDelta": -1.4719464956579031,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "revenue_bn": {
+          "n": 4,
+          "meanDelta": -1.5716491339276217,
+          "maxAbsDelta": 3.129134133578191,
+          "endpointDelta": -0.15207361552620569,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 4,
+          "meanDelta": 11.736425876126077,
+          "maxAbsDelta": 14.168145079523129,
+          "endpointDelta": 14.168145079523129,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 4,
+          "meanDelta": 13.308075010053699,
+          "maxAbsDelta": 14.320218695049334,
+          "endpointDelta": 14.320218695049334,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 4,
+          "meanDelta": -0.017621759684715244,
+          "maxAbsDelta": 0.027055245714450393,
+          "endpointDelta": -0.027055245714450393,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "overdoses": {
+          "n": 4,
+          "meanDelta": 3.637978807091713e-12,
+          "maxAbsDelta": 7.275957614183426e-12,
+          "endpointDelta": 0,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 4,
+          "meanDelta": 0.000007102249485080314,
+          "maxAbsDelta": 0.000011430176405813341,
+          "endpointDelta": 0.000011430176405813341,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 0,
+      "duplicateTreatmentEndpointsRemoved": 0,
+      "sparseSharedDateCoverage": false
+    },
+    {
+      "scenario": "realign2016",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "weekly",
+      "label": "weekly minus quarterly",
+      "sharedCalendarEndpoints": 1,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2018-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 52,
+          "deltas": {
+            "gdp_level": -0.6574338088721561,
+            "gdp_nominal": 22.47267073477633,
+            "unemployment": -0.008599367860005813,
+            "debt_gdp": -0.11605651409739437,
+            "inflation": 0.0239511960829506,
+            "med_income": -2.0270615509798517,
+            "revenue_bn": -0.11598503762161272,
+            "outlays_bn": 19.86652308235989,
+            "deficit_bn": 19.982508119981503,
+            "homelessness": -0.03751901264479329,
+            "overdoses": 3.637978807091713e-11,
+            "incarcerated": 0.000015826308059185834
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 1,
+          "meanDelta": -0.6574338088721561,
+          "maxAbsDelta": 0.6574338088721561,
+          "endpointDelta": -0.6574338088721561,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "gdp_nominal": {
+          "n": 1,
+          "meanDelta": 22.47267073477633,
+          "maxAbsDelta": 22.47267073477633,
+          "endpointDelta": 22.47267073477633,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 1,
+          "meanDelta": -0.008599367860005813,
+          "maxAbsDelta": 0.008599367860005813,
+          "endpointDelta": -0.008599367860005813,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 1,
+          "meanDelta": -0.11605651409739437,
+          "maxAbsDelta": 0.11605651409739437,
+          "endpointDelta": -0.11605651409739437,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 1,
+          "meanDelta": 0.0239511960829506,
+          "maxAbsDelta": 0.0239511960829506,
+          "endpointDelta": 0.0239511960829506,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "med_income": {
+          "n": 1,
+          "meanDelta": -2.0270615509798517,
+          "maxAbsDelta": 2.0270615509798517,
+          "endpointDelta": -2.0270615509798517,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "revenue_bn": {
+          "n": 1,
+          "meanDelta": -0.11598503762161272,
+          "maxAbsDelta": 0.11598503762161272,
+          "endpointDelta": -0.11598503762161272,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 1,
+          "meanDelta": 19.86652308235989,
+          "maxAbsDelta": 19.86652308235989,
+          "endpointDelta": 19.86652308235989,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 1,
+          "meanDelta": 19.982508119981503,
+          "maxAbsDelta": 19.982508119981503,
+          "endpointDelta": 19.982508119981503,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 1,
+          "meanDelta": -0.03751901264479329,
+          "maxAbsDelta": 0.03751901264479329,
+          "endpointDelta": -0.03751901264479329,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "overdoses": {
+          "n": 1,
+          "meanDelta": 3.637978807091713e-11,
+          "maxAbsDelta": 3.637978807091713e-11,
+          "endpointDelta": 3.637978807091713e-11,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 1,
+          "meanDelta": 0.000015826308059185834,
+          "maxAbsDelta": 0.000015826308059185834,
+          "endpointDelta": 0.000015826308059185834,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 0,
+      "duplicateTreatmentEndpointsRemoved": 0,
+      "sparseSharedDateCoverage": true
+    },
+    {
+      "scenario": "dbe2030",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "monthly",
+      "label": "monthly minus quarterly",
+      "sharedCalendarEndpoints": 4,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2030-04-01T12:00:00.000Z",
+          "baselineTurn": 1,
+          "treatmentTurn": 3,
+          "deltas": {
+            "gdp_level": 1.2585217492451193,
+            "gdp_nominal": 9.203665102177183,
+            "unemployment": -0.0007285945612878209,
+            "debt_gdp": -0.036649288026325166,
+            "inflation": -0.0004877945070747014,
+            "med_income": -0.09353875066153705,
+            "revenue_bn": -1.1902394584640206,
+            "outlays_bn": 9.168920196758336,
+            "deficit_bn": 10.359159655222356,
+            "homelessness": 0.002394679265648847,
+            "overdoses": 0,
+            "incarcerated": 0.0000024319869482702927
+          }
+        },
+        {
+          "periodEnd": "2030-07-01T12:00:00.000Z",
+          "baselineTurn": 2,
+          "treatmentTurn": 6,
+          "deltas": {
+            "gdp_level": 1.3117167757118295,
+            "gdp_nominal": 15.656556852627546,
+            "unemployment": -0.0021269944964918963,
+            "debt_gdp": -0.06230941277431157,
+            "inflation": -0.0011892580152046417,
+            "med_income": -0.16517172211024445,
+            "revenue_bn": -2.4153145254012998,
+            "outlays_bn": 13.367792372895565,
+            "deficit_bn": 15.783106898296865,
+            "homelessness": 0.001352855820982768,
+            "overdoses": 0,
+            "incarcerated": 0.000004911025859533069
+          }
+        },
+        {
+          "periodEnd": "2030-10-01T12:00:00.000Z",
+          "baselineTurn": 3,
+          "treatmentTurn": 9,
+          "deltas": {
+            "gdp_level": 1.371203931303171,
+            "gdp_nominal": 21.488798409642186,
+            "unemployment": -0.004361528679226012,
+            "debt_gdp": -0.08415927027763814,
+            "inflation": -0.00215289097114435,
+            "med_income": -0.2288364396081306,
+            "revenue_bn": -4.383298123884742,
+            "outlays_bn": 18.34413725021659,
+            "deficit_bn": 22.727435374101333,
+            "homelessness": -0.004093010459996549,
+            "overdoses": 0,
+            "incarcerated": 0.000007434850380017011
+          }
+        },
+        {
+          "periodEnd": "2031-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 12,
+          "deltas": {
+            "gdp_level": 1.442449684793246,
+            "gdp_nominal": 27.464626106833748,
+            "unemployment": -0.008289040223809607,
+            "debt_gdp": -0.1037453666925785,
+            "inflation": -0.0037542512747712475,
+            "med_income": -0.26929676557483617,
+            "revenue_bn": -9.221797211470403,
+            "outlays_bn": 25.516414025683844,
+            "deficit_bn": 34.738211237154246,
+            "homelessness": -0.0180809940901554,
+            "overdoses": -1.4551915228366852e-11,
+            "incarcerated": 0.000009948486871858009
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 4,
+          "meanDelta": 1.3459730352633414,
+          "maxAbsDelta": 1.442449684793246,
+          "endpointDelta": 1.442449684793246,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "gdp_nominal": {
+          "n": 4,
+          "meanDelta": 18.453411617820166,
+          "maxAbsDelta": 27.464626106833748,
+          "endpointDelta": 27.464626106833748,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 4,
+          "meanDelta": -0.003876539490203834,
+          "maxAbsDelta": 0.008289040223809607,
+          "endpointDelta": -0.008289040223809607,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 4,
+          "meanDelta": -0.07171583444271334,
+          "maxAbsDelta": 0.1037453666925785,
+          "endpointDelta": -0.1037453666925785,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 4,
+          "meanDelta": -0.0018960486920487352,
+          "maxAbsDelta": 0.0037542512747712475,
+          "endpointDelta": -0.0037542512747712475,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "med_income": {
+          "n": 4,
+          "meanDelta": -0.18921091948868707,
+          "maxAbsDelta": 0.26929676557483617,
+          "endpointDelta": -0.26929676557483617,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "revenue_bn": {
+          "n": 4,
+          "meanDelta": -4.302662329805116,
+          "maxAbsDelta": 9.221797211470403,
+          "endpointDelta": -9.221797211470403,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 4,
+          "meanDelta": 16.599315961388584,
+          "maxAbsDelta": 25.516414025683844,
+          "endpointDelta": 25.516414025683844,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 4,
+          "meanDelta": 20.9019782911937,
+          "maxAbsDelta": 34.738211237154246,
+          "endpointDelta": 34.738211237154246,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 4,
+          "meanDelta": -0.0046066173658800835,
+          "maxAbsDelta": 0.0180809940901554,
+          "endpointDelta": -0.0180809940901554,
+          "signChangesAmongNonzeroDeltas": 1
+        },
+        "overdoses": {
+          "n": 4,
+          "meanDelta": -3.637978807091713e-12,
+          "maxAbsDelta": 1.4551915228366852e-11,
+          "endpointDelta": -1.4551915228366852e-11,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 4,
+          "meanDelta": 0.000006181587514919595,
+          "maxAbsDelta": 0.000009948486871858009,
+          "endpointDelta": 0.000009948486871858009,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 1,
+      "duplicateTreatmentEndpointsRemoved": 1,
+      "sparseSharedDateCoverage": false
+    },
+    {
+      "scenario": "dbe2030",
+      "baselineCadence": "quarterly",
+      "treatmentCadence": "weekly",
+      "label": "weekly minus quarterly",
+      "sharedCalendarEndpoints": 1,
+      "pairedTrajectories": [
+        {
+          "periodEnd": "2031-01-01T12:00:00.000Z",
+          "baselineTurn": 4,
+          "treatmentTurn": 52,
+          "deltas": {
+            "gdp_level": 2.03589803768773,
+            "gdp_nominal": 38.61699205816694,
+            "unemployment": -0.01136007144870188,
+            "debt_gdp": -0.14625524376762655,
+            "inflation": -0.0050639358104984655,
+            "med_income": -0.3567063502559904,
+            "revenue_bn": -12.428884343213213,
+            "outlays_bn": 35.724829503487854,
+            "deficit_bn": 48.153713846701066,
+            "homelessness": -0.025079736887391846,
+            "overdoses": -1.4551915228366852e-11,
+            "incarcerated": 0.000013774749604733572
+          }
+        }
+      ],
+      "metrics": {
+        "gdp_level": {
+          "n": 1,
+          "meanDelta": 2.03589803768773,
+          "maxAbsDelta": 2.03589803768773,
+          "endpointDelta": 2.03589803768773,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "gdp_nominal": {
+          "n": 1,
+          "meanDelta": 38.61699205816694,
+          "maxAbsDelta": 38.61699205816694,
+          "endpointDelta": 38.61699205816694,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "unemployment": {
+          "n": 1,
+          "meanDelta": -0.01136007144870188,
+          "maxAbsDelta": 0.01136007144870188,
+          "endpointDelta": -0.01136007144870188,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "debt_gdp": {
+          "n": 1,
+          "meanDelta": -0.14625524376762655,
+          "maxAbsDelta": 0.14625524376762655,
+          "endpointDelta": -0.14625524376762655,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "inflation": {
+          "n": 1,
+          "meanDelta": -0.0050639358104984655,
+          "maxAbsDelta": 0.0050639358104984655,
+          "endpointDelta": -0.0050639358104984655,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "med_income": {
+          "n": 1,
+          "meanDelta": -0.3567063502559904,
+          "maxAbsDelta": 0.3567063502559904,
+          "endpointDelta": -0.3567063502559904,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "revenue_bn": {
+          "n": 1,
+          "meanDelta": -12.428884343213213,
+          "maxAbsDelta": 12.428884343213213,
+          "endpointDelta": -12.428884343213213,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "outlays_bn": {
+          "n": 1,
+          "meanDelta": 35.724829503487854,
+          "maxAbsDelta": 35.724829503487854,
+          "endpointDelta": 35.724829503487854,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "deficit_bn": {
+          "n": 1,
+          "meanDelta": 48.153713846701066,
+          "maxAbsDelta": 48.153713846701066,
+          "endpointDelta": 48.153713846701066,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "homelessness": {
+          "n": 1,
+          "meanDelta": -0.025079736887391846,
+          "maxAbsDelta": 0.025079736887391846,
+          "endpointDelta": -0.025079736887391846,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "overdoses": {
+          "n": 1,
+          "meanDelta": -1.4551915228366852e-11,
+          "maxAbsDelta": 1.4551915228366852e-11,
+          "endpointDelta": -1.4551915228366852e-11,
+          "signChangesAmongNonzeroDeltas": 0
+        },
+        "incarcerated": {
+          "n": 1,
+          "meanDelta": 0.000013774749604733572,
+          "maxAbsDelta": 0.000013774749604733572,
+          "endpointDelta": 0.000013774749604733572,
+          "signChangesAmongNonzeroDeltas": 0
+        }
+      },
+      "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+      "duplicateBaselineEndpointsRemoved": 1,
+      "duplicateTreatmentEndpointsRemoved": 1,
+      "sparseSharedDateCoverage": true
+    }
+  ],
+  "perturbations": [
+    {
+      "id": "infra-substep-request",
+      "scenario": "gfc2008",
+      "treatment": {
+        "id": "infra-substep-request",
+        "kind": "policy",
+        "policy": "infra",
+        "requestedValue": 0.0125,
+        "parameter": "infra",
+        "expected": "clamps to zero; no accepted change"
+      },
+      "realizedPolicy": {
+        "requestedValue": 0.0125,
+        "before": 0,
+        "realizedValue": 0,
+        "realizedDelta": 0,
+        "accepted": false,
+        "message": "No change."
+      },
+      "perturbationDenominator": 0,
+      "result": {
+        "label": "infra-substep-request",
+        "sharedCalendarEndpoints": 4,
+        "pairedTrajectories": [
+          {
+            "periodEnd": "2008-04-01T12:00:00.000Z",
+            "baselineTurn": 1,
+            "treatmentTurn": 1,
+            "deltas": {
+              "gdp_level": 0,
+              "gdp_nominal": 0,
+              "unemployment": 0,
+              "debt_gdp": 0,
+              "inflation": 0,
+              "med_income": 0,
+              "revenue_bn": 0,
+              "outlays_bn": 0,
+              "deficit_bn": 0,
+              "homelessness": 0,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-07-01T12:00:00.000Z",
+            "baselineTurn": 2,
+            "treatmentTurn": 2,
+            "deltas": {
+              "gdp_level": 0,
+              "gdp_nominal": 0,
+              "unemployment": 0,
+              "debt_gdp": 0,
+              "inflation": 0,
+              "med_income": 0,
+              "revenue_bn": 0,
+              "outlays_bn": 0,
+              "deficit_bn": 0,
+              "homelessness": 0,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-10-01T12:00:00.000Z",
+            "baselineTurn": 3,
+            "treatmentTurn": 3,
+            "deltas": {
+              "gdp_level": 0,
+              "gdp_nominal": 0,
+              "unemployment": 0,
+              "debt_gdp": 0,
+              "inflation": 0,
+              "med_income": 0,
+              "revenue_bn": 0,
+              "outlays_bn": 0,
+              "deficit_bn": 0,
+              "homelessness": 0,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2009-01-01T12:00:00.000Z",
+            "baselineTurn": 4,
+            "treatmentTurn": 4,
+            "deltas": {
+              "gdp_level": 0,
+              "gdp_nominal": 0,
+              "unemployment": 0,
+              "debt_gdp": 0,
+              "inflation": 0,
+              "med_income": 0,
+              "revenue_bn": 0,
+              "outlays_bn": 0,
+              "deficit_bn": 0,
+              "homelessness": 0,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          }
+        ],
+        "metrics": {
+          "gdp_level": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "gdp_nominal": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "unemployment": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "debt_gdp": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "inflation": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "med_income": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "revenue_bn": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "outlays_bn": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "deficit_bn": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "homelessness": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "overdoses": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "incarcerated": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          }
+        },
+        "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+        "duplicateBaselineEndpointsRemoved": 1,
+        "duplicateTreatmentEndpointsRemoved": 1,
+        "sparseSharedDateCoverage": false
+      },
+      "endpointLocalResponseSlopes": {
+        "gdp_level": null,
+        "gdp_nominal": null,
+        "unemployment": null,
+        "debt_gdp": null,
+        "inflation": null,
+        "med_income": null,
+        "revenue_bn": null,
+        "outlays_bn": null,
+        "deficit_bn": null,
+        "homelessness": null,
+        "overdoses": null,
+        "incarcerated": null
+      },
+      "candidateOnly": true,
+      "empiricalPromotion": "not_promoted",
+      "interpretation": "No realized treatment; effect is not identified."
+    },
+    {
+      "id": "infra-small-rounded-request",
+      "scenario": "gfc2008",
+      "treatment": {
+        "id": "infra-small-rounded-request",
+        "kind": "policy",
+        "policy": "infra",
+        "requestedValue": 0.26,
+        "parameter": "infra",
+        "expected": "clamps and rounds to 0.25"
+      },
+      "realizedPolicy": {
+        "requestedValue": 0.26,
+        "before": 0,
+        "realizedValue": 0.25,
+        "realizedDelta": 0.25,
+        "accepted": true,
+        "message": "Infrastructure & R&D Act → 0.25% GDP (−5 PC)"
+      },
+      "perturbationDenominator": 0.25,
+      "result": {
+        "label": "infra-small-rounded-request",
+        "sharedCalendarEndpoints": 4,
+        "pairedTrajectories": [
+          {
+            "periodEnd": "2008-04-01T12:00:00.000Z",
+            "baselineTurn": 1,
+            "treatmentTurn": 1,
+            "deltas": {
+              "gdp_level": 1.3293333515794075,
+              "gdp_nominal": 1.2313472458008619,
+              "unemployment": -0.0031037746052104964,
+              "debt_gdp": 0.025383923679214604,
+              "inflation": 0.0019407631888532784,
+              "med_income": 2.8962606053391937,
+              "revenue_bn": 0.38464581169455414,
+              "outlays_bn": 18.611608468276245,
+              "deficit_bn": 18.22696265658169,
+              "homelessness": -0.016294816677373092,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-07-01T12:00:00.000Z",
+            "baselineTurn": 2,
+            "treatmentTurn": 2,
+            "deltas": {
+              "gdp_level": 3.895183512217045,
+              "gdp_nominal": 3.6805864490343083,
+              "unemployment": -0.009056750169095906,
+              "debt_gdp": 0.07578956291391137,
+              "inflation": 0.005324403358757612,
+              "med_income": 8.569133820114075,
+              "revenue_bn": 1.3020131444486651,
+              "outlays_bn": 38.10116866695989,
+              "deficit_bn": 36.79915552251123,
+              "homelessness": -0.04778189413832479,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-10-01T12:00:00.000Z",
+            "baselineTurn": 3,
+            "treatmentTurn": 3,
+            "deltas": {
+              "gdp_level": 6.4553191680970485,
+              "gdp_nominal": 6.225161253536498,
+              "unemployment": -0.014369796121724399,
+              "debt_gdp": 0.12628887988059034,
+              "inflation": 0.007729159771067806,
+              "med_income": 14.140342760758358,
+              "revenue_bn": 2.334834106272865,
+              "outlays_bn": 39.07678457192196,
+              "deficit_bn": 36.7419504656491,
+              "homelessness": -0.076352269975132,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2009-01-01T12:00:00.000Z",
+            "baselineTurn": 4,
+            "treatmentTurn": 4,
+            "deltas": {
+              "gdp_level": 8.92721260813778,
+              "gdp_nominal": 8.735106290832846,
+              "unemployment": -0.01909006442967076,
+              "debt_gdp": 0.17796027032645156,
+              "inflation": 0.009409380895565977,
+              "med_income": 19.513685735335457,
+              "revenue_bn": 3.2112905398016665,
+              "outlays_bn": 39.219498602593376,
+              "deficit_bn": 36.00820806279171,
+              "homelessness": -0.1021747162056954,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          }
+        ],
+        "metrics": {
+          "gdp_level": {
+            "n": 4,
+            "meanDelta": 5.15176216000782,
+            "maxAbsDelta": 8.92721260813778,
+            "endpointDelta": 8.92721260813778,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "gdp_nominal": {
+            "n": 4,
+            "meanDelta": 4.968050309801129,
+            "maxAbsDelta": 8.735106290832846,
+            "endpointDelta": 8.735106290832846,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "unemployment": {
+            "n": 4,
+            "meanDelta": -0.01140509633142539,
+            "maxAbsDelta": 0.01909006442967076,
+            "endpointDelta": -0.01909006442967076,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "debt_gdp": {
+            "n": 4,
+            "meanDelta": 0.10135565920004197,
+            "maxAbsDelta": 0.17796027032645156,
+            "endpointDelta": 0.17796027032645156,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "inflation": {
+            "n": 4,
+            "meanDelta": 0.0061009268035611686,
+            "maxAbsDelta": 0.009409380895565977,
+            "endpointDelta": 0.009409380895565977,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "med_income": {
+            "n": 4,
+            "meanDelta": 11.279855730386771,
+            "maxAbsDelta": 19.513685735335457,
+            "endpointDelta": 19.513685735335457,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "revenue_bn": {
+            "n": 4,
+            "meanDelta": 1.8081959005544377,
+            "maxAbsDelta": 3.2112905398016665,
+            "endpointDelta": 3.2112905398016665,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "outlays_bn": {
+            "n": 4,
+            "meanDelta": 33.75226507743787,
+            "maxAbsDelta": 39.219498602593376,
+            "endpointDelta": 39.219498602593376,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "deficit_bn": {
+            "n": 4,
+            "meanDelta": 31.94406917688343,
+            "maxAbsDelta": 36.79915552251123,
+            "endpointDelta": 36.00820806279171,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "homelessness": {
+            "n": 4,
+            "meanDelta": -0.06065092424913132,
+            "maxAbsDelta": 0.1021747162056954,
+            "endpointDelta": -0.1021747162056954,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "overdoses": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "incarcerated": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          }
+        },
+        "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+        "duplicateBaselineEndpointsRemoved": 1,
+        "duplicateTreatmentEndpointsRemoved": 1,
+        "sparseSharedDateCoverage": false
+      },
+      "endpointLocalResponseSlopes": {
+        "gdp_level": 35.70885043255112,
+        "gdp_nominal": 34.94042516333138,
+        "unemployment": -0.07636025771868304,
+        "debt_gdp": 0.7118410813058063,
+        "inflation": 0.03763752358226391,
+        "med_income": 78.05474294134183,
+        "revenue_bn": 12.845162159206666,
+        "outlays_bn": 156.8779944103735,
+        "deficit_bn": 144.03283225116684,
+        "homelessness": -0.4086988648227816,
+        "overdoses": 0,
+        "incarcerated": 0
+      },
+      "candidateOnly": true,
+      "empiricalPromotion": "not_promoted",
+      "interpretation": "Exploratory within-engine local association, not a causal regression or calibrated coefficient."
+    },
+    {
+      "id": "okun-small-perturbation",
+      "scenario": "gfc2008",
+      "treatment": {
+        "id": "okun-small-perturbation",
+        "kind": "parameter",
+        "path": [
+          "LABOR",
+          "okunGap"
+        ],
+        "delta": 0.001,
+        "parameter": "MACRO_V1.LABOR.okunGap"
+      },
+      "realizedPolicy": null,
+      "perturbationDenominator": 0.001,
+      "result": {
+        "label": "okun-small-perturbation",
+        "sharedCalendarEndpoints": 4,
+        "pairedTrajectories": [
+          {
+            "periodEnd": "2008-04-01T12:00:00.000Z",
+            "baselineTurn": 1,
+            "treatmentTurn": 1,
+            "deltas": {
+              "gdp_level": 0,
+              "gdp_nominal": 0,
+              "unemployment": 0.0010554374731661653,
+              "debt_gdp": 0.00009601773508904898,
+              "inflation": 0,
+              "med_income": 0,
+              "revenue_bn": -0.05671081187301752,
+              "outlays_bn": 0,
+              "deficit_bn": 0.05671081187301752,
+              "homelessness": 0,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-07-01T12:00:00.000Z",
+            "baselineTurn": 2,
+            "treatmentTurn": 2,
+            "deltas": {
+              "gdp_level": -0.00003531251786625944,
+              "gdp_nominal": -0.00003291279426775873,
+              "unemployment": 0.001011636969553642,
+              "debt_gdp": 0.0002844661757421818,
+              "inflation": -5.338141462196688e-8,
+              "med_income": -0.00007822072075214237,
+              "revenue_bn": -0.11214686369567062,
+              "outlays_bn": 0.0006914738919476804,
+              "deficit_bn": 0.1128383375876183,
+              "homelessness": 4.481950099943788e-7,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-10-01T12:00:00.000Z",
+            "baselineTurn": 3,
+            "treatmentTurn": 3,
+            "deltas": {
+              "gdp_level": 0.01081441796850413,
+              "gdp_nominal": 0.010085867021189188,
+              "unemployment": 0.0020767061358251127,
+              "debt_gdp": 0.0005274269784223407,
+              "inflation": 0.0000157021970148552,
+              "med_income": 0.023468198982300237,
+              "revenue_bn": -0.1653613379203307,
+              "outlays_bn": 0.004489066074711445,
+              "deficit_bn": 0.16985040399504214,
+              "homelessness": -0.0001319499574492511,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2009-01-01T12:00:00.000Z",
+            "baselineTurn": 4,
+            "treatmentTurn": 4,
+            "deltas": {
+              "gdp_level": 0.03388324677143828,
+              "gdp_nominal": 0.031981159936549375,
+              "unemployment": 0.004645023987789543,
+              "debt_gdp": 0.001058158252959629,
+              "inflation": 0.00004407516680282608,
+              "med_income": 0.07257717120228335,
+              "revenue_bn": -0.3506293233162978,
+              "outlays_bn": 0.011289344719443761,
+              "deficit_bn": 0.3619186680357416,
+              "homelessness": -0.0003957000587888615,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          }
+        ],
+        "metrics": {
+          "gdp_level": {
+            "n": 4,
+            "meanDelta": 0.011165588055519038,
+            "maxAbsDelta": 0.03388324677143828,
+            "endpointDelta": 0.03388324677143828,
+            "signChangesAmongNonzeroDeltas": 1
+          },
+          "gdp_nominal": {
+            "n": 4,
+            "meanDelta": 0.010508528540867701,
+            "maxAbsDelta": 0.031981159936549375,
+            "endpointDelta": 0.031981159936549375,
+            "signChangesAmongNonzeroDeltas": 1
+          },
+          "unemployment": {
+            "n": 4,
+            "meanDelta": 0.0021972011415836157,
+            "maxAbsDelta": 0.004645023987789543,
+            "endpointDelta": 0.004645023987789543,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "debt_gdp": {
+            "n": 4,
+            "meanDelta": 0.0004915172855533001,
+            "maxAbsDelta": 0.001058158252959629,
+            "endpointDelta": 0.001058158252959629,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "inflation": {
+            "n": 4,
+            "meanDelta": 0.00001493099560076483,
+            "maxAbsDelta": 0.00004407516680282608,
+            "endpointDelta": 0.00004407516680282608,
+            "signChangesAmongNonzeroDeltas": 1
+          },
+          "med_income": {
+            "n": 4,
+            "meanDelta": 0.023991787365957862,
+            "maxAbsDelta": 0.07257717120228335,
+            "endpointDelta": 0.07257717120228335,
+            "signChangesAmongNonzeroDeltas": 1
+          },
+          "revenue_bn": {
+            "n": 4,
+            "meanDelta": -0.17121208420132916,
+            "maxAbsDelta": 0.3506293233162978,
+            "endpointDelta": -0.3506293233162978,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "outlays_bn": {
+            "n": 4,
+            "meanDelta": 0.004117471171525722,
+            "maxAbsDelta": 0.011289344719443761,
+            "endpointDelta": 0.011289344719443761,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "deficit_bn": {
+            "n": 4,
+            "meanDelta": 0.17532955537285488,
+            "maxAbsDelta": 0.3619186680357416,
+            "endpointDelta": 0.3619186680357416,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "homelessness": {
+            "n": 4,
+            "meanDelta": -0.00013180045530702955,
+            "maxAbsDelta": 0.0003957000587888615,
+            "endpointDelta": -0.0003957000587888615,
+            "signChangesAmongNonzeroDeltas": 1
+          },
+          "overdoses": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "incarcerated": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          }
+        },
+        "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+        "duplicateBaselineEndpointsRemoved": 1,
+        "duplicateTreatmentEndpointsRemoved": 1,
+        "sparseSharedDateCoverage": false
+      },
+      "endpointLocalResponseSlopes": {
+        "gdp_level": 33.88324677143828,
+        "gdp_nominal": 31.981159936549375,
+        "unemployment": 4.645023987789543,
+        "debt_gdp": 1.058158252959629,
+        "inflation": 0.04407516680282608,
+        "med_income": 72.57717120228335,
+        "revenue_bn": -350.6293233162978,
+        "outlays_bn": 11.289344719443761,
+        "deficit_bn": 361.9186680357416,
+        "homelessness": -0.3957000587888615,
+        "overdoses": 0,
+        "incarcerated": 0
+      },
+      "candidateOnly": true,
+      "empiricalPromotion": "not_promoted",
+      "interpretation": "Exploratory within-engine local association, not a causal regression or calibrated coefficient."
+    },
+    {
+      "id": "gfc-first-shock-small-perturbation",
+      "scenario": "gfc2008",
+      "treatment": {
+        "id": "gfc-first-shock-small-perturbation",
+        "kind": "shock",
+        "event": "gfc",
+        "table": "shocks",
+        "turn": "1",
+        "delta": 0.01,
+        "parameter": "EVENTS.gfc.shocks[1]"
+      },
+      "realizedPolicy": null,
+      "perturbationDenominator": 0.01,
+      "result": {
+        "label": "gfc-first-shock-small-perturbation",
+        "sharedCalendarEndpoints": 4,
+        "pairedTrajectories": [
+          {
+            "periodEnd": "2008-04-01T12:00:00.000Z",
+            "baselineTurn": 1,
+            "treatmentTurn": 1,
+            "deltas": {
+              "gdp_level": 0.42687317576564965,
+              "gdp_nominal": 0.3954051433556742,
+              "unemployment": -0.0009965981505439814,
+              "debt_gdp": -0.001815623423894408,
+              "inflation": 0.0006231641309932812,
+              "med_income": 0.9300043451512465,
+              "revenue_bn": 0.1235089028477887,
+              "outlays_bn": 0.08936551825308925,
+              "deficit_bn": -0.034143384594699455,
+              "homelessness": -0.005232140290331699,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-07-01T12:00:00.000Z",
+            "baselineTurn": 2,
+            "treatmentTurn": 2,
+            "deltas": {
+              "gdp_level": 0.4300743957464874,
+              "gdp_nominal": 0.4169107605230238,
+              "unemployment": -0.0009237217798538921,
+              "debt_gdp": -0.0020722527502243793,
+              "inflation": 0.0004688400749139898,
+              "med_income": 0.9335151790874079,
+              "revenue_bn": 0.1769181039862815,
+              "outlays_bn": 0.08749827288374945,
+              "deficit_bn": -0.08941983110253204,
+              "homelessness": -0.004924660736037367,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2008-10-01T12:00:00.000Z",
+            "baselineTurn": 3,
+            "treatmentTurn": 3,
+            "deltas": {
+              "gdp_level": 0.41862759255673154,
+              "gdp_nominal": 0.42018276979251823,
+              "unemployment": -0.0008326071733106843,
+              "debt_gdp": -0.0022858731949497724,
+              "inflation": 0.0003375606607112225,
+              "med_income": 0.9103830478270538,
+              "revenue_bn": 0.16703546941926106,
+              "outlays_bn": 0.08188537413980157,
+              "deficit_bn": -0.08515009527945949,
+              "homelessness": -0.004512217910928484,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          },
+          {
+            "periodEnd": "2009-01-01T12:00:00.000Z",
+            "baselineTurn": 4,
+            "treatmentTurn": 4,
+            "deltas": {
+              "gdp_level": 0.4010017453801993,
+              "gdp_nominal": 0.412596194906655,
+              "unemployment": -0.0007510477433969598,
+              "debt_gdp": -0.0025194397345558173,
+              "inflation": 0.00024098173476849727,
+              "med_income": 0.8819541367556667,
+              "revenue_bn": 0.15180449285344366,
+              "outlays_bn": 0.07400138170214632,
+              "deficit_bn": -0.07780311115129734,
+              "homelessness": -0.0041389639573026216,
+              "overdoses": 0,
+              "incarcerated": 0
+            }
+          }
+        ],
+        "metrics": {
+          "gdp_level": {
+            "n": 4,
+            "meanDelta": 0.419144227362267,
+            "maxAbsDelta": 0.4300743957464874,
+            "endpointDelta": 0.4010017453801993,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "gdp_nominal": {
+            "n": 4,
+            "meanDelta": 0.4112737171444678,
+            "maxAbsDelta": 0.42018276979251823,
+            "endpointDelta": 0.412596194906655,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "unemployment": {
+            "n": 4,
+            "meanDelta": -0.0008759937117763794,
+            "maxAbsDelta": 0.0009965981505439814,
+            "endpointDelta": -0.0007510477433969598,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "debt_gdp": {
+            "n": 4,
+            "meanDelta": -0.0021732972759060942,
+            "maxAbsDelta": 0.0025194397345558173,
+            "endpointDelta": -0.0025194397345558173,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "inflation": {
+            "n": 4,
+            "meanDelta": 0.0004176366503467477,
+            "maxAbsDelta": 0.0006231641309932812,
+            "endpointDelta": 0.00024098173476849727,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "med_income": {
+            "n": 4,
+            "meanDelta": 0.9139641772053437,
+            "maxAbsDelta": 0.9335151790874079,
+            "endpointDelta": 0.8819541367556667,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "revenue_bn": {
+            "n": 4,
+            "meanDelta": 0.15481674227669373,
+            "maxAbsDelta": 0.1769181039862815,
+            "endpointDelta": 0.15180449285344366,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "outlays_bn": {
+            "n": 4,
+            "meanDelta": 0.08318763674469665,
+            "maxAbsDelta": 0.08936551825308925,
+            "endpointDelta": 0.07400138170214632,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "deficit_bn": {
+            "n": 4,
+            "meanDelta": -0.07162910553199708,
+            "maxAbsDelta": 0.08941983110253204,
+            "endpointDelta": -0.07780311115129734,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "homelessness": {
+            "n": 4,
+            "meanDelta": -0.004701995723650043,
+            "maxAbsDelta": 0.005232140290331699,
+            "endpointDelta": -0.0041389639573026216,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "overdoses": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          },
+          "incarcerated": {
+            "n": 4,
+            "meanDelta": 0,
+            "maxAbsDelta": 0,
+            "endpointDelta": 0,
+            "signChangesAmongNonzeroDeltas": 0
+          }
+        },
+        "pairingRule": "Latest snapshot at each unique actual UTC-noon endpoint, sorted by date.",
+        "duplicateBaselineEndpointsRemoved": 1,
+        "duplicateTreatmentEndpointsRemoved": 1,
+        "sparseSharedDateCoverage": false
+      },
+      "endpointLocalResponseSlopes": {
+        "gdp_level": 40.10017453801993,
+        "gdp_nominal": 41.2596194906655,
+        "unemployment": -0.07510477433969598,
+        "debt_gdp": -0.2519439734555817,
+        "inflation": 0.024098173476849727,
+        "med_income": 88.19541367556667,
+        "revenue_bn": 15.180449285344366,
+        "outlays_bn": 7.400138170214632,
+        "deficit_bn": -7.780311115129734,
+        "homelessness": -0.41389639573026216,
+        "overdoses": 0,
+        "incarcerated": 0
+      },
+      "candidateOnly": true,
+      "empiricalPromotion": "not_promoted",
+      "interpretation": "Exploratory within-engine local association, not a causal regression or calibrated coefficient."
+    }
+  ],
+  "gates": {
+    "allCadenceEndpointsMatch": true,
+    "minimumSharedCalendarEndpoints": 1,
+    "sparseSharedDateComparisons": [
+      {
+        "scenario": "gfc2008",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      },
+      {
+        "scenario": "realign2016",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      },
+      {
+        "scenario": "dbe2030",
+        "cadence": "weekly",
+        "sharedCalendarEndpoints": 1
+      }
+    ],
+    "endpointPairingRule": "Latest snapshot at each unique shared actual date; duplicate opening endpoints are not double-counted.",
+    "repeatabilityPassed": true,
+    "maximumDebtRatioIdentityResidual": 1.4210854715202004e-14,
+    "debtIdentityPassed": true,
+    "calibrationRestored": true,
+    "productionSourcesUnchanged": true,
+    "externalLegalTaxGate": "not_applicable_no_legal_or_tax_mechanics_changed"
+  },
+  "sourceIntegrity": {
+    "hashesBefore": {
+      "js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b"
+    },
+    "hashesAfter": {
+      "js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+      "js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b"
+    },
+    "gameRoot": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game",
+    "moduleLoadOrder": [
+      "data.js",
+      "acts_content.js",
+      "scenario_2016.js",
+      "realworld_events.js",
+      "scenario_2030.js",
+      "devolution.js",
+      "fiscal_data.js",
+      "fiscal_engine.js",
+      "det_rand.js",
+      "campaign_state.js",
+      "opposition.js",
+      "states.js",
+      "electoral_college.js",
+      "candidates.js",
+      "supreme_court.js",
+      "ai_rival.js",
+      "delayed_outcomes.js",
+      "attribution.js",
+      "media_control.js",
+      "vice_act.js",
+      "compass_axes.js",
+      "sector_matrix.js",
+      "time_kernel.js",
+      "macro_v1.js",
+      "big_cycle.js",
+      "engine.js",
+      "personas.js",
+      "world_powers.js"
+    ]
+  }
+}

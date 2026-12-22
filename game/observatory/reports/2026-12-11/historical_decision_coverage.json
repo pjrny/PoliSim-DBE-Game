@@ -1,0 +1,811 @@
+{
+  "meta": {
+    "generated": "2026-12-06T18:07:47.550636Z",
+    "gameRoot": "/mnt/agents/output/game",
+    "scope": "Historical decision coverage matrix for 2008-2025 replay against PoliSim-DBE simulation capabilities",
+    "classificationSchema": {
+      "direct": "Exact or near-exact executable action exists in the simulation API",
+      "partial": "Some aspects mappable via existing APIs, but significant gaps or composite nature prevents exact representation",
+      "unrepresented": "No simulation mechanism exists for this decision type",
+      "exogenous-only": "Appears only as scripted event, market shock, or preloaded legacy act; not executable as a player policy action"
+    },
+    "sources": {
+      "policyDefs": "js/data.js lines 360-467 (POLICY_DEFS)",
+      "taxInstruments": "js/fiscal_data.js lines 16-141 (TAX_INSTRUMENTS)",
+      "applyPolicy": "js/engine.js lines 1291-1356",
+      "applyTaxChange": "js/fiscal_engine.js lines 58-146",
+      "applyBudget": "js/engine.js lines 471-530",
+      "applyRepeal": "js/legacy_acts.js lines 261-296",
+      "legacyActs": "js/legacy_acts.js lines 50-227",
+      "scenario2016": "js/scenario_2016.js",
+      "realworldEvents": "js/realworld_events.js",
+      "historyJson": "data/history.json",
+      "news": "js/news.js"
+    }
+  },
+  "entries": [
+    {
+      "date": "2008-02",
+      "quarter": "Q1 2008",
+      "actualDecision": "Economic Stimulus Act of 2008 ($168B rebate checks)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "Welfare Act 'expanded' or 'cash' options do not map to one-time tax rebates; infra slider does not map to rebate checks. The simulation has no tax-rebate or one-time-transfer instrument beyond the VAT/tax sliders and welfare policy options, which are structural, not one-time.",
+      "sourceEvidence": "Not referenced in simulation policies or legacy acts. Pre-dates GFC scenario start (Q1 2008) but is contemporary."
+    },
+    {
+      "date": "2008-03",
+      "quarter": "Q1 2008",
+      "actualDecision": "Bear Stearns rescue / JPMorgan fire-sale acquisition ($2/share)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No bank-resolution, acquisition, or Fed-brokered-sale API exists. The fiscal_engine.js acquireIndustry() requires an industryId from ACQUISITION_TYPES (market_purchase, negotiated, eminent_domain, ppp) and does not include investment banks.",
+      "sourceEvidence": "marketEvents entry 'bear-stearns' at gfc2008 turn 1 (js/realworld_events.js line 805-814). news.js turn 1 confirms date."
+    },
+    {
+      "date": "2008-09",
+      "quarter": "Q3 2008",
+      "actualDecision": "Lehman Brothers bankruptcy; AIG nationalization/bailout",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No player-executable bankruptcy, bailout, or nationalization action for specific financial institutions. fiscal_engine.js swfAssetPurchase() and acquireIndustry() are generic and do not model Lehman/AIG-specific mechanisms.",
+      "sourceEvidence": "marketEvents entry 'lehman-aig' at gfc2008 turn 3 (js/realworld_events.js line 816-826). news.js turn 3 confirms."
+    },
+    {
+      "date": "2008-10",
+      "quarter": "Q4 2008",
+      "actualDecision": "TARP / Emergency Economic Stabilization Act ($700B authority for troubled assets and bank recapitalization)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "TARP exists as legacy act 'tarp' (js/legacy_acts.js line 217-226, enactedYear 2008) and as preloaded act (js/acts_content.js line 560-564). Player can REPEAL via applyRepeal(st, 'tarp', turn) but cannot ENACT it. The gfc2008 scenario starts Q1 2008 with TARP not yet in force; it goes live as a scripted legacy act during turn 4 (news.js turn 4: 'President signs $700B TARP into law'). No applyPolicy or applyBudget action maps to TARP enactment.",
+      "sourceEvidence": "legacy_acts.js id='tarp' line 217; acts_content.js preloaded list line 560; news.js turn 4; realworld_events.js 'lehman-tarp' option at turn 3 is a PLAYER STATEMENT RESPONSE, not a policy enactment."
+    },
+    {
+      "date": "2008-12",
+      "quarter": "Q4 2008",
+      "actualDecision": "Auto industry bailout (Bush administration TARP loans to GM/Chrysler)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No auto-industry-specific bailout mechanism. TARP legacy act bundles 'bank and auto bailouts' in its description, but the player cannot target auto rescues separately. fiscal_engine.js acquireIndustry() has no 'autos' industry in ACQUISITION_TYPES.",
+      "sourceEvidence": "TARP description in legacy_acts.js line 225 mentions 'bank and auto bailouts'. No separate auto rescue act or API."
+    },
+    {
+      "date": "2009-02",
+      "quarter": "Q1 2009",
+      "actualDecision": "ARRA / American Recovery and Reinvestment Act ($787B composite: tax cuts, infrastructure, education, health, energy, federal aid)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "infra",
+          "value": 1.0,
+          "date": "2009 Q1",
+          "note": "Approximates ARRA infrastructure title (~$105B over 10yr). At 1.0% GDP, this is ~$146B/yr at 2008 scale, which overstates the ARRA infrastructure component but is the closest slider mapping."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "welfare",
+          "value": "expanded",
+          "date": "2009 Q1",
+          "note": "Approximates safety-net expansion (SNAP, UI, Medicaid FMAP). Does NOT map to one-time tax credits."
+        },
+        {
+          "function": "applyBudget",
+          "id": "transport",
+          "value": 1.3,
+          "date": "2009 Q1",
+          "note": "Budget multiplier increase approximates ARRA highway/transport spending."
+        },
+        {
+          "function": "applyBudget",
+          "id": "education",
+          "value": 1.2,
+          "date": "2009 Q1",
+          "note": "Approximates ARRA education stabilizations."
+        }
+      ],
+      "excludedProxiesAndRationale": "ARRA is explicitly composite ($787B across ~7 titles). The simulation has no single 'stimulus act' policy. applyPolicy('welfare','ubi') is far beyond ARRA scale. applyPolicy('tax', slider) for VAT replacement is unrelated. Individual tax-cut components of ARRA (Making Work Pay, AMT patch) have no direct mapping because the simulation's tax instruments model effective rates, not specific credit programs. The GFC scenario's outlayShock (js/data.js line 744) absorbs some automatic-stabilizer baseline but is not a player action.",
+      "sourceEvidence": "news.js turn 5: 'President signs $787B stimulus (ARRA) into law'. No POLICY_DEFS or legacy act corresponds to ARRA."
+    },
+    {
+      "date": "2009-06",
+      "quarter": "Q2 2009",
+      "actualDecision": "GM Chapter 11 bankruptcy / government equity stake (60%)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No Chapter 11, DIP financing, or government-equity-stake mechanism. The marketEvents entry 'gm-ch11' (turn 6) is purely narrative. fiscal_engine.js acquireIndustry() does not support bankruptcy-court acquisitions or equity stakes.",
+      "sourceEvidence": "marketEvents 'gm-ch11' at gfc2008 turn 6 (js/realworld_events.js line 827-837). news.js turn 6 confirms."
+    },
+    {
+      "date": "2009-07",
+      "quarter": "Q3 2009",
+      "actualDecision": "Cash for Clunkers ($3B vehicle trade-in program)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No vehicle-subsidy, excise-tax-manipulation, or targeted consumer-rebate mechanism. The excise tax instrument (js/fiscal_data.js line 84-93) is a generic per-product tax, not a subsidy program.",
+      "sourceEvidence": "news.js turn 7 mentions 'Cash for Clunkers fuels brief auto-sales rebound'. No simulation mechanism."
+    },
+    {
+      "date": "2009-12",
+      "quarter": "Q4 2009",
+      "actualDecision": "Afghanistan troop surge (+30,000 troops)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No foreign-policy or troop-deployment API. The realworld event 'afghanistan-surge' at gfc2008 turn 5 is a PLAYER STATEMENT RESPONSE (condemn/support/deflect), not a policy enactment. The military policy ('military') only reallocates the DEFENSE BUDGET between defense and R&D/health/cyber; it does not model troop deployments or war escalation.",
+      "sourceEvidence": "realworld_events.js 'afghanistan-surge' at turn 5 (lines 591-612) is a statement event with option IDs 'support-escalation', 'oppose-escalation', 'deflect'. js/data.js POLICY_DEFS 'military' options (increase/hold/cut25/cut50) are budget reallocations, not troop deployments."
+    },
+    {
+      "date": "2010-01",
+      "quarter": "Q1 2010",
+      "actualDecision": "Citizens United v. FEC Supreme Court ruling",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No campaign-finance or Supreme Court decision API. The realworld event 'citizens-united' at gfc2008 turn 9 is a PLAYER STATEMENT RESPONSE. The 'democracy' policy (ranked-choice + Democracy Dollars) is a counterfactual reform, not a mapping to Citizens United.",
+      "sourceEvidence": "realworld_events.js 'citizens-united' at turn 9 (lines 614-631) is a statement event with option IDs 'condemn-ruling', 'defend-free-speech', 'deflect'."
+    },
+    {
+      "date": "2010-03",
+      "quarter": "Q1 2010",
+      "actualDecision": "ACA / Patient Protection and Affordable Care Act signed",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "ACA exists as legacy act 'affordable_care' (js/legacy_acts.js line 162-171, enactedYear 2010). Player can REPEAL via applyRepeal(st, 'affordable_care', turn) but cannot ENACT it. The 'healthcare' POLICY_DEFS (statusquo/public/universal) is NOT the ACA; 'public' is a Medicare-like public option and 'universal' is single-payer-style, both more expansive than ACA's marketplace/ Medicaid expansion framework. ACA is NOT single payer.",
+      "sourceEvidence": "legacy_acts.js id='affordable_care' line 162. news.js turn 9: 'Obama signs Affordable Care Act'. js/data.js POLICY_DEFS 'healthcare' options are explicitly labeled 'Public option' and 'Universal' \u2014 neither is ACA."
+    },
+    {
+      "date": "2010-04",
+      "quarter": "Q2 2010",
+      "actualDecision": "Deepwater Horizon oil spill / BP $20B escrow fund",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No environmental-disaster-response, escrow-fund, or corporate-penalty API. The realworld event 'deepwater' at gfc2008 turn 10 is a PLAYER STATEMENT RESPONSE. The 'environment' budget line has no special escrow mechanism.",
+      "sourceEvidence": "realworld_events.js 'deepwater' at turn 10 (lines 633-649) is a statement event. news.js turn 10 confirms."
+    },
+    {
+      "date": "2010-07",
+      "quarter": "Q3 2010",
+      "actualDecision": "Dodd-Frank Wall Street Reform and Consumer Protection Act signed",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "Dodd-Frank exists as legacy act 'dodd_frank' (js/legacy_acts.js line 173-182, enactedYear 2010). Player can REPEAL via applyRepeal(st, 'dodd_frank', turn) but cannot ENACT it. No POLICY_DEFS maps to financial regulatory reform. The 'fincenter' determinant is affected by dodd_frank repeal but there is no player action to strengthen it via regulation.",
+      "sourceEvidence": "legacy_acts.js id='dodd_frank' line 173. realworld_events.js 'dodd-frank' at turn 11 (lines 651-669) is a statement event. news.js turn 11 confirms."
+    },
+    {
+      "date": "2010-11",
+      "quarter": "Q4 2010",
+      "actualDecision": "Fed QE2 ($600B Treasury purchases)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No monetary-policy, central-bank, or QE API exists. The 'interest' budget line is debt-driven and automatic. The Fed is entirely exogenous in the simulation.",
+      "sourceEvidence": "news.js turn 12 mentions 'Fed launches QE2, buying $600B in Treasuries'. No simulation API for monetary policy."
+    },
+    {
+      "date": "2011-07",
+      "quarter": "Q3 2011",
+      "actualDecision": "Budget Control Act / Debt ceiling crisis (spending caps + sequester trigger)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No debt-ceiling, sequester, or automatic-spending-cut mechanism. Budget categories can be individually cut via applyBudget(), but there is no 'sequester' action that applies across-the-board caps with defense/domestic split. The 'interest' line is automatic and cannot be edited.",
+      "sourceEvidence": "news.js turn 15 mentions 'Debt-ceiling deal reached hours before default; automatic cuts locked in'. No corresponding simulation action."
+    },
+    {
+      "date": "2011-05",
+      "quarter": "Q2 2011",
+      "actualDecision": "Osama bin Laden killed / Navy SEAL raid",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No military-operation or counterterrorism API. The realworld event 'bin-laden' at gfc2008 turn 14 is a PLAYER STATEMENT RESPONSE (address-nation/spike-football/deflect), not a policy enactment.",
+      "sourceEvidence": "realworld_events.js 'bin-laden' at turn 14 (lines 670-688) is a statement event. news.js turn 14 confirms."
+    },
+    {
+      "date": "2011-09",
+      "quarter": "Q3 2011",
+      "actualDecision": "Occupy Wall Street movement",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No social-movement or protest-response API beyond statement events. The realworld event 'occupy' at gfc2008 turn 15 is a PLAYER STATEMENT RESPONSE.",
+      "sourceEvidence": "realworld_events.js 'occupy' at turn 15 (lines 690-707) is a statement event. news.js turn 15 confirms."
+    },
+    {
+      "date": "2012-03",
+      "quarter": "Q1 2012",
+      "actualDecision": "Trayvon Martin shooting / national racial-justice reckoning",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No policing or racial-justice policy API beyond the generic 'law' policy (community policing/reform/tough-on-crime). The realworld event 'trayvon' at gfc2008 turn 17 is a PLAYER STATEMENT RESPONSE.",
+      "sourceEvidence": "realworld_events.js 'trayvon' at turn 17 (lines 708-726) is a statement event."
+    },
+    {
+      "date": "2012-09",
+      "quarter": "Q3 2012",
+      "actualDecision": "QE3 / Fed open-ended $40B monthly MBS purchases",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No monetary policy API. Same rationale as QE2.",
+      "sourceEvidence": "news.js turn 19 mentions 'Fed launches QE3: open-ended $40B monthly bond purchases'. No simulation API."
+    },
+    {
+      "date": "2012-12",
+      "quarter": "Q4 2012",
+      "actualDecision": "Sandy Hook Elementary shooting / gun-control push",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No gun-policy API. The realworld event 'sandy-hook' at gfc2008 turn 20 is a PLAYER STATEMENT RESPONSE (vow-gun-action/defend-2a/deflect). The 'law' policy does not include gun control.",
+      "sourceEvidence": "realworld_events.js 'sandy-hook' at turn 20 (lines 728-744) is a statement event. news.js turn 20 confirms."
+    },
+    {
+      "date": "2013-01",
+      "quarter": "Q1 2013",
+      "actualDecision": "American Taxpayer Relief Act (fiscal cliff: Bush tax cuts made permanent for most, top rate rises to 39.6%)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyTaxChange",
+          "id": "individual_income",
+          "value": {
+            "rate": 0.175
+          },
+          "date": "2013 Q1",
+          "note": "The simulation's individual_income baselineRate is 0.175 (post-TCJA effective rate). ATRA raised the top statutory rate to 39.6% but kept most Bush cuts permanent. The simulation does NOT model statutory brackets or the Bush-cut/ATRA distinction; it uses a single effective-rate instrument. Setting rate to 0.175 from a hypothetical pre-ATRA baseline would not capture the ATRA specifics. UNCERTAIN MAPPING."
+        }
+      ],
+      "excludedProxiesAndRationale": "The simulation's tax instruments use single effective rates, not statutory brackets. ATRA's complexity (Bush cut permanence, estate tax, payroll tax, AMT patch) is unrepresentable. applyTaxChange on estate_gift or social_security does not map to ATRA's specific provisions.",
+      "sourceEvidence": "No direct simulation reference. ATRA is not listed in legacy acts, scenario_2016, or realworld events."
+    },
+    {
+      "date": "2013-03",
+      "quarter": "Q1 2013",
+      "actualDecision": "Sequester automatic spending cuts take effect ($85B)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No sequester or automatic-across-the-board-cut mechanism. Individual budget lines can be cut via applyBudget(), but there is no action that applies the defense/domestic split or the specific sequester formula.",
+      "sourceEvidence": "news.js turn 21 mentions 'Sequester takes effect: $85B in automatic spending cuts begin'. No simulation action."
+    },
+    {
+      "date": "2013-06",
+      "quarter": "Q2 2013",
+      "actualDecision": "Snowden NSA leaks / mass surveillance disclosure",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No surveillance-reform or intelligence-policy API. The realworld event 'snowden' at gfc2008 turn 22 is a PLAYER STATEMENT RESPONSE (defend-programs/rein-in-nsa/deflect).",
+      "sourceEvidence": "realworld_events.js 'snowden' at turn 22 (lines 746-764) is a statement event. news.js turn 22 confirms."
+    },
+    {
+      "date": "2013-10",
+      "quarter": "Q4 2013",
+      "actualDecision": "Government shutdown (16 days over ACA funding)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No government-shutdown API. The realworld event 'shutdown-2013' at gfc2008 turn 24 is a PLAYER STATEMENT RESPONSE (fund-government/hold-the-line/deflect). Budget categories cannot be set to zero or shutdown via a single action.",
+      "sourceEvidence": "realworld_events.js 'shutdown-2013' at turn 24 (lines 765-783) is a statement event. news.js turn 24 confirms."
+    },
+    {
+      "date": "2014-08",
+      "quarter": "Q3 2014",
+      "actualDecision": "Ferguson protests / Michael Brown shooting",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No policing-reform API beyond the generic 'law' policy. The realworld event 'ferguson' at gfc2008 turn 27 is a PLAYER STATEMENT RESPONSE (doj-review/back-the-police/deflect).",
+      "sourceEvidence": "realworld_events.js 'ferguson' at turn 27 (lines 784-802) is a statement event. news.js turn 27 confirms."
+    },
+    {
+      "date": "2015-07",
+      "quarter": "Q3 2015",
+      "actualDecision": "Iran nuclear deal (JCPOA)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No foreign-policy, diplomacy, sanctions-removal, or treaty API. The 'international' budget line is generic aid/spending and does not model sanctions or nuclear diplomacy.",
+      "sourceEvidence": "Not referenced in any simulation file."
+    },
+    {
+      "date": "2017-12",
+      "quarter": "Q4 2017",
+      "actualDecision": "TCJA / Tax Cuts and Jobs Act (corporate rate 35%->21%, individual cuts, SALT cap, repatriation)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyTaxChange",
+          "id": "corporate_income",
+          "value": {
+            "rate": 0.21
+          },
+          "date": "2017 Q4",
+          "note": "DIRECT for corporate rate cut: corporate_income statutory rate cut from 0.35 to 0.21 is exactly mappable. The simulation's corporate_income baselineRate is 0.21 (post-TCJA), so for a 2008-start replay this would require initializing at 0.35 and cutting to 0.21."
+        },
+        {
+          "function": "applyTaxChange",
+          "id": "individual_income",
+          "value": {
+            "rate": 0.175
+          },
+          "date": "2017 Q4",
+          "note": "PARTIAL/UNCERTAIN for individual cuts: the simulation's individual_income baselineRate is 0.175 (a calibrated effective rate). TCJA changed statutory brackets and added the SALT cap. The simulation does not model SALT cap, standard deduction doubling, or pass-through deductions. Rate changes are coarse approximations only."
+        },
+        {
+          "function": "applyTaxChange",
+          "id": "estate_gift",
+          "value": {
+            "rate": 0.4
+          },
+          "date": "2017 Q4",
+          "note": "PARTIAL for estate tax: TCJA doubled the estate exclusion. The simulation's estate_gift baselineRate is 0.40 with exclusion 15000000. TCJA raised exclusion to ~$11.2M per person. The simulation has an 'exclusion' field but applyTaxChange does not allow editing it (ALLOWED_TAX_CHANGE_FIELDS in fiscal_engine.js line 53-56: rate, enabled, deductionsPct, creditsPct, avoidance, compliance, swfEarmark, replacementShare). Exclusion is NOT in allowed fields."
+        }
+      ],
+      "excludedProxiesAndRationale": "VAT must never proxy TCJA: applyPolicy('tax', slider) is a VAT replacement policy, completely unrelated to TCJA. applyPolicy('church', ...) is unrelated. The SALT cap, repatriation holiday, pass-through 199A deduction, and individual bracket restructuring are unrepresented because the simulation uses effective-rate instruments, not statutory bracket structures. The estate exclusion cannot be changed via applyTaxChange.",
+      "sourceEvidence": "scenario_2016.js 'tcja' act at quarter '2017 Q4' (line 21-25). realworld_events.js 'tcja-signing' at realign2016 turn 4 (lines 72-90) is a PLAYER STATEMENT RESPONSE, not a policy enactment. fiscal_data.js corporate_income baselineRate 0.21 line 33."
+    },
+    {
+      "date": "2018-12",
+      "quarter": "Q4 2018",
+      "actualDecision": "First Step Act (federal criminal justice reform: retroactive sentencing, good-time credits)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "law",
+          "value": "reform",
+          "date": "2018 Q4",
+          "note": "PARTIAL: the 'law' policy 'reform' option includes sentencing reform for nonviolent offenses (shorter terms, reentry funding) and INCORRECTLY pairs it with 'harsh penalties for heinous violent and white-collar crimes.' First Step Act did NOT include harsh penalty provisions. The incarcPct effect (-0.8%/qtr) directionally matches but the policy bundle is different."
+        }
+      ],
+      "excludedProxiesAndRationale": "applyPolicy('law','community') is too narrow (community policing only). applyPolicy('law','tough') is the opposite direction. applyPolicy('drug','decriminalized') or 'legal' affects drug incarceration but First Step was broader (federal sentencing reform across offense types). No exact mapping.",
+      "sourceEvidence": "scenario_2016.js 'firststep' act at quarter '2018 Q4' (line 26-30)."
+    },
+    {
+      "date": "2020-03",
+      "quarter": "Q1 2020",
+      "actualDecision": "CARES Act ($1.76T pandemic response: direct payments, +$600 UI, PPP, state/local aid, airline/hospital grants)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "welfare",
+          "value": "cash",
+          "date": "2020 Q1",
+          "note": "Approximates direct payments ($1,200 + $500/child). The 'cash' option is ~1.2% GDP outlay, which is in the ballpark of CARES direct payments + UI expansion but does not separate the components."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "healthcare",
+          "value": "public",
+          "date": "2020 Q1",
+          "note": "Approximates hospital/provider grants and testing/tracing funding. Very loose mapping."
+        },
+        {
+          "function": "applyBudget",
+          "id": "income_security",
+          "value": 1.5,
+          "date": "2020 Q1",
+          "note": "Approximates expanded UI and SNAP emergency allotments via budget multiplier increase."
+        }
+      ],
+      "excludedProxiesAndRationale": "Composite COVID relief must not be silently equated to a generic Act. CARES was a composite of: (1) direct payments, (2) expanded UI (+$600/wk), (3) PPP loans, (4) state/local aid, (5) airline/hospital grants, (6) health testing/tracing. The simulation has no PPP loan mechanism, no airline-specific bailout, no state-aid formula, and no pandemic-specific health response. applyPolicy('welfare','ubi') at 3.0% GDP is far beyond CARES scale. The scenario_2016 scripted 'cares' act bundles all of this into one scripted macro shock.",
+      "sourceEvidence": "scenario_2016.js 'cares' act at quarter '2020 Q1' (line 31-35). realworld_events.js 'covid-cares' at realign2016 turn 13 (lines 206-224) is a PLAYER STATEMENT RESPONSE tied to actId 'cares'."
+    },
+    {
+      "date": "2020-07",
+      "quarter": "Q3 2020",
+      "actualDecision": "USMCA enters force (NAFTA successor)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "tariffs",
+          "value": 0,
+          "date": "2020 Q3",
+          "note": "PARTIAL: USMCA maintained largely tariff-free North American trade. Setting tariffs to 0 approximates the trade-liberalization aspect. However, USMCA included labor and environmental chapters, dairy access rules, auto rules of origin, and IP provisions that the simulation does not model."
+        }
+      ],
+      "excludedProxiesAndRationale": "applyPolicy('tariffs', 0) only models the average tariff rate. It does not model trade agreements, rules of origin, labor standards, or dispute-resolution mechanisms. The 'trade' determinant is affected by tariffs but not by trade-agreement quality.",
+      "sourceEvidence": "scenario_2016.js 'usmca' act at quarter '2020 Q3' (line 36-40)."
+    },
+    {
+      "date": "2020-12",
+      "quarter": "Q4 2020",
+      "actualDecision": "Consolidated Appropriations Act, 2021 ($983B COVID relief title + FY21 appropriations)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "welfare",
+          "value": "expanded",
+          "date": "2020 Q4",
+          "note": "Approximates the COVID relief title (direct payments, UI extension, rental assistance). Loose mapping."
+        },
+        {
+          "function": "applyBudget",
+          "id": "income_security",
+          "value": 1.3,
+          "date": "2020 Q4",
+          "note": "Approximates rental assistance and nutrition programs via budget multiplier."
+        }
+      ],
+      "excludedProxiesAndRationale": "Composite act: COVID relief + regular appropriations. The simulation has no omnibus-appropriations mechanism. FY21 baseline spending is embedded in the budget categories. The COVID title is a subset of CARES-like relief. No exact mapping.",
+      "sourceEvidence": "scenario_2016.js 'caa2021' act at quarter '2020 Q4' (line 41-45)."
+    },
+    {
+      "date": "2021-03",
+      "quarter": "Q1 2021",
+      "actualDecision": "American Rescue Plan ($1.8T: $1,400 checks, CTC expansion, state/local aid, ACA subsidies, UI extension)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "welfare",
+          "value": "cash",
+          "date": "2021 Q1",
+          "note": "Approximates $1,400 direct payments. Does not capture CTC expansion (no child-specific tax credit mechanism)."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "healthcare",
+          "value": "public",
+          "date": "2021 Q1",
+          "note": "Approximates ACA premium subsidy expansion. Loose mapping."
+        },
+        {
+          "function": "applyBudget",
+          "id": "income_security",
+          "value": 1.4,
+          "date": "2021 Q1",
+          "note": "Approximates state/local aid and UI extension via budget multiplier."
+        }
+      ],
+      "excludedProxiesAndRationale": "ARP is explicitly composite. The simulation has no child-tax-credit-specific mechanism (the 'tax' policy is VAT replacement, not child credits). No state-aid formula. The legacy act 'american_rescue' (js/legacy_acts.js line 184-193) exists and can be repealed but not enacted.",
+      "sourceEvidence": "scenario_2016.js 'arp' act at quarter '2021 Q1' (line 46-50). legacy_acts.js 'american_rescue' line 184."
+    },
+    {
+      "date": "2021-11",
+      "quarter": "Q4 2021",
+      "actualDecision": "IIJA / Infrastructure Investment and Jobs Act ($256B new money over baseline for roads, bridges, broadband, grid)",
+      "classification": "partial",
+      "executionFidelity": "bounded partial proxy; executed in replay but not an exact or near-exact reconstruction",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "infra",
+          "value": 0.25,
+          "date": "2021 Q4",
+          "note": "BOUNDED PARTIAL PROXY: IIJA added ~$256B in new money over 10 years = ~$25.6B/yr. At 2021 nominal GDP (~$24.8T), this is ~0.10% of GDP annually. The infra slider's smallest nonzero step is 0.25% GDP, injecting ~$62B/yr: about 2.4x the cited annual new money. Zero would be the numerically closest step to 0.10%, so 0.25 is not the closest available setting. The slider also omits IIJA's allocation and timing detail. The 'broadband' sector (js/data.js line 702) is a separate NEW_SECTOR, not part of the infra slider."
+        }
+      ],
+      "excludedProxiesAndRationale": "applyPolicy('infra', 1.0) would be ~$248B/yr, roughly 10x IIJA's annual new money. The infra slider at 0.25 is the smallest nonzero step but materially overstates annual scale; no exact 0.10% setting exists. applyBudget('transport', 1.2) could supplement but transport is a subset of infrastructure and was not combined into a loose composite proxy.",
+      "sourceEvidence": "scenario_2016.js 'iija' act at quarter '2021 Q4' (line 51-55)."
+    },
+    {
+      "date": "2022-08",
+      "quarter": "Q3 2022",
+      "actualDecision": "CHIPS and Science Act ($79B semiconductor incentives and science authorizations)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyBudget",
+          "id": "science",
+          "value": 1.5,
+          "date": "2022 Q3",
+          "note": "PARTIAL: CHIPS funded semiconductor R&D and manufacturing incentives. The 'science' budget line includes NSF/DOE research but not semiconductor-specific manufacturing subsidies. No 'semiconductor' sector exists in NEW_SECTORS."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "infra",
+          "value": 0.25,
+          "date": "2022 Q3",
+          "note": "PARTIAL: Some CHIPS funding went to fab construction, which overlaps with infrastructure investment, but this is a loose proxy."
+        }
+      ],
+      "excludedProxiesAndRationale": "No semiconductor-industry-specific policy or sector exists. The 'innovation' determinant is affected by science spending and infra, but CHIPS's specific mechanism (tax credits for domestic chip manufacturing, direct grants to fabs) is unrepresented. The legacy act 'chips' (js/legacy_acts.js line 206-215) can be repealed but not enacted.",
+      "sourceEvidence": "scenario_2016.js 'chips' act at quarter '2022 Q3' (line 56-60). legacy_acts.js 'chips' line 206."
+    },
+    {
+      "date": "2022-08",
+      "quarter": "Q3 2022",
+      "actualDecision": "IRA / Inflation Reduction Act (clean-energy credits, Medicare drug pricing, IRS funding)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "healthcare",
+          "value": "public",
+          "date": "2022 Q3",
+          "note": "PARTIAL: Medicare drug pricing provisions loosely map to the 'public' option's cost-containment effects, but IRA's specific Medicare negotiation mechanism is not modeled."
+        },
+        {
+          "function": "applyBudget",
+          "id": "other",
+          "value": 1.1,
+          "date": "2022 Q3",
+          "note": "PARTIAL: IRS funding increase could be approximated by increasing the 'other' budget line, but 'other' is a catch-all category with no enforcement-specific mechanics."
+        }
+      ],
+      "excludedProxiesAndRationale": "No clean-energy-tax-credit-specific mechanism exists. The 'green_energy' NEW_SECTOR (js/data.js line 700) provides a generic demand/innovation boost but does not model IRA's specific credit structure (ITC, PTC, manufacturing credits). The legacy act 'ira' (js/legacy_acts.js line 195-204) can be repealed but not enacted.",
+      "sourceEvidence": "scenario_2016.js 'ira' act at quarter '2022 Q3' (line 61-65). legacy_acts.js 'ira' line 195."
+    },
+    {
+      "date": "2022-12",
+      "quarter": "Q4 2022",
+      "actualDecision": "CAA 2023 / Consolidated Appropriations Act, 2023 ($1.7T FY23 omnibus)",
+      "classification": "unrepresented",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "No omnibus-appropriations mechanism. FY23 baseline spending is embedded in the budget category baselines. The $1.7T figure includes all discretionary and mandatory spending; the simulation's budget categories already contain these baselines. No player action maps to passing an appropriations bill.",
+      "sourceEvidence": "scenario_2016.js 'caa2023' act at quarter '2022 Q4' (line 66-70)."
+    },
+    {
+      "date": "2023-06",
+      "quarter": "Q2 2023",
+      "actualDecision": "FRA / Fiscal Responsibility Act (debt-ceiling deal: discretionary caps, ~$1.5T 10-yr deficit reduction)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyBudget",
+          "id": "defense",
+          "value": 0.95,
+          "date": "2023 Q2",
+          "note": "PARTIAL: FRA capped discretionary spending. applyBudget cuts to individual categories can approximate the cap effect, but there is no 'cap' mechanism that constrains future turns automatically. Each cut is a one-time player action."
+        },
+        {
+          "function": "applyBudget",
+          "id": "income_security",
+          "value": 0.95,
+          "date": "2023 Q2",
+          "note": "PARTIAL: Nondefense discretionary cuts can be approximated by cutting non-defense budget lines, but the specific FRA caps and side-deals are unrepresented."
+        }
+      ],
+      "excludedProxiesAndRationale": "No debt-ceiling mechanism, no automatic caps, no PAYGO or sequester trigger. The player must manually cut each budget category each turn to simulate capped spending. The 'interest' line cannot be cut and grows with debt.",
+      "sourceEvidence": "scenario_2016.js 'fra' act at quarter '2023 Q2' (line 71-75)."
+    },
+    {
+      "date": "2025-04",
+      "quarter": "Q1 2025",
+      "actualDecision": "2025 Tariff Waves / 'Liberation Day' tariffs (effective rate ~2.4% -> ~17-18% peak)",
+      "classification": "direct",
+      "exactExecutableActions": [
+        {
+          "function": "applyPolicy",
+          "id": "tariffs",
+          "value": 17,
+          "date": "2025 Q1",
+          "note": "DIRECT: The tariff slider (js/data.js POLICY_DEFS 'tariffs', min 0, max 25, step 1) can be set to 17 to approximate the peak effective rate. The scenario_2016.js summary states 'effective rate 2.4%->~17-18% peak'. Each point collects revenue at the border with Laffer saturation above 10%."
+        }
+      ],
+      "excludedProxiesAndRationale": "The tariff slider is a uniform average rate, not country-specific or product-specific tariffs. The 2025 tariffs included 10-50% duties on specific countries and products. The simulation does not model retaliatory tariffs by trading partners, supply-chain relocation, or sector-specific effects.",
+      "sourceEvidence": "scenario_2016.js 'tariffs2025' act at quarter '2025 Q1' (line 76-80). news.js realign2016 turn 33-34 confirms."
+    },
+    {
+      "date": "2025-01",
+      "quarter": "Q1 2025",
+      "actualDecision": "DOGE Executive Cuts (cost-cutting drive claiming $190-215B savings)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyBudget",
+          "id": "other",
+          "value": 0.8,
+          "date": "2025 Q1",
+          "note": "PARTIAL: Budget cuts to 'other' and sub-department deletions via deleteBudgetSub() can approximate executive-driven cost cutting. But DOGE targeted specific agencies (USAID, EPA, Education, etc.) with mass layoffs and contract cancellations that the simulation's generic budget categories do not model."
+        },
+        {
+          "function": "deleteBudgetSub",
+          "id": "other",
+          "subId": "various",
+          "date": "2025 Q1",
+          "note": "PARTIAL: Sub-department deletions could approximate agency-level cuts, but the simulation's sub-departments are generic (e.g., 'other/misc') and do not map to real agencies."
+        }
+      ],
+      "excludedProxiesAndRationale": "No executive-order or agency-elimination mechanism exists. The simulation assumes Congress controls the budget. DOGE's specific actions (closing USAID, firing federal workers en masse, canceling contracts) are outside the simulation's scope.",
+      "sourceEvidence": "scenario_2016.js 'doge' act at quarter '2025 Q1' (line 81-85)."
+    },
+    {
+      "date": "2025-07",
+      "quarter": "Q3 2025",
+      "actualDecision": "OBBBA / One Big Beautiful Bill Act ($3.4T tax-cut and spending package: TCJA extension, defense, immigration enforcement)",
+      "classification": "partial",
+      "exactExecutableActions": [
+        {
+          "function": "applyTaxChange",
+          "id": "corporate_income",
+          "value": {
+            "rate": 0.21
+          },
+          "date": "2025 Q3",
+          "note": "PARTIAL: TCJA extension (keeping corporate rate at 21%) is mappable via applyTaxChange maintaining the corporate rate. But OBBBA also extended individual cuts, added new cuts, and raised SALT cap \u2014 these are unrepresented."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "military",
+          "value": "increase",
+          "date": "2025 Q3",
+          "note": "PARTIAL: OBBBA added defense funding. The 'military' policy 'increase' option raises defense outlays by ~0.9% GDP, which is in the ballpark of OBBBA's defense increases."
+        },
+        {
+          "function": "applyPolicy",
+          "id": "immigration",
+          "value": "restrictive",
+          "date": "2025 Q3",
+          "note": "PARTIAL: OBBBA included immigration enforcement funding. The 'immigration' policy 'restrictive' option raises enforcement demand and costs, loosely mapping to the enforcement spending component."
+        }
+      ],
+      "excludedProxiesAndRationale": "OBBBA is explicitly composite ($3.4T = tax cuts + spending). No single action maps. applyPolicy('welfare','cash') or 'expanded' does not map to OBBBA's safety-net trims (Medicaid work requirements, SNAP cuts). The simulation has no Medicaid-work-requirement or SNAP-eligibility mechanism.",
+      "sourceEvidence": "scenario_2016.js 'obbba' act at quarter '2025 Q3' (line 86-90). news.js realign2016 turn 35 confirms."
+    },
+    {
+      "date": "2017-01",
+      "quarter": "Q1 2017",
+      "actualDecision": "Travel ban & Women's Marches (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "This is a REALWORLD EVENT with option IDs 'condemn', 'defend-order', 'deflect'. It is a PLAYER STATEMENT RESPONSE, not a government policy change. No applyPolicy action maps to a travel ban.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 1: event 'travel-ban' with option IDs condemn/defend-order/deflect (lines 34-52)."
+    },
+    {
+      "date": "2017-08",
+      "quarter": "Q3 2017",
+      "actualDecision": "Charlottesville rally (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'condemn', 'equivocate', 'deflect'. Player statement response only.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 3: event 'charlottesville' (lines 53-71)."
+    },
+    {
+      "date": "2017-10",
+      "quarter": "Q4 2017",
+      "actualDecision": "TCJA signing ceremony (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'cheer', 'attack-giveaway', 'deflect'. This is a STATEMENT RESPONSE to the TCJA signing, NOT the policy enactment itself. The actual TCJA policy is mapped separately above via applyTaxChange.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 4: event 'tcja-signing' with actId 'tcja' (lines 72-90)."
+    },
+    {
+      "date": "2017-10",
+      "quarter": "Q4 2017",
+      "actualDecision": "#MeToo reckoning (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'support-movement', 'urge-due-process', 'deflect'. Player statement response only. No harassment-policy or workplace-law API exists.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 4: event 'metoo' (lines 91-108)."
+    },
+    {
+      "date": "2018-02",
+      "quarter": "Q1 2018",
+      "actualDecision": "Parkland shooting / gun-control movement (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'back-students', 'defend-2a', 'deflect'. Player statement response only. No gun-policy API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 5: event 'parkland' (lines 109-127)."
+    },
+    {
+      "date": "2018-06",
+      "quarter": "Q2 2018",
+      "actualDecision": "Family separation at border (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'condemn', 'defend-deterrence', 'deflect'. Player statement response only. The 'immigration' policy options do not model family-separation specifically.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 6: event 'family-separation' (lines 128-148)."
+    },
+    {
+      "date": "2018-09",
+      "quarter": "Q3 2018",
+      "actualDecision": "Kavanaugh hearings (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'back-nominee', 'demand-investigation', 'deflect'. Player statement response only. No Supreme Court nomination API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 7: event 'kavanaugh' (lines 149-167)."
+    },
+    {
+      "date": "2018-11",
+      "quarter": "Q4 2018",
+      "actualDecision": "GM Lordstown layoffs (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'side-with-workers', 'market-realities', 'deflect'. Player statement response only. No plant-closure or industrial-policy API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 8: event 'gm-lordstown' (lines 168-186)."
+    },
+    {
+      "date": "2019-12",
+      "quarter": "Q4 2019",
+      "actualDecision": "First impeachment (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'support-impeachment', 'witch-hunt', 'deflect'. Player statement response only. No impeachment-process API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 12: event 'impeachment-1' (lines 187-205)."
+    },
+    {
+      "date": "2020-03",
+      "quarter": "Q1 2020",
+      "actualDecision": "COVID-19 & CARES Act (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT 'covid-cares' with option IDs 'address-nation', 'downplay-reopen', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the pandemic/CARES Act, NOT the policy enactment itself. The actual CARES Act policy is mapped separately above. actId 'cares' links the event to the scripted act but the player options are statement responses only.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 13: event 'covid-cares' with actId 'cares' (lines 206-224)."
+    },
+    {
+      "date": "2020-05",
+      "quarter": "Q2 2020",
+      "actualDecision": "George Floyd protests (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'march-with-protesters', 'law-and-order', 'deflect'. Player statement response only. No policing-reform API beyond generic 'law' policy.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 14: event 'george-floyd' (lines 225-243)."
+    },
+    {
+      "date": "2021-01",
+      "quarter": "Q1 2021",
+      "actualDecision": "Capitol attack Jan 6 (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'condemn-insurrection', 'blame-fraud-claims', 'deflect'. Player statement response only.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 17: event 'jan6' (lines 244-262)."
+    },
+    {
+      "date": "2021-08",
+      "quarter": "Q3 2021",
+      "actualDecision": "Afghanistan withdrawal (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'defend-withdrawal', 'call-it-abandonment', 'deflect'. Player statement response only. No troop-withdrawal API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 19: event 'afghanistan-withdrawal' (lines 263-281)."
+    },
+    {
+      "date": "2022-06",
+      "quarter": "Q2 2022",
+      "actualDecision": "Dobbs / Roe v. Wade overturned (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'condemn-ruling', 'praise-ruling', 'deflect'. Player statement response only. No abortion-policy API.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 22: event 'roe-overturned' (lines 282-300)."
+    },
+    {
+      "date": "2025-01",
+      "quarter": "Q1 2025",
+      "actualDecision": "2025 Tariff Waves signing (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'cheer-tariffs', 'warn-retaliation', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the tariff announcement, NOT the policy enactment itself. The actual tariff policy is mapped separately above via applyPolicy('tariffs', 17).",
+      "sourceEvidence": "realworld_events.js realign2016 turn 33: event 'tariffs2025-signing' (lines 301-319)."
+    },
+    {
+      "date": "2025-07",
+      "quarter": "Q3 2025",
+      "actualDecision": "OBBBA signing (player statement response event)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "REALWORLD EVENT with option IDs 'cheer-tax-cuts', 'attack-safety-net-cuts', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the OBBBA signing, NOT the policy enactment itself. The actual OBBBA policy components are mapped separately above.",
+      "sourceEvidence": "realworld_events.js realign2016 turn 35: event 'obbba-signing' (lines 320-338)."
+    },
+    {
+      "date": "2008-03",
+      "quarter": "Q1 2008",
+      "actualDecision": "Bear Stearns market event (BSC -84%, bank stocks reel)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "sourceEvidence": "realworld_events.js marketEvents 'bear-stearns' at turn 1 (lines 805-815)."
+    },
+    {
+      "date": "2008-09",
+      "quarter": "Q3 2008",
+      "actualDecision": "Lehman-AIG market event (Dow -777 pts, money markets freeze)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "sourceEvidence": "realworld_events.js marketEvents 'lehman-aig' at turn 3 (lines 816-826)."
+    },
+    {
+      "date": "2009-06",
+      "quarter": "Q2 2009",
+      "actualDecision": "GM Chapter 11 market event (GM delisted, old shares toward zero)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "sourceEvidence": "realworld_events.js marketEvents 'gm-ch11' at turn 6 (lines 827-837)."
+    },
+    {
+      "date": "2010-04",
+      "quarter": "Q2 2010",
+      "actualDecision": "BP Deepwater Horizon market event (BP shares halve, dividend suspended)",
+      "classification": "exogenous-only",
+      "exactExecutableActions": [],
+      "excludedProxiesAndRationale": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "sourceEvidence": "realworld_events.js marketEvents 'bp-spill' at turn 10 (lines 838-848)."
+    }
+  ]
+}

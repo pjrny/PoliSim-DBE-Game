@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "mode": "foundation",
+  "domain": "taxation",
+  "queries": [
+    {
+      "query": "optimal taxation Ramsey Mirrlees original",
+      "returned": 8,
+      "new": 7,
+      "relevantNew": 6,
+      "duplicates": 1,
+      "screenedOut": 1
+    },
+    {
+      "query": "tax incidence Harberger Fullerton Metcalf",
+      "returned": 8,
+      "new": 5,
+      "relevantNew": 4,
+      "duplicates": 3,
+      "screenedOut": 1
+    }
+  ],
+  "newRecords": 12,
+  "relevantNewRecords": 10,
+  "duplicates": 4,
+  "screenedOut": 2,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

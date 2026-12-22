@@ -1,0 +1,2014 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T16:08:04.111Z",
+  "rankingMethod": "Within each metric and era, sum absolute native-unit errors divided by sum absolute nonzero official references. Arithmetic mean of available era ratios ranks that metric across eras. Never pool different metric units. This is a research heuristic, not overall accuracy.",
+  "calibrationDisclosure": "All through-2024 observations are inspected calibration references, not pristine holdouts. No causal decision attribution is inferred from these gaps.",
+  "metricRankings": [
+    {
+      "metric": "inflation",
+      "taxonomyId": "inflation",
+      "label": "CPI inflation",
+      "unit": "percentage points",
+      "pillar": "macro_fiscal",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 48.97201557929599,
+          "absoluteErrorSum": 6.9247773451336725,
+          "absoluteReferenceSum": 14.140274324468027,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 50.146089728980094,
+          "absoluteErrorSum": 13.756164468823622,
+          "absoluteReferenceSum": 27.432177749392395,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 49.55905265413804,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 1
+    },
+    {
+      "metric": "unemployment",
+      "taxonomyId": "unemployment",
+      "label": "Unemployment",
+      "unit": "percentage points",
+      "pillar": "labor",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 17.824603245667433,
+          "absoluteErrorSum": 11.603816712929497,
+          "absoluteReferenceSum": 65.1,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 40.09889254489687,
+          "absoluteErrorSum": 13.673722357809833,
+          "absoluteReferenceSum": 34.1,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 28.96174789528215,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 2
+    },
+    {
+      "metric": "debt_gdp",
+      "taxonomyId": "debt_gdp",
+      "label": "Debt/GDP",
+      "unit": "percentage points",
+      "pillar": "macro_fiscal",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 14.654346224377138,
+          "absoluteErrorSum": 125.06224814904436,
+          "absoluteReferenceSum": 853.4140399999999,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 18.101184901583093,
+          "absoluteErrorSum": 165.78217635312478,
+          "absoluteReferenceSum": 915.86367,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 16.377765562980116,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 3
+    },
+    {
+      "metric": "outlays_bn",
+      "taxonomyId": "outlays",
+      "label": "Federal outlays",
+      "unit": "$bn SAAR",
+      "pillar": "macro_fiscal",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 5.289091000381906,
+          "absoluteErrorSum": 1800.6338487702874,
+          "absoluteReferenceSum": 34044.297,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 8.685469310113543,
+          "absoluteErrorSum": 4008.477061152538,
+          "absoluteReferenceSum": 46151.531,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 6.987280155247724,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 4
+    },
+    {
+      "metric": "revenue_bn",
+      "taxonomyId": "receipts",
+      "label": "Federal receipts",
+      "unit": "$bn SAAR",
+      "pillar": "macro_fiscal",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 4.090954614940151,
+          "absoluteErrorSum": 1072.388278961982,
+          "absoluteReferenceSum": 26213.644,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 7.382558307585092,
+          "absoluteErrorSum": 2581.47311644848,
+          "absoluteReferenceSum": 34967.189,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 5.736756461262622,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 5
+    },
+    {
+      "metric": "med_income",
+      "taxonomyId": "median_income",
+      "label": "Median household income",
+      "unit": "dollars",
+      "pillar": "income_distribution",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 4.070430498738462,
+          "absoluteErrorSum": 26317.368389593525,
+          "absoluteReferenceSum": 646550,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 3.8242432484668583,
+          "absoluteErrorSum": 25308.84181835367,
+          "absoluteReferenceSum": 661800,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 3.9473368736026604,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 6
+    },
+    {
+      "metric": "gdp_nominal",
+      "taxonomyId": "nominal_gdp",
+      "label": "Nominal GDP",
+      "unit": "$bn SAAR",
+      "pillar": "national_accounts",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 1.0598092591263997,
+          "absoluteErrorSum": 1583.9932926630572,
+          "absoluteReferenceSum": 149460.224,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 5.056065466372213,
+          "absoluteErrorSum": 9857.633725812619,
+          "absoluteReferenceSum": 194966.49700000003,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 3.0579373627493065,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 7
+    },
+    {
+      "metric": "gdp_level",
+      "taxonomyId": "real_gdp_level",
+      "label": "Real GDP",
+      "unit": "$bn chained 2017",
+      "pillar": "national_accounts",
+      "eraScores": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 0.8427902615207477,
+          "absoluteErrorSum": 1343.1897228745402,
+          "absoluteReferenceSum": 159374.13900000002,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 1.0010150438529621,
+          "absoluteErrorSum": 1730.8930107557171,
+          "absoluteReferenceSum": 172913.786,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "crossEraWithinMetricMeanRelativeErrorPct": 0.9219026526868549,
+      "researchHeuristic": true,
+      "empiricalPromotionPriority": false,
+      "rank": 8
+    }
+  ],
+  "metricResearchRequests": [
+    {
+      "id": "drift-metric-inflation",
+      "domain": "money_inflation",
+      "gap": "CPI inflation has a mean within-metric relative MAE of 49.559% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "consumer price inflation measurement expectations monetary fiscal transmission research",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "inflation",
+      "taxonomyId": "inflation",
+      "unit": "percentage points",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 48.97201557929599,
+          "absoluteErrorSum": 6.9247773451336725,
+          "absoluteReferenceSum": 14.140274324468027,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 50.146089728980094,
+          "absoluteErrorSum": 13.756164468823622,
+          "absoluteReferenceSum": 27.432177749392395,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-unemployment",
+      "domain": "labor",
+      "gap": "Unemployment has a mean within-metric relative MAE of 28.962% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "labor"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "unemployment dynamics labor force participation Okun relationship identification",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "unemployment",
+      "taxonomyId": "unemployment",
+      "unit": "percentage points",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 17.824603245667433,
+          "absoluteErrorSum": 11.603816712929497,
+          "absoluteReferenceSum": 65.1,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 40.09889254489687,
+          "absoluteErrorSum": 13.673722357809833,
+          "absoluteReferenceSum": 34.1,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-debt_gdp",
+      "domain": "debt_accounts",
+      "gap": "Debt/GDP has a mean within-metric relative MAE of 16.378% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "gross federal debt GDP primary balance interest stock flow accounting identity",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "debt_gdp",
+      "taxonomyId": "debt_gdp",
+      "unit": "percentage points",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 14.654346224377138,
+          "absoluteErrorSum": 125.06224814904436,
+          "absoluteReferenceSum": 853.4140399999999,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 18.101184901583093,
+          "absoluteErrorSum": 165.78217635312478,
+          "absoluteReferenceSum": 915.86367,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-outlays_bn",
+      "domain": "debt_accounts",
+      "gap": "Federal outlays has a mean within-metric relative MAE of 6.987% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "federal outlays automatic stabilizers crisis spending composition timing official data",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "outlays_bn",
+      "taxonomyId": "outlays",
+      "unit": "$bn SAAR",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 5.289091000381906,
+          "absoluteErrorSum": 1800.6338487702874,
+          "absoluteReferenceSum": 34044.297,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 8.685469310113543,
+          "absoluteErrorSum": 4008.477061152538,
+          "absoluteReferenceSum": 46151.531,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-revenue_bn",
+      "domain": "taxation",
+      "gap": "Federal receipts has a mean within-metric relative MAE of 5.737% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "macro_fiscal"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "federal receipts business cycle tax composition elasticity automatic stabilizers research",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "revenue_bn",
+      "taxonomyId": "receipts",
+      "unit": "$bn SAAR",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 4.090954614940151,
+          "absoluteErrorSum": 1072.388278961982,
+          "absoluteReferenceSum": 26213.644,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 7.382558307585092,
+          "absoluteErrorSum": 2581.47311644848,
+          "absoluteReferenceSum": 34967.189,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-med_income",
+      "domain": "growth_income",
+      "gap": "Median household income has a mean within-metric relative MAE of 3.947% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "income_distribution"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "real median household income measurement annual national accounts labor income research",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "med_income",
+      "taxonomyId": "median_income",
+      "unit": "dollars",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 4.070430498738462,
+          "absoluteErrorSum": 26317.368389593525,
+          "absoluteReferenceSum": 646550,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 3.8242432484668583,
+          "absoluteErrorSum": 25308.84181835367,
+          "absoluteReferenceSum": 661800,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-gdp_nominal",
+      "domain": "growth_income",
+      "gap": "Nominal GDP has a mean within-metric relative MAE of 3.058% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "national_accounts"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "nominal GDP price index national accounts annual quarterly measurement revisions",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "gdp_nominal",
+      "taxonomyId": "nominal_gdp",
+      "unit": "$bn SAAR",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 1.0598092591263997,
+          "absoluteErrorSum": 1583.9932926630572,
+          "absoluteReferenceSum": 149460.224,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 5.056065466372213,
+          "absoluteErrorSum": 9857.633725812619,
+          "absoluteReferenceSum": 194966.49700000003,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    },
+    {
+      "id": "drift-metric-gdp_level",
+      "domain": "growth_income",
+      "gap": "Real GDP has a mean within-metric relative MAE of 0.922% across the inspected era summaries. This is a research triage signal, not proof that one mechanism is responsible.",
+      "pillars": [
+        "national_accounts"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "real GDP national accounts quarterly annual time basis potential output measurement",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "metric": "gdp_level",
+      "taxonomyId": "real_gdp_level",
+      "unit": "$bn chained 2017",
+      "observedEvidence": [
+        {
+          "era": "2008-2016",
+          "n": 9,
+          "relativeMaePct": 0.8427902615207477,
+          "absoluteErrorSum": 1343.1897228745402,
+          "absoluteReferenceSum": 159374.13900000002,
+          "zeroDenominatorExcluded": 0
+        },
+        {
+          "era": "2017-2024",
+          "n": 8,
+          "relativeMaePct": 1.0010150438529621,
+          "absoluteErrorSum": 1730.8930107557171,
+          "absoluteReferenceSum": 172913.786,
+          "zeroDenominatorExcluded": 0
+        }
+      ],
+      "sourceClass": "official_fred",
+      "holdoutStatus": "inspected_calibration_reference_not_holdout"
+    }
+  ],
+  "determinantDiagnostics": [
+    {
+      "determinant": "output",
+      "n": 8,
+      "relativeMaePct": 33.296309737585375,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 1
+    },
+    {
+      "determinant": "reserve_fx",
+      "n": 8,
+      "relativeMaePct": 22.40003536076528,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 2
+    },
+    {
+      "determinant": "competitiveness",
+      "n": 8,
+      "relativeMaePct": 16.380923055712536,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 3
+    },
+    {
+      "determinant": "education",
+      "n": 8,
+      "relativeMaePct": 6.581740976645436,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 4
+    },
+    {
+      "determinant": "innovation",
+      "n": 8,
+      "relativeMaePct": 5.108334241581304,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 5
+    },
+    {
+      "determinant": "fincenter",
+      "n": 8,
+      "relativeMaePct": 4.437704700428679,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 6
+    },
+    {
+      "determinant": "military",
+      "n": 8,
+      "relativeMaePct": 4.360056258790436,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 7
+    },
+    {
+      "determinant": "trade",
+      "n": 8,
+      "relativeMaePct": 2.0408163265306123,
+      "comparable": false,
+      "referenceClass": "authored_scenario",
+      "requiredUse": "semantic mapping research only",
+      "diagnosticRank": 8
+    }
+  ],
+  "determinantMappingRequests": [
+    {
+      "id": "det-map-output",
+      "domain": "synthesis",
+      "gap": "Comparator output differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "output construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "output",
+      "observedEvidence": {
+        "determinant": "output",
+        "n": 8,
+        "relativeMaePct": 33.296309737585375,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 1
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-reserve_fx",
+      "domain": "synthesis",
+      "gap": "Comparator reserve_fx differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "reserve_fx construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "reserve_fx",
+      "observedEvidence": {
+        "determinant": "reserve_fx",
+        "n": 8,
+        "relativeMaePct": 22.40003536076528,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 2
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-competitiveness",
+      "domain": "synthesis",
+      "gap": "Comparator competitiveness differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "competitiveness construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "competitiveness",
+      "observedEvidence": {
+        "determinant": "competitiveness",
+        "n": 8,
+        "relativeMaePct": 16.380923055712536,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 3
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-education",
+      "domain": "synthesis",
+      "gap": "Comparator education differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "education construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "education",
+      "observedEvidence": {
+        "determinant": "education",
+        "n": 8,
+        "relativeMaePct": 6.581740976645436,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 4
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-innovation",
+      "domain": "synthesis",
+      "gap": "Comparator innovation differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "innovation construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "innovation",
+      "observedEvidence": {
+        "determinant": "innovation",
+        "n": 8,
+        "relativeMaePct": 5.108334241581304,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 5
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-fincenter",
+      "domain": "synthesis",
+      "gap": "Comparator fincenter differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "fincenter construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "fincenter",
+      "observedEvidence": {
+        "determinant": "fincenter",
+        "n": 8,
+        "relativeMaePct": 4.437704700428679,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 6
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-military",
+      "domain": "synthesis",
+      "gap": "Comparator military differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "military construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "military",
+      "observedEvidence": {
+        "determinant": "military",
+        "n": 8,
+        "relativeMaePct": 4.360056258790436,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 7
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    },
+    {
+      "id": "det-map-trade",
+      "domain": "synthesis",
+      "gap": "Comparator trade differs from its bundled authored scenario reference. Establish construct, unit, direction, population, source lineage and time basis before considering any empirical score.",
+      "pillars": [
+        "policy_evaluation"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "trade construct definition measurement index methodology validation",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "determinant": "trade",
+      "observedEvidence": {
+        "determinant": "trade",
+        "n": 8,
+        "relativeMaePct": 2.0408163265306123,
+        "comparable": false,
+        "referenceClass": "authored_scenario",
+        "requiredUse": "semantic mapping research only",
+        "diagnosticRank": 8
+      },
+      "comparable": false,
+      "empiricalPromotionPriority": false,
+      "semanticMappingOnly": true
+    }
+  ],
+  "historicalDecisionCoverageGaps": [
+    {
+      "id": "coverage-gap-001",
+      "date": "2008-02",
+      "quarter": "Q1 2008",
+      "decision": "Economic Stimulus Act of 2008 ($168B rebate checks)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "Welfare Act 'expanded' or 'cash' options do not map to one-time tax rebates; infra slider does not map to rebate checks. The simulation has no tax-rebate or one-time-transfer instrument beyond the VAT/tax sliders and welfare policy options, which are structural, not one-time.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-002",
+      "date": "2008-03",
+      "quarter": "Q1 2008",
+      "decision": "Bear Stearns rescue / JPMorgan fire-sale acquisition ($2/share)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No bank-resolution, acquisition, or Fed-brokered-sale API exists. The fiscal_engine.js acquireIndustry() requires an industryId from ACQUISITION_TYPES (market_purchase, negotiated, eminent_domain, ppp) and does not include investment banks.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-003",
+      "date": "2008-09",
+      "quarter": "Q3 2008",
+      "decision": "Lehman Brothers bankruptcy; AIG nationalization/bailout",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No player-executable bankruptcy, bailout, or nationalization action for specific financial institutions. fiscal_engine.js swfAssetPurchase() and acquireIndustry() are generic and do not model Lehman/AIG-specific mechanisms.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-004",
+      "date": "2008-10",
+      "quarter": "Q4 2008",
+      "decision": "TARP / Emergency Economic Stabilization Act ($700B authority for troubled assets and bank recapitalization)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "TARP exists as legacy act 'tarp' (js/legacy_acts.js line 217-226, enactedYear 2008) and as preloaded act (js/acts_content.js line 560-564). Player can REPEAL via applyRepeal(st, 'tarp', turn) but cannot ENACT it. The gfc2008 scenario starts Q1 2008 with TARP not yet in force; it goes live as a scripted legacy act during turn 4 (news.js turn 4: 'President signs $700B TARP into law'). No applyPolicy or applyBudget action maps to TARP enactment.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-005",
+      "date": "2008-12",
+      "quarter": "Q4 2008",
+      "decision": "Auto industry bailout (Bush administration TARP loans to GM/Chrysler)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No auto-industry-specific bailout mechanism. TARP legacy act bundles 'bank and auto bailouts' in its description, but the player cannot target auto rescues separately. fiscal_engine.js acquireIndustry() has no 'autos' industry in ACQUISITION_TYPES.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-006",
+      "date": "2009-02",
+      "quarter": "Q1 2009",
+      "decision": "ARRA / American Recovery and Reinvestment Act ($787B composite: tax cuts, infrastructure, education, health, energy, federal aid)",
+      "classification": "partial",
+      "existingActions": 4,
+      "gap": "ARRA is explicitly composite ($787B across ~7 titles). The simulation has no single 'stimulus act' policy. applyPolicy('welfare','ubi') is far beyond ARRA scale. applyPolicy('tax', slider) for VAT replacement is unrelated. Individual tax-cut components of ARRA (Making Work Pay, AMT patch) have no direct mapping because the simulation's tax instruments model effective rates, not specific credit programs. The GFC scenario's outlayShock (js/data.js line 744) absorbs some automatic-stabilizer baseline but is not a player action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-007",
+      "date": "2009-06",
+      "quarter": "Q2 2009",
+      "decision": "GM Chapter 11 bankruptcy / government equity stake (60%)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No Chapter 11, DIP financing, or government-equity-stake mechanism. The marketEvents entry 'gm-ch11' (turn 6) is purely narrative. fiscal_engine.js acquireIndustry() does not support bankruptcy-court acquisitions or equity stakes.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-008",
+      "date": "2009-07",
+      "quarter": "Q3 2009",
+      "decision": "Cash for Clunkers ($3B vehicle trade-in program)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No vehicle-subsidy, excise-tax-manipulation, or targeted consumer-rebate mechanism. The excise tax instrument (js/fiscal_data.js line 84-93) is a generic per-product tax, not a subsidy program.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-009",
+      "date": "2009-12",
+      "quarter": "Q4 2009",
+      "decision": "Afghanistan troop surge (+30,000 troops)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No foreign-policy or troop-deployment API. The realworld event 'afghanistan-surge' at gfc2008 turn 5 is a PLAYER STATEMENT RESPONSE (condemn/support/deflect), not a policy enactment. The military policy ('military') only reallocates the DEFENSE BUDGET between defense and R&D/health/cyber; it does not model troop deployments or war escalation.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-010",
+      "date": "2010-01",
+      "quarter": "Q1 2010",
+      "decision": "Citizens United v. FEC Supreme Court ruling",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No campaign-finance or Supreme Court decision API. The realworld event 'citizens-united' at gfc2008 turn 9 is a PLAYER STATEMENT RESPONSE. The 'democracy' policy (ranked-choice + Democracy Dollars) is a counterfactual reform, not a mapping to Citizens United.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-011",
+      "date": "2010-03",
+      "quarter": "Q1 2010",
+      "decision": "ACA / Patient Protection and Affordable Care Act signed",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "ACA exists as legacy act 'affordable_care' (js/legacy_acts.js line 162-171, enactedYear 2010). Player can REPEAL via applyRepeal(st, 'affordable_care', turn) but cannot ENACT it. The 'healthcare' POLICY_DEFS (statusquo/public/universal) is NOT the ACA; 'public' is a Medicare-like public option and 'universal' is single-payer-style, both more expansive than ACA's marketplace/ Medicaid expansion framework. ACA is NOT single payer.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-012",
+      "date": "2010-04",
+      "quarter": "Q2 2010",
+      "decision": "Deepwater Horizon oil spill / BP $20B escrow fund",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No environmental-disaster-response, escrow-fund, or corporate-penalty API. The realworld event 'deepwater' at gfc2008 turn 10 is a PLAYER STATEMENT RESPONSE. The 'environment' budget line has no special escrow mechanism.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-013",
+      "date": "2010-07",
+      "quarter": "Q3 2010",
+      "decision": "Dodd-Frank Wall Street Reform and Consumer Protection Act signed",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "Dodd-Frank exists as legacy act 'dodd_frank' (js/legacy_acts.js line 173-182, enactedYear 2010). Player can REPEAL via applyRepeal(st, 'dodd_frank', turn) but cannot ENACT it. No POLICY_DEFS maps to financial regulatory reform. The 'fincenter' determinant is affected by dodd_frank repeal but there is no player action to strengthen it via regulation.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-014",
+      "date": "2010-11",
+      "quarter": "Q4 2010",
+      "decision": "Fed QE2 ($600B Treasury purchases)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No monetary-policy, central-bank, or QE API exists. The 'interest' budget line is debt-driven and automatic. The Fed is entirely exogenous in the simulation.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-015",
+      "date": "2011-07",
+      "quarter": "Q3 2011",
+      "decision": "Budget Control Act / Debt ceiling crisis (spending caps + sequester trigger)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No debt-ceiling, sequester, or automatic-spending-cut mechanism. Budget categories can be individually cut via applyBudget(), but there is no 'sequester' action that applies across-the-board caps with defense/domestic split. The 'interest' line is automatic and cannot be edited.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-016",
+      "date": "2011-05",
+      "quarter": "Q2 2011",
+      "decision": "Osama bin Laden killed / Navy SEAL raid",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No military-operation or counterterrorism API. The realworld event 'bin-laden' at gfc2008 turn 14 is a PLAYER STATEMENT RESPONSE (address-nation/spike-football/deflect), not a policy enactment.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-017",
+      "date": "2011-09",
+      "quarter": "Q3 2011",
+      "decision": "Occupy Wall Street movement",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No social-movement or protest-response API beyond statement events. The realworld event 'occupy' at gfc2008 turn 15 is a PLAYER STATEMENT RESPONSE.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-018",
+      "date": "2012-03",
+      "quarter": "Q1 2012",
+      "decision": "Trayvon Martin shooting / national racial-justice reckoning",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No policing or racial-justice policy API beyond the generic 'law' policy (community policing/reform/tough-on-crime). The realworld event 'trayvon' at gfc2008 turn 17 is a PLAYER STATEMENT RESPONSE.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-019",
+      "date": "2012-09",
+      "quarter": "Q3 2012",
+      "decision": "QE3 / Fed open-ended $40B monthly MBS purchases",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No monetary policy API. Same rationale as QE2.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-020",
+      "date": "2012-12",
+      "quarter": "Q4 2012",
+      "decision": "Sandy Hook Elementary shooting / gun-control push",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No gun-policy API. The realworld event 'sandy-hook' at gfc2008 turn 20 is a PLAYER STATEMENT RESPONSE (vow-gun-action/defend-2a/deflect). The 'law' policy does not include gun control.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-021",
+      "date": "2013-01",
+      "quarter": "Q1 2013",
+      "decision": "American Taxpayer Relief Act (fiscal cliff: Bush tax cuts made permanent for most, top rate rises to 39.6%)",
+      "classification": "partial",
+      "existingActions": 1,
+      "gap": "The simulation's tax instruments use single effective rates, not statutory brackets. ATRA's complexity (Bush cut permanence, estate tax, payroll tax, AMT patch) is unrepresentable. applyTaxChange on estate_gift or social_security does not map to ATRA's specific provisions.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-022",
+      "date": "2013-03",
+      "quarter": "Q1 2013",
+      "decision": "Sequester automatic spending cuts take effect ($85B)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No sequester or automatic-across-the-board-cut mechanism. Individual budget lines can be cut via applyBudget(), but there is no action that applies the defense/domestic split or the specific sequester formula.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-023",
+      "date": "2013-06",
+      "quarter": "Q2 2013",
+      "decision": "Snowden NSA leaks / mass surveillance disclosure",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No surveillance-reform or intelligence-policy API. The realworld event 'snowden' at gfc2008 turn 22 is a PLAYER STATEMENT RESPONSE (defend-programs/rein-in-nsa/deflect).",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-024",
+      "date": "2013-10",
+      "quarter": "Q4 2013",
+      "decision": "Government shutdown (16 days over ACA funding)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No government-shutdown API. The realworld event 'shutdown-2013' at gfc2008 turn 24 is a PLAYER STATEMENT RESPONSE (fund-government/hold-the-line/deflect). Budget categories cannot be set to zero or shutdown via a single action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-025",
+      "date": "2014-08",
+      "quarter": "Q3 2014",
+      "decision": "Ferguson protests / Michael Brown shooting",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "No policing-reform API beyond the generic 'law' policy. The realworld event 'ferguson' at gfc2008 turn 27 is a PLAYER STATEMENT RESPONSE (doj-review/back-the-police/deflect).",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-026",
+      "date": "2015-07",
+      "quarter": "Q3 2015",
+      "decision": "Iran nuclear deal (JCPOA)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No foreign-policy, diplomacy, sanctions-removal, or treaty API. The 'international' budget line is generic aid/spending and does not model sanctions or nuclear diplomacy.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-027",
+      "date": "2017-12",
+      "quarter": "Q4 2017",
+      "decision": "TCJA / Tax Cuts and Jobs Act (corporate rate 35%->21%, individual cuts, SALT cap, repatriation)",
+      "classification": "partial",
+      "existingActions": 3,
+      "gap": "VAT must never proxy TCJA: applyPolicy('tax', slider) is a VAT replacement policy, completely unrelated to TCJA. applyPolicy('church', ...) is unrelated. The SALT cap, repatriation holiday, pass-through 199A deduction, and individual bracket restructuring are unrepresented because the simulation uses effective-rate instruments, not statutory bracket structures. The estate exclusion cannot be changed via applyTaxChange.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-028",
+      "date": "2018-12",
+      "quarter": "Q4 2018",
+      "decision": "First Step Act (federal criminal justice reform: retroactive sentencing, good-time credits)",
+      "classification": "partial",
+      "existingActions": 1,
+      "gap": "applyPolicy('law','community') is too narrow (community policing only). applyPolicy('law','tough') is the opposite direction. applyPolicy('drug','decriminalized') or 'legal' affects drug incarceration but First Step was broader (federal sentencing reform across offense types). No exact mapping.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-029",
+      "date": "2020-03",
+      "quarter": "Q1 2020",
+      "decision": "CARES Act ($1.76T pandemic response: direct payments, +$600 UI, PPP, state/local aid, airline/hospital grants)",
+      "classification": "partial",
+      "existingActions": 3,
+      "gap": "Composite COVID relief must not be silently equated to a generic Act. CARES was a composite of: (1) direct payments, (2) expanded UI (+$600/wk), (3) PPP loans, (4) state/local aid, (5) airline/hospital grants, (6) health testing/tracing. The simulation has no PPP loan mechanism, no airline-specific bailout, no state-aid formula, and no pandemic-specific health response. applyPolicy('welfare','ubi') at 3.0% GDP is far beyond CARES scale. The scenario_2016 scripted 'cares' act bundles all of this into one scripted macro shock.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-030",
+      "date": "2020-07",
+      "quarter": "Q3 2020",
+      "decision": "USMCA enters force (NAFTA successor)",
+      "classification": "partial",
+      "existingActions": 1,
+      "gap": "applyPolicy('tariffs', 0) only models the average tariff rate. It does not model trade agreements, rules of origin, labor standards, or dispute-resolution mechanisms. The 'trade' determinant is affected by tariffs but not by trade-agreement quality.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-031",
+      "date": "2020-12",
+      "quarter": "Q4 2020",
+      "decision": "Consolidated Appropriations Act, 2021 ($983B COVID relief title + FY21 appropriations)",
+      "classification": "partial",
+      "existingActions": 2,
+      "gap": "Composite act: COVID relief + regular appropriations. The simulation has no omnibus-appropriations mechanism. FY21 baseline spending is embedded in the budget categories. The COVID title is a subset of CARES-like relief. No exact mapping.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-032",
+      "date": "2021-03",
+      "quarter": "Q1 2021",
+      "decision": "American Rescue Plan ($1.8T: $1,400 checks, CTC expansion, state/local aid, ACA subsidies, UI extension)",
+      "classification": "partial",
+      "existingActions": 3,
+      "gap": "ARP is explicitly composite. The simulation has no child-tax-credit-specific mechanism (the 'tax' policy is VAT replacement, not child credits). No state-aid formula. The legacy act 'american_rescue' (js/legacy_acts.js line 184-193) exists and can be repealed but not enacted.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-033",
+      "date": "2021-11",
+      "quarter": "Q4 2021",
+      "decision": "IIJA / Infrastructure Investment and Jobs Act ($256B new money over baseline for roads, bridges, broadband, grid)",
+      "classification": "partial",
+      "existingActions": 1,
+      "gap": "applyPolicy('infra', 1.0) would be ~$248B/yr, roughly 10x IIJA's annual new money. The infra slider at 0.25 is the smallest nonzero step but materially overstates annual scale; no exact 0.10% setting exists. applyBudget('transport', 1.2) could supplement but transport is a subset of infrastructure and was not combined into a loose composite proxy.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-034",
+      "date": "2022-08",
+      "quarter": "Q3 2022",
+      "decision": "CHIPS and Science Act ($79B semiconductor incentives and science authorizations)",
+      "classification": "partial",
+      "existingActions": 2,
+      "gap": "No semiconductor-industry-specific policy or sector exists. The 'innovation' determinant is affected by science spending and infra, but CHIPS's specific mechanism (tax credits for domestic chip manufacturing, direct grants to fabs) is unrepresented. The legacy act 'chips' (js/legacy_acts.js line 206-215) can be repealed but not enacted.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-035",
+      "date": "2022-08",
+      "quarter": "Q3 2022",
+      "decision": "IRA / Inflation Reduction Act (clean-energy credits, Medicare drug pricing, IRS funding)",
+      "classification": "partial",
+      "existingActions": 2,
+      "gap": "No clean-energy-tax-credit-specific mechanism exists. The 'green_energy' NEW_SECTOR (js/data.js line 700) provides a generic demand/innovation boost but does not model IRA's specific credit structure (ITC, PTC, manufacturing credits). The legacy act 'ira' (js/legacy_acts.js line 195-204) can be repealed but not enacted.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-036",
+      "date": "2022-12",
+      "quarter": "Q4 2022",
+      "decision": "CAA 2023 / Consolidated Appropriations Act, 2023 ($1.7T FY23 omnibus)",
+      "classification": "unrepresented",
+      "existingActions": 0,
+      "gap": "No omnibus-appropriations mechanism. FY23 baseline spending is embedded in the budget category baselines. The $1.7T figure includes all discretionary and mandatory spending; the simulation's budget categories already contain these baselines. No player action maps to passing an appropriations bill.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-037",
+      "date": "2023-06",
+      "quarter": "Q2 2023",
+      "decision": "FRA / Fiscal Responsibility Act (debt-ceiling deal: discretionary caps, ~$1.5T 10-yr deficit reduction)",
+      "classification": "partial",
+      "existingActions": 2,
+      "gap": "No debt-ceiling mechanism, no automatic caps, no PAYGO or sequester trigger. The player must manually cut each budget category each turn to simulate capped spending. The 'interest' line cannot be cut and grows with debt.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-038",
+      "date": "2025-01",
+      "quarter": "Q1 2025",
+      "decision": "DOGE Executive Cuts (cost-cutting drive claiming $190-215B savings)",
+      "classification": "partial",
+      "existingActions": 2,
+      "gap": "No executive-order or agency-elimination mechanism exists. The simulation assumes Congress controls the budget. DOGE's specific actions (closing USAID, firing federal workers en masse, canceling contracts) are outside the simulation's scope.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-039",
+      "date": "2025-07",
+      "quarter": "Q3 2025",
+      "decision": "OBBBA / One Big Beautiful Bill Act ($3.4T tax-cut and spending package: TCJA extension, defense, immigration enforcement)",
+      "classification": "partial",
+      "existingActions": 3,
+      "gap": "OBBBA is explicitly composite ($3.4T = tax cuts + spending). No single action maps. applyPolicy('welfare','cash') or 'expanded' does not map to OBBBA's safety-net trims (Medicaid work requirements, SNAP cuts). The simulation has no Medicaid-work-requirement or SNAP-eligibility mechanism.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-040",
+      "date": "2017-01",
+      "quarter": "Q1 2017",
+      "decision": "Travel ban & Women's Marches (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "This is a REALWORLD EVENT with option IDs 'condemn', 'defend-order', 'deflect'. It is a PLAYER STATEMENT RESPONSE, not a government policy change. No applyPolicy action maps to a travel ban.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-041",
+      "date": "2017-08",
+      "quarter": "Q3 2017",
+      "decision": "Charlottesville rally (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'condemn', 'equivocate', 'deflect'. Player statement response only.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-042",
+      "date": "2017-10",
+      "quarter": "Q4 2017",
+      "decision": "TCJA signing ceremony (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'cheer', 'attack-giveaway', 'deflect'. This is a STATEMENT RESPONSE to the TCJA signing, NOT the policy enactment itself. The actual TCJA policy is mapped separately above via applyTaxChange.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-043",
+      "date": "2017-10",
+      "quarter": "Q4 2017",
+      "decision": "#MeToo reckoning (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'support-movement', 'urge-due-process', 'deflect'. Player statement response only. No harassment-policy or workplace-law API exists.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-044",
+      "date": "2018-02",
+      "quarter": "Q1 2018",
+      "decision": "Parkland shooting / gun-control movement (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'back-students', 'defend-2a', 'deflect'. Player statement response only. No gun-policy API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-045",
+      "date": "2018-06",
+      "quarter": "Q2 2018",
+      "decision": "Family separation at border (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'condemn', 'defend-deterrence', 'deflect'. Player statement response only. The 'immigration' policy options do not model family-separation specifically.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-046",
+      "date": "2018-09",
+      "quarter": "Q3 2018",
+      "decision": "Kavanaugh hearings (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'back-nominee', 'demand-investigation', 'deflect'. Player statement response only. No Supreme Court nomination API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-047",
+      "date": "2018-11",
+      "quarter": "Q4 2018",
+      "decision": "GM Lordstown layoffs (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'side-with-workers', 'market-realities', 'deflect'. Player statement response only. No plant-closure or industrial-policy API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-048",
+      "date": "2019-12",
+      "quarter": "Q4 2019",
+      "decision": "First impeachment (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'support-impeachment', 'witch-hunt', 'deflect'. Player statement response only. No impeachment-process API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-049",
+      "date": "2020-03",
+      "quarter": "Q1 2020",
+      "decision": "COVID-19 & CARES Act (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT 'covid-cares' with option IDs 'address-nation', 'downplay-reopen', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the pandemic/CARES Act, NOT the policy enactment itself. The actual CARES Act policy is mapped separately above. actId 'cares' links the event to the scripted act but the player options are statement responses only.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-050",
+      "date": "2020-05",
+      "quarter": "Q2 2020",
+      "decision": "George Floyd protests (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'march-with-protesters', 'law-and-order', 'deflect'. Player statement response only. No policing-reform API beyond generic 'law' policy.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-051",
+      "date": "2021-01",
+      "quarter": "Q1 2021",
+      "decision": "Capitol attack Jan 6 (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'condemn-insurrection', 'blame-fraud-claims', 'deflect'. Player statement response only.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-052",
+      "date": "2021-08",
+      "quarter": "Q3 2021",
+      "decision": "Afghanistan withdrawal (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'defend-withdrawal', 'call-it-abandonment', 'deflect'. Player statement response only. No troop-withdrawal API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-053",
+      "date": "2022-06",
+      "quarter": "Q2 2022",
+      "decision": "Dobbs / Roe v. Wade overturned (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'condemn-ruling', 'praise-ruling', 'deflect'. Player statement response only. No abortion-policy API.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-054",
+      "date": "2025-01",
+      "quarter": "Q1 2025",
+      "decision": "2025 Tariff Waves signing (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'cheer-tariffs', 'warn-retaliation', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the tariff announcement, NOT the policy enactment itself. The actual tariff policy is mapped separately above via applyPolicy('tariffs', 17).",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-055",
+      "date": "2025-07",
+      "quarter": "Q3 2025",
+      "decision": "OBBBA signing (player statement response event)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "REALWORLD EVENT with option IDs 'cheer-tax-cuts', 'attack-safety-net-cuts', 'deflect'. This is a PLAYER STATEMENT RESPONSE to the OBBBA signing, NOT the policy enactment itself. The actual OBBBA policy components are mapped separately above.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-056",
+      "date": "2008-03",
+      "quarter": "Q1 2008",
+      "decision": "Bear Stearns market event (BSC -84%, bank stocks reel)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-057",
+      "date": "2008-09",
+      "quarter": "Q3 2008",
+      "decision": "Lehman-AIG market event (Dow -777 pts, money markets freeze)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-058",
+      "date": "2009-06",
+      "quarter": "Q2 2009",
+      "decision": "GM Chapter 11 market event (GM delisted, old shares toward zero)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    },
+    {
+      "id": "coverage-gap-059",
+      "date": "2010-04",
+      "quarter": "Q2 2010",
+      "decision": "BP Deepwater Horizon market event (BP shares halve, dividend suspended)",
+      "classification": "exogenous-only",
+      "existingActions": 0,
+      "gap": "MARKET EVENT in gfc2008 scenario. Purely narrative/social texture. No player action.",
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "notExecuted": true,
+      "notTested": true,
+      "researchUse": "Representational and semantic mapping gap; no inferred effect size or priority from newsworthiness."
+    }
+  ],
+  "collectorContract": {
+    "generatedRequestsAreReviewedTargets": false,
+    "targetedModeInsertion": "prohibited_without_human_review",
+    "status": "pending_review",
+    "coefficientExtraction": "prohibited",
+    "automaticProductionEdits": false
+  },
+  "campaignPartyVoterMapping": {
+    "status": "not_measured",
+    "request": {
+      "id": "voter-mapping-gap",
+      "domain": "voter_blocs",
+      "gap": "No validated like-for-like mapping from player-party or voter-bloc approval to observed vote choice and turnout exists.",
+      "pillars": [
+        "electoral_behavior"
+      ],
+      "status": "pending_review",
+      "reviewStatus": "unreviewed",
+      "promotionStatus": "not_promoted",
+      "reviewedCollectorTarget": false,
+      "queries": [
+        {
+          "query": "validated vote choice turnout party approval measurement mapping ANES official election statistics",
+          "topicAny": [],
+          "methodAny": []
+        }
+      ],
+      "requiredReview": [
+        "source_provenance",
+        "methodology",
+        "construct_definition",
+        "unit_scale",
+        "time_basis",
+        "independence",
+        "transportability"
+      ],
+      "automaticCoefficientExtraction": "prohibited",
+      "automaticProductionEdits": false,
+      "empiricalPromotionPriority": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+## release/v0.8.3-audit...origin/release/v0.8.3-audit
+?? game/audits/2026-12-13/commands.jsonl
+?? game/observatory/.work/browser-observatory/desktop-reports.png
+?? game/observatory/.work/browser-observatory/downloaded-daily_status.json
+?? game/observatory/.work/browser-observatory/mobile-reports.png
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.csv
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.json
+?? game/observatory/.work/cadence-smoke/cadence_perturbations.md
+?? game/observatory/.work/cadence-smoke/cadence_trajectories.json
+?? game/observatory/.work/inspect_payload.py
+?? game/observatory/.work/mc-smoke/monte_carlo.json
+?? game/observatory/.work/mc-smoke/monte_carlo.md
+?? game/observatory/.work/mc-smoke/monte_carlo_samples.json
+?? game/observatory/.work/mc-smoke/monte_carlo_summary.csv
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo.json
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo.md
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo_samples.json
+?? game/observatory/.work/monte-carlo-reproduction/monte_carlo_summary.csv
+?? game/observatory/.work/payload_shapes.txt
+?? game/observatory/.work/update_formal_verification.py
+?? "push any left over P.txt"

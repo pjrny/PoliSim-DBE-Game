@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T17:05:32.033894Z",
+  "scope": "Diagnostic syntax-check orchestration only; no simulator mechanics or coefficients.",
+  "node": "v24.21.0",
+  "production_file_count": 91,
+  "equivalence": {
+    "identical_pass_fail": true,
+    "mismatches": [],
+    "controls": {
+      "valid_shebang_passed": true,
+      "invalid_syntax_failed_in_both": true
+    },
+    "comparison": "Normalized absolute path plus passed/failed status; diagnostic wording is not required to match."
+  },
+  "equivalence_initial_seconds": {
+    "baseline": 26.554472999996506,
+    "optimized": 0.3240781999193132
+  },
+  "optimized_equivalence_exit_code": 1,
+  "benchmark": {
+    "iterations": 5,
+    "alternating_order": true,
+    "measurements": [
+      {
+        "iteration": 1,
+        "order": [
+          "baseline",
+          "optimized"
+        ],
+        "baseline_seconds": 20.59631970000919,
+        "optimized_seconds": 0.3351798999356106,
+        "optimized_internal_parse_seconds": 0.08470409999999999,
+        "optimized_max_rss_kilobytes": 139988,
+        "speedup": 61.44855256525175
+      },
+      {
+        "iteration": 2,
+        "order": [
+          "optimized",
+          "baseline"
+        ],
+        "optimized_seconds": 0.38921190006658435,
+        "optimized_internal_parse_seconds": 0.10367860000000001,
+        "optimized_max_rss_kilobytes": 140032,
+        "baseline_seconds": 22.962669999920763,
+        "speedup": 58.997862079737104
+      },
+      {
+        "iteration": 3,
+        "order": [
+          "baseline",
+          "optimized"
+        ],
+        "baseline_seconds": 23.95140389993321,
+        "optimized_seconds": 0.3846989000448957,
+        "optimized_internal_parse_seconds": 0.1133801,
+        "optimized_max_rss_kilobytes": 140052,
+        "speedup": 62.260130967720464
+      },
+      {
+        "iteration": 4,
+        "order": [
+          "optimized",
+          "baseline"
+        ],
+        "optimized_seconds": 0.46563490002881736,
+        "optimized_internal_parse_seconds": 0.12754949999999998,
+        "optimized_max_rss_kilobytes": 140000,
+        "baseline_seconds": 23.70387440000195,
+        "speedup": 50.90656735252224
+      },
+      {
+        "iteration": 5,
+        "order": [
+          "baseline",
+          "optimized"
+        ],
+        "baseline_seconds": 25.464828800060786,
+        "optimized_seconds": 0.4265715000219643,
+        "optimized_internal_parse_seconds": 0.1162869,
+        "optimized_max_rss_kilobytes": 139820,
+        "speedup": 59.696507616541645
+      }
+    ],
+    "summary": {
+      "baseline": {
+        "n": 5,
+        "mean_seconds": 23.33581935998518,
+        "median_seconds": 23.70387440000195,
+        "min_seconds": 20.59631970000919,
+        "max_seconds": 25.464828800060786,
+        "stdev_seconds": 1.7812347449284214
+      },
+      "optimized": {
+        "n": 5,
+        "mean_seconds": 0.4002594200195745,
+        "median_seconds": 0.38921190006658435,
+        "min_seconds": 0.3351798999356106,
+        "max_seconds": 0.46563490002881736,
+        "stdev_seconds": 0.04890245483062233
+      },
+      "mean_speedup": 58.30173680570454,
+      "mean_seconds_saved_per_daily_run": 22.935559939965607,
+      "mean_percent_runtime_reduction": 98.2847852314716
+    }
+  },
+  "memory": {
+    "measured_node_executable": "C:\\Users\\oscar\\AppData\\Local\\Programs\\Kimi\\Kimi.exe",
+    "baseline_single_file_process": {
+      "peak_working_set_bytes": 134107136,
+      "samples": 62,
+      "exit_code": 0,
+      "output_tail": "",
+      "method": "Windows GetProcessMemoryInfo sampled at approximately 1 ms; one process only, not total system memory."
+    },
+    "optimized_batch_process": {
+      "peak_working_set_bytes": 143495168,
+      "samples": 151,
+      "exit_code": 1,
+      "output_tail": "{\"fileCount\":93,\"passed\":92,\"failed\":1,\"elapsedMilliseconds\":128.3595,\"maxRssKilobytes\":139992}\n",
+      "method": "Windows GetProcessMemoryInfo sampled at approximately 1 ms; one process only, not total system memory."
+    },
+    "optimized_max_rss_kilobytes_by_iteration": [
+      139988,
+      140032,
+      140052,
+      140000,
+      139820
+    ],
+    "comparability_note": "Baseline memory is one representative single-file parser process, not the sum of all sequential parser processes. Optimized RSS and working-set metrics use different definitions and are reported without claiming a like-for-like memory reduction."
+  },
+  "checker": {
+    "path": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\batch_syntax_check.js",
+    "sha256": "cfa54a31046c89574ddfa359a90e0f974df8546265110409cc683a0c6ef319ac"
+  },
+  "integration_decision": "integrate",
+  "limitations": [
+    "The optimized parser targets the current CommonJS .js inventory; it is not a general ECMAScript-module validator.",
+    "Wall timings include process startup and disk reads and vary with cache and machine load.",
+    "Syntax equivalence does not establish runtime correctness, empirical validity, or release readiness."
+  ]
+}

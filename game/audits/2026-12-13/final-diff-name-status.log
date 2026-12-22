@@ -1,0 +1,7 @@
+warning: in the working copy of 'game/reports/calibration-ledger.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'game/reports/index.html', LF will be replaced by CRLF the next time Git touches it
+M	game/observatory/data/discovered_online.json
+M	game/observatory/data/discovery_state.json
+M	game/observatory/data/observatory_data.js
+M	game/reports/calibration-ledger.jsonl
+M	game/reports/index.html

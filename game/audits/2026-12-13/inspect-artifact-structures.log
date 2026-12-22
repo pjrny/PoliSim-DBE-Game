@@ -1,0 +1,466 @@
+
+=== game/reports/2026-12-13/traces.json ===
+bytes 11506572
+{
+  "type": "dict",
+  "keys": [
+    "date",
+    "seedsPerScenario",
+    "scenarioIds",
+    "personaIds",
+    "runs",
+    "baselines",
+    "actuals"
+  ],
+  "fields": {
+    "date": {
+      "type": "str",
+      "value": "2026-12-13"
+    },
+    "seedsPerScenario": {
+      "type": "int",
+      "value": 10
+    },
+    "scenarioIds": {
+      "type": "list",
+      "length": 3,
+      "first": {
+        "type": "str",
+        "value": "gfc2008"
+      }
+    },
+    "personaIds": {
+      "type": "list",
+      "length": 5,
+      "first": {
+        "type": "str",
+        "value": "humanitarian"
+      }
+    },
+    "runs": {
+      "type": "list",
+      "length": 150,
+      "first": {
+        "type": "dict",
+        "keys": [
+          "scenarioId",
+          "personaId",
+          "seed",
+          "turns",
+          "trace",
+          "endState",
+          "strack"
+        ]
+      }
+    },
+    "baselines": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    },
+    "actuals": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    }
+  }
+}
+
+=== game/audits/2026-12-13/reproducibility-reports/2026-12-13/traces.json ===
+bytes 11506572
+{
+  "type": "dict",
+  "keys": [
+    "date",
+    "seedsPerScenario",
+    "scenarioIds",
+    "personaIds",
+    "runs",
+    "baselines",
+    "actuals"
+  ],
+  "fields": {
+    "date": {
+      "type": "str",
+      "value": "2026-12-13"
+    },
+    "seedsPerScenario": {
+      "type": "int",
+      "value": 10
+    },
+    "scenarioIds": {
+      "type": "list",
+      "length": 3,
+      "first": {
+        "type": "str",
+        "value": "gfc2008"
+      }
+    },
+    "personaIds": {
+      "type": "list",
+      "length": 5,
+      "first": {
+        "type": "str",
+        "value": "humanitarian"
+      }
+    },
+    "runs": {
+      "type": "list",
+      "length": 150,
+      "first": {
+        "type": "dict",
+        "keys": [
+          "scenarioId",
+          "personaId",
+          "seed",
+          "turns",
+          "trace",
+          "endState",
+          "strack"
+        ]
+      }
+    },
+    "baselines": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    },
+    "actuals": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    }
+  }
+}
+
+=== game/reports/2026-12-12/traces.json ===
+bytes 11506572
+{
+  "type": "dict",
+  "keys": [
+    "date",
+    "seedsPerScenario",
+    "scenarioIds",
+    "personaIds",
+    "runs",
+    "baselines",
+    "actuals"
+  ],
+  "fields": {
+    "date": {
+      "type": "str",
+      "value": "2026-12-12"
+    },
+    "seedsPerScenario": {
+      "type": "int",
+      "value": 10
+    },
+    "scenarioIds": {
+      "type": "list",
+      "length": 3,
+      "first": {
+        "type": "str",
+        "value": "gfc2008"
+      }
+    },
+    "personaIds": {
+      "type": "list",
+      "length": 5,
+      "first": {
+        "type": "str",
+        "value": "humanitarian"
+      }
+    },
+    "runs": {
+      "type": "list",
+      "length": 150,
+      "first": {
+        "type": "dict",
+        "keys": [
+          "scenarioId",
+          "personaId",
+          "seed",
+          "turns",
+          "trace",
+          "endState",
+          "strack"
+        ]
+      }
+    },
+    "baselines": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    },
+    "actuals": {
+      "type": "dict",
+      "keys": [
+        "gfc2008",
+        "realign2016",
+        "dbe2030"
+      ]
+    }
+  }
+}
+
+=== game/observatory/reports/2026-12-13/accuracy.json ===
+bytes 24556
+{
+  "type": "dict",
+  "keys": [
+    "meta",
+    "perEra",
+    "isolation",
+    "harnessAssertions"
+  ],
+  "fields": {
+    "meta": {
+      "type": "dict",
+      "keys": [
+        "source",
+        "generatedDate",
+        "cadence",
+        "calibrationDisclosure",
+        "normalizationNote",
+        "paths"
+      ]
+    },
+    "perEra": {
+      "type": "dict",
+      "keys": [
+        "control",
+        "bounded"
+      ]
+    },
+    "isolation": {
+      "type": "dict",
+      "keys": [
+        "comparedPreDecisionQuarters",
+        "firstDigestDifferenceTurn",
+        "expectedFirstDigestDifferenceTurn"
+      ]
+    },
+    "harnessAssertions": {
+      "type": "dict",
+      "keys": [
+        "passed",
+        "failureCount",
+        "failures"
+      ]
+    }
+  }
+}
+
+=== game/observatory/reports/2026-12-13/replay_historical_decisions.json ===
+bytes 212844
+{
+  "type": "dict",
+  "keys": [
+    "meta",
+    "control",
+    "bounded_decisions",
+    "iijaEndpointImpact",
+    "harnessAssertions"
+  ],
+  "fields": {
+    "meta": {
+      "type": "dict",
+      "keys": [
+        "timestamp",
+        "gameRoot",
+        "cadence",
+        "policyMode",
+        "replayOverdoseDriver",
+        "replayDriverDisclosure",
+        "replayOnlyOverdoseDriver",
+        "realworldEvents",
+        "weeklyEvents",
+        "aiAdministration",
+        "aiRival",
+        "presidencyControl",
+        "playerPartyControl",
+        "institutionalNote",
+        "coverageSummary",
+        "isolationDigest",
+        "iijaDisclosure",
+        "tariffDisclosure",
+        "calibrationDisclosure",
+        "sourceCitation",
+        "socialReferenceNote",
+        "medianIncomeReferenceNote",
+        "pollingNote",
+        "electionNote",
+        "isolationAudit"
+      ]
+    },
+    "control": {
+      "type": "dict",
+      "keys": [
+        "decisions",
+        "generatedWeeklyEventsUsed",
+        "stateDigests",
+        "annualRows",
+        "errorsByEra"
+      ]
+    },
+    "bounded_decisions": {
+      "type": "dict",
+      "keys": [
+        "decisions",
+        "generatedWeeklyEventsUsed",
+        "stateDigests",
+        "annualRows",
+        "errorsByEra"
+      ]
+    },
+    "iijaEndpointImpact": {
+      "type": "dict",
+      "keys": [
+        "gdp_level",
+        "gdp_nominal",
+        "unemployment",
+        "debt_gdp",
+        "inflation",
+        "med_income",
+        "revenue_bn",
+        "outlays_bn",
+        "homelessness",
+        "overdoses",
+        "incarcerated",
+        "education",
+        "innovation",
+        "competitiveness",
+        "military",
+        "trade",
+        "output",
+        "fincenter",
+        "reserve_fx"
+      ]
+    },
+    "harnessAssertions": {
+      "type": "dict",
+      "keys": [
+        "passed",
+        "failureCount",
+        "failures"
+      ]
+    }
+  }
+}
+
+=== game/observatory/reports/2026-12-13/counterfactuals.json ===
+bytes 141384
+{
+  "type": "dict",
+  "keys": [
+    "meta",
+    "control",
+    "branches",
+    "isolationAudit"
+  ],
+  "fields": {
+    "meta": {
+      "type": "dict",
+      "keys": [
+        "timestamp",
+        "gameRoot",
+        "scenarioId",
+        "cadence",
+        "maxTurns",
+        "decisionTurn",
+        "windowNote",
+        "branchCount",
+        "driverNote",
+        "determinismNote"
+      ]
+    },
+    "control": {
+      "type": "dict",
+      "keys": [
+        "label",
+        "preDigest",
+        "preDigestTurn",
+        "decisionTurn",
+        "finalSnapshot"
+      ]
+    },
+    "branches": {
+      "type": "list",
+      "length": 33,
+      "first": {
+        "type": "dict",
+        "keys": [
+          "id",
+          "policyId",
+          "label",
+          "type",
+          "decisionTurn",
+          "decisionDate",
+          "from",
+          "to",
+          "decision",
+          "isolation",
+          "deterministicHash",
+          "endpointDeltas",
+          "finalSnapshot"
+        ]
+      }
+    },
+    "isolationAudit": {
+      "type": "list",
+      "length": 33,
+      "first": {
+        "type": "dict",
+        "keys": [
+          "branch",
+          "preDigestMatch",
+          "controlPreDigest",
+          "treatmentPreDigest",
+          "firstDigestDiffTurn"
+        ]
+      }
+    }
+  }
+}
+
+=== game/observatory/reports/2026-12-13/promotion_gate_tests.json ===
+bytes 3224
+{
+  "type": "dict",
+  "keys": [
+    "meta",
+    "verdicts"
+  ],
+  "fields": {
+    "meta": {
+      "type": "dict",
+      "keys": [
+        "generatedAt",
+        "note"
+      ]
+    },
+    "verdicts": {
+      "type": "dict",
+      "keys": [
+        "endpointOnly",
+        "nonComparable",
+        "missingArtifact"
+      ]
+    }
+  }
+}

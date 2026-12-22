@@ -1,0 +1,17 @@
+rank,type,id,label,unit,relative_error_pct,status,promotion_status
+1,metric,inflation,CPI inflation,percentage points,49.55905265413804,pending_review,not_promoted
+2,metric,unemployment,Unemployment,percentage points,28.96174789528215,pending_review,not_promoted
+3,metric,debt_gdp,Debt/GDP,percentage points,16.377765562980116,pending_review,not_promoted
+4,metric,outlays_bn,Federal outlays,$bn SAAR,6.987280155247724,pending_review,not_promoted
+5,metric,revenue_bn,Federal receipts,$bn SAAR,5.736756461262622,pending_review,not_promoted
+6,metric,med_income,Median household income,dollars,3.9473368736026604,pending_review,not_promoted
+7,metric,gdp_nominal,Nominal GDP,$bn SAAR,3.0579373627493065,pending_review,not_promoted
+8,metric,gdp_level,Real GDP,$bn chained 2017,0.9219026526868549,pending_review,not_promoted
+1,determinant_mapping,output,output,index_unverified,33.296309737585375,pending_review,not_promoted
+2,determinant_mapping,reserve_fx,reserve_fx,index_unverified,22.40003536076528,pending_review,not_promoted
+3,determinant_mapping,competitiveness,competitiveness,index_unverified,16.380923055712536,pending_review,not_promoted
+4,determinant_mapping,education,education,index_unverified,6.581740976645436,pending_review,not_promoted
+5,determinant_mapping,innovation,innovation,index_unverified,5.108334241581304,pending_review,not_promoted
+6,determinant_mapping,fincenter,fincenter,index_unverified,4.437704700428679,pending_review,not_promoted
+7,determinant_mapping,military,military,index_unverified,4.360056258790436,pending_review,not_promoted
+8,determinant_mapping,trade,trade,index_unverified,2.0408163265306123,pending_review,not_promoted

@@ -1,0 +1,145 @@
+{
+  "freedomDividendContract": {
+    "detailedTextClaimsVatFunding": true,
+    "revAdd": 0,
+    "outlay": 2.9,
+    "revenueDeltaBn": 0,
+    "outlayDeltaBn": 426.7366820000002,
+    "contradiction": true
+  },
+  "noOpDebt": [
+    {
+      "scenarioId": "gfc2008",
+      "decomposition": {
+        "primaryBalanceFlowBn": -8935.864956193855,
+        "primaryDeficitFlowBn": 8935.864956193855,
+        "interestFlowBn": 11133.195985068172,
+        "totalDeficitFlowBn": 20069.06094126203,
+        "debtStockDeltaBn": 20069.06094126204,
+        "stockFlowReconciliationResidualBn": 1.0913936421275139e-11,
+        "maxPerTurnStockFlowResidualBn": 1.8189894035458565e-12,
+        "primaryPlusInterestMinusTotalFlowBn": -3.637978807091713e-12,
+        "nominalGdpDeltaBn": 11226.48479756514,
+        "debtGdpDeltaPoints": 49.579386243876,
+        "loggedCrisisOutlayFlowApproxBn": 440.58703426340867,
+        "crisisOutlayMeasurementNote": "Event amounts are derived from the engine log’s one-decimal share and unrounded post-turn nominal GDP; they are approximate flow components, not independent causal attribution."
+      },
+      "hazard": {
+        "maximum": 0.1355614834136653,
+        "firstAboveWarningThreshold": null,
+        "warningCount": 0,
+        "sourceConsequenceAudit": "engine.js computes the hazard and emits a one-time warning above 0.5; no event draw or other direct hazard consequence is referenced elsewhere in the JavaScript source. Interest and growth feedback are separate mechanisms."
+      },
+      "crisisEventCount": 8
+    },
+    {
+      "scenarioId": "realign2016",
+      "decomposition": {
+        "primaryBalanceFlowBn": -7277.765479032507,
+        "primaryDeficitFlowBn": 7277.765479032507,
+        "interestFlowBn": 30571.979162769472,
+        "totalDeficitFlowBn": 37849.744641801975,
+        "debtStockDeltaBn": 37849.74464180195,
+        "stockFlowReconciliationResidualBn": -2.1827872842550278e-11,
+        "maxPerTurnStockFlowResidualBn": 3.637978807091713e-12,
+        "primaryPlusInterestMinusTotalFlowBn": 7.275957614183426e-12,
+        "nominalGdpDeltaBn": 13706.30686264918,
+        "debtGdpDeltaPoints": 71.69524602090934,
+        "loggedCrisisOutlayFlowApproxBn": 210.52945551892927,
+        "crisisOutlayMeasurementNote": "Event amounts are derived from the engine log’s one-decimal share and unrounded post-turn nominal GDP; they are approximate flow components, not independent causal attribution."
+      },
+      "hazard": {
+        "maximum": 0.4228049205373038,
+        "firstAboveWarningThreshold": null,
+        "warningCount": 0,
+        "sourceConsequenceAudit": "engine.js computes the hazard and emits a one-time warning above 0.5; no event draw or other direct hazard consequence is referenced elsewhere in the JavaScript source. Interest and growth feedback are separate mechanisms."
+      },
+      "crisisEventCount": 4
+    },
+    {
+      "scenarioId": "dbe2030",
+      "decomposition": {
+        "primaryBalanceFlowBn": -28947.168862670747,
+        "primaryDeficitFlowBn": 28947.168862670747,
+        "interestFlowBn": 83743.14018112588,
+        "totalDeficitFlowBn": 112690.30904379665,
+        "debtStockDeltaBn": 112690.30904379662,
+        "stockFlowReconciliationResidualBn": -2.9103830456733704e-11,
+        "maxPerTurnStockFlowResidualBn": 1.4097167877480388e-11,
+        "primaryPlusInterestMinusTotalFlowBn": -1.4551915228366852e-11,
+        "nominalGdpDeltaBn": 33216.05100794639,
+        "debtGdpDeltaPoints": 98.8151200063619,
+        "loggedCrisisOutlayFlowApproxBn": 522.4445684526174,
+        "crisisOutlayMeasurementNote": "Event amounts are derived from the engine log’s one-decimal share and unrounded post-turn nominal GDP; they are approximate flow components, not independent causal attribution."
+      },
+      "hazard": {
+        "maximum": 0.5836390625209753,
+        "firstAboveWarningThreshold": {
+          "turn": 40,
+          "debtGdp": 196.63162971032287,
+          "fincenter": 75.00069816628672,
+          "hazard": 0.5012578506084119
+        },
+        "warningCount": 1,
+        "sourceConsequenceAudit": "engine.js computes the hazard and emits a one-time warning above 0.5; no event draw or other direct hazard consequence is referenced elsewhere in the JavaScript source. Interest and growth feedback are separate mechanisms."
+      },
+      "crisisEventCount": 8
+    }
+  ],
+  "ruleB": {
+    "runKey": "realign2016/nationalist/s2",
+    "isolation": {
+      "controlPreDigest": "edfc6e8804a492cdfb975c7d812655b6a9a1a0005a87cc43bd17aaac7973b789",
+      "treatmentPreDigest": "edfc6e8804a492cdfb975c7d812655b6a9a1a0005a87cc43bd17aaac7973b789",
+      "preDecisionDigestsMatch": true,
+      "immediatePostDecisionTurn": 15,
+      "immediatePostDecisionDigestsDiffer": true,
+      "firstSDifference": {
+        "turn": 16,
+        "control": 51.758671181961944,
+        "treatment": 51.499783646596924,
+        "treatmentMinusControl": -0.2588875353650195,
+        "original": 51.499783646596924,
+        "treatmentMinusOriginal": 0
+      },
+      "allOtherDecisionsFrozenByConstruction": true,
+      "expectedNonTargetDecisionSha256": "67cf1bebc72165a5dd6a570d90fbedf95bf8ef62be807f70ba99d9df9e7b545d",
+      "controlNonTargetDecisionSha256": "877782452458d4986877b8a8247e4cb8ec8c4fa85595c787fcf438d7108aa220",
+      "treatmentNonTargetDecisionSha256": "877782452458d4986877b8a8247e4cb8ec8c4fa85595c787fcf438d7108aa220",
+      "nonTargetSequencesMatch": false,
+      "controlFailures": [],
+      "treatmentFailures": []
+    },
+    "observedOriginal": {
+      "sAtTurn15": 52.745001250340984,
+      "sAtTurn23": 44.73706009996015,
+      "sChange15To23": -8.00794115038083,
+      "sAtTurn60": 49.32164465518339
+    },
+    "pairedResult": {
+      "controlSTurn15": 52.745001250340984,
+      "controlSTurn23": 44.92254711459431,
+      "treatmentSTurn15": 52.745001250340984,
+      "treatmentSTurn23": 44.73706009996015,
+      "controlSChange15To23": -7.822454135746675,
+      "treatmentSChange15To23": -8.00794115038083,
+      "treatmentMinusControlSTurn23": -0.1854870146341554,
+      "treatmentMinusControlSChange15To23": -0.1854870146341554,
+      "endpointDeltas": {
+        "debt_gdp": -3.4856224947426426,
+        "debt_bn": 13039.359093025792,
+        "gdp_nominal": 5562.387059010995,
+        "revenue_bn": 1830.7230266389888,
+        "outlays_bn": 3997.5381682169354,
+        "sentiment": 2.23013340516858,
+        "legitimacy": 2.2530029692526483,
+        "homelessness": 54.834480407931835,
+        "overdoses": 0,
+        "med_income": 10691.499695717823,
+        "S": -0.12710692470095353
+      },
+      "maximumAbsTreatmentMinusOriginalS": 0,
+      "treatmentMatchesOriginalSExactly": true
+    }
+  }
+}

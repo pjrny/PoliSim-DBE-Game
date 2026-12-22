@@ -1,0 +1,258 @@
+{
+  "week": "2026-W50",
+  "commands": [
+    {
+      "date": "2026-12-08",
+      "step": "run_nightly.js",
+      "duration_seconds": 47.902,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-08",
+      "step": "run_nightly.js",
+      "duration_seconds": 97.454,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-08",
+      "step": "run_accuracy.js",
+      "duration_seconds": 14.734,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_release_checks.js",
+      "duration_seconds": 144.921,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_nightly.js",
+      "duration_seconds": 22.86,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_nightly.js",
+      "duration_seconds": 21.625,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_accuracy.js",
+      "duration_seconds": 2.094,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_monte_carlo.js",
+      "duration_seconds": 141.625,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "step": "run_cadence.js",
+      "duration_seconds": 3.735,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_release_checks.js",
+      "duration_seconds": 80.438,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_nightly.js",
+      "duration_seconds": 21.781,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_nightly.js",
+      "duration_seconds": 22.047,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_accuracy.js",
+      "duration_seconds": 2.515,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_monte_carlo.js",
+      "duration_seconds": 136.985,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "step": "run_cadence.js",
+      "duration_seconds": 2.156,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_release_checks.js",
+      "duration_seconds": 102.765,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_nightly.js",
+      "duration_seconds": 28.921,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_nightly.js",
+      "duration_seconds": 28.047,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_accuracy.js",
+      "duration_seconds": 2.875,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_monte_carlo.js",
+      "duration_seconds": 145.75,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-11",
+      "step": "run_cadence.js",
+      "duration_seconds": 2.437,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-12",
+      "step": "run_nightly.js",
+      "duration_seconds": 72.315,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-12",
+      "step": "run_nightly.js",
+      "duration_seconds": 33.955,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-12",
+      "step": "run_accuracy.js",
+      "duration_seconds": 9.289,
+      "exit_code": 1
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_release_checks.js",
+      "duration_seconds": 92.344,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_nightly.js",
+      "duration_seconds": 26.281,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_nightly.js",
+      "duration_seconds": 21.406,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_accuracy.js",
+      "duration_seconds": 1.735,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_monte_carlo.js",
+      "duration_seconds": 165.953,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-13",
+      "step": "run_cadence.js",
+      "duration_seconds": 2.391,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_release_checks.js",
+      "duration_seconds": 146.5,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_nightly.js",
+      "duration_seconds": 53.125,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_nightly.js",
+      "duration_seconds": 43.157,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_accuracy.js",
+      "duration_seconds": 6.0,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_monte_carlo.js",
+      "duration_seconds": 320.297,
+      "exit_code": 0
+    },
+    {
+      "date": "2026-12-14",
+      "step": "run_cadence.js",
+      "duration_seconds": 3.031,
+      "exit_code": 0
+    }
+  ],
+  "successful_step_summaries": {
+    "run_accuracy.js": {
+      "n": 6,
+      "mean_seconds": 4.992166666666667,
+      "median_seconds": 2.6950000000000003,
+      "min_seconds": 1.735,
+      "max_seconds": 14.734
+    },
+    "run_cadence.js": {
+      "n": 5,
+      "mean_seconds": 2.75,
+      "median_seconds": 2.437,
+      "min_seconds": 2.156,
+      "max_seconds": 3.735
+    },
+    "run_monte_carlo.js": {
+      "n": 5,
+      "mean_seconds": 182.122,
+      "median_seconds": 145.75,
+      "min_seconds": 136.985,
+      "max_seconds": 320.297
+    },
+    "run_nightly.js": {
+      "n": 14,
+      "mean_seconds": 38.634,
+      "median_seconds": 28.484,
+      "min_seconds": 21.406,
+      "max_seconds": 97.454
+    },
+    "run_release_checks.js": {
+      "n": 5,
+      "mean_seconds": 113.39359999999999,
+      "median_seconds": 102.765,
+      "min_seconds": 80.438,
+      "max_seconds": 146.5
+    }
+  }
+}

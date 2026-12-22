@@ -1,0 +1,2694 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "daily-2026-12-09-v083-catchup",
+  "date": "2026-12-09",
+  "kind": "daily",
+  "status": "complete",
+  "started_at": "2026-12-18T15:58:49.164752Z",
+  "finished_at": "2026-12-18T16:05:21.772146Z",
+  "timezone": "America/Chicago",
+  "source": {
+    "repository": "pjrny/PoliSim-DBE-Game",
+    "branch": "release/v0.8.3-audit (local recovered copy)",
+    "commit": null,
+    "dirty": true,
+    "source_root": "game",
+    "candidate_version": "v0.8.3",
+    "matches_audited_candidate": true
+  },
+  "code_hashes": {
+    "game/js/engine.js": "ff4605c1c8eafc7bb058c5724409fc7a7a66ba555438d18369cfc5218b3decfb",
+    "game/js/data.js": "a49404b1cfd491db52229a412a409e552e1b2607594ff1bf6769ff8a3130fb6b",
+    "game/run_nightly.js": "0049a17252224ea4bc31499d8baab2f42603411c364ada424cff891a16d60801",
+    "game/replay_historical_decisions.js": "8d09461aab602e72f0704cc777853fb23548f483f2dc8096aaa214fd51515351",
+    "game/observatory/run_accuracy.js": "6b0c2afda23acd287141877562413cc7203d5411f57311b51b61cc96646edf1d",
+    "game/observatory/lib/counterfactuals.js": "f107573dd028a6fd78bad60b4ce0ebb613b37cf4286cc1695be42c59d9cbb5c7",
+    "game/observatory/lib/error_scorer.js": "7e341a95dbe5feb11f1a4b4da9e0808da1e02567b5840e91af21fb12045d08b0",
+    "game/observatory/lib/promotion_gates.js": "6a463afed98b090358df909173e596110f5bf0c48e8be93b8dfe47cc9fa40d50",
+    "game/observatory/scripts/collect_research.py": "8979cc33f8dfae67fb0c5336a6391b17d8b9d4436bd20bdffe0fc32215387e6d",
+    "game/observatory/scripts/build_deck_data.py": "4ccd892be71f0ffbd8daac01f1bb63fa6a206dd1e66d42a02be6ef23da8cf097",
+    "game/package-lock.json": "dce394e27dd80a690c9c7265296a74d7e5f4456ac92cfd206b6b2bf97d915de2",
+    "game/observatory/lib/diagnostic_runtime.js": "2aecf34def038d26d41408815bbd25544ad737db84add84cb684735644e49abc",
+    "game/observatory/lib/official_references.js": "df8ffd821f369101909a400dc8fab09f1788704e40d5f279e1333a5ea22c2c1f",
+    "game/observatory/lib/projection_statistics.js": "500a12016fe5f98ea8fba53e3aa9a344b4a1321393773b9c1a6125efa5387c45",
+    ".work/daily-orchestration-smoke/game/observatory/run_monte_carlo.js": "67b0d4638ed051d7286ac933ef1b5950f4b34b5e1309ce34ce7170a5b6c54588",
+    ".work/daily-orchestration-smoke/game/observatory/run_cadence.js": "54289179c8a4cd1edf2df19367eaebeafc1148ee04b3a136448178a2864dda89",
+    ".work/daily-orchestration-smoke/game/observatory/build_research_queue.js": "44fd42a59540e80eb0802dcbe5278c2bc1ff29b906b18f4a0f819a01ed8a35bb"
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--version"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/node-version.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "--version"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/python-version.log",
+      "duration_seconds": 0.079
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "-e",
+        "require('ajv/dist/2020');require('ajv-formats');require('playwright-core');console.log('locked dependencies available')"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/dependency-check.log",
+      "duration_seconds": 1.813
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\audit_vice.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-audit_vice.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\drift_demo.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-drift_demo.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\fiscal_test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-fiscal_test.log",
+      "duration_seconds": 0.484
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\act_studio.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-act_studio.log",
+      "duration_seconds": 0.5
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\act_timeline.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-act_timeline.log",
+      "duration_seconds": 0.531
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\acts_content.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-acts_content.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\ai_rival.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-ai_rival.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\attribution.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-attribution.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\big_cycle.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-big_cycle.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\campaign_state.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-campaign_state.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\candidates.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-candidates.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\compass.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-compass.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\compass_axes.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-compass_axes.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\compass_data.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-compass_data.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\data.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-data.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\delayed_outcomes.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-delayed_outcomes.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\det_rand.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-det_rand.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\devolution.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-devolution.log",
+      "duration_seconds": 0.454
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\education_sources.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-education_sources.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\electoral_college.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-electoral_college.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\engine.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-engine.log",
+      "duration_seconds": 0.5
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\event_queue.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-event_queue.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\fiscal_data.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-fiscal_data.log",
+      "duration_seconds": 0.468
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\fiscal_engine.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-fiscal_engine.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\fiscal_test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-fiscal_test.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\glossary.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-glossary.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\legacy_acts.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-legacy_acts.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\live_feed.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-live_feed.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\macro_v1.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-macro_v1.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\market_data.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-market_data.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\media_control.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-media_control.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\mod_loader.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-mod_loader.log",
+      "duration_seconds": 0.406
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\modes.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-modes.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\news.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-news.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\opposition.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-opposition.log",
+      "duration_seconds": 0.421
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\personas.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-personas.log",
+      "duration_seconds": 0.407
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\profiles.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-profiles.log",
+      "duration_seconds": 0.407
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\realworld_events.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-realworld_events.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\scenario_2016.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-scenario_2016.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\scenario_2030.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-scenario_2030.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\sector_matrix.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-sector_matrix.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\share_card.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-share_card.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\share_card_example.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-share_card_example.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\share_integration.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-share_integration.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\states.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-states.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\supreme_court.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-supreme_court.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\tax_ui.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-tax_ui.log",
+      "duration_seconds": 0.407
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\time_kernel.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-time_kernel.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\ui.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-ui.log",
+      "duration_seconds": 0.5
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\vice_act.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-vice_act.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\vnext_ui.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-vnext_ui.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\weekly_events.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-weekly_events.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\js\\world_powers.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-js-world_powers.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\app.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-app.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\counterfactuals.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-counterfactuals.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\diagnostic_runtime.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-diagnostic_runtime.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\error_scorer.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-error_scorer.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\official_references.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-official_references.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\projection_statistics.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-projection_statistics.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\lib\\promotion_gates.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-lib-promotion_gates.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\run_accuracy.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-run_accuracy.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\sw.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-sw.log",
+      "duration_seconds": 0.406
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\tests\\test_accuracy.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-observatory-tests-test_accuracy.log",
+      "duration_seconds": 0.485
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\replay_historical.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-replay_historical.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\replay_historical_decisions.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-replay_historical_decisions.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\run_nightly.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-run_nightly.log",
+      "duration_seconds": 0.485
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\build_lean_verification.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-build_lean_verification.log",
+      "duration_seconds": 0.484
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\build_release_research_log.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-build_release_research_log.log",
+      "duration_seconds": 0.406
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\dev_server.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-dev_server.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\render_social_card.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-render_social_card.log",
+      "duration_seconds": 0.484
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\run_release_checks.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-run_release_checks.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\validate_research_log.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-validate_research_log.log",
+      "duration_seconds": 0.5
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\scripts\\verify_http_preview.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-scripts-verify_http_preview.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\support_vnext_test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-support_vnext_test.log",
+      "duration_seconds": 0.516
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_ai_isolation.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_ai_isolation.log",
+      "duration_seconds": 0.485
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_browser_controls.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_browser_controls.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_campaign_cadence.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_campaign_cadence.log",
+      "duration_seconds": 0.484
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_candidate_elections.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_candidate_elections.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_court.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_court.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_election_resolution.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_election_resolution.log",
+      "duration_seconds": 0.469
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_finance_corrections.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_finance_corrections.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_industrial_dynamics.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_industrial_dynamics.log",
+      "duration_seconds": 0.454
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_media_outcomes.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_media_outcomes.log",
+      "duration_seconds": 0.562
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_nightly_rules.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_nightly_rules.log",
+      "duration_seconds": 0.422
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_theme_static.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_theme_static.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_time_macro.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_time_macro.log",
+      "duration_seconds": 0.438
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_vice_balance.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_vice_balance.log",
+      "duration_seconds": 0.437
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_vnext_integration.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_vnext_integration.log",
+      "duration_seconds": 0.453
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\test_weekly_events.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-test_weekly_events.log",
+      "duration_seconds": 0.454
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "--check",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\validate.js"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/syntax-validate.log",
+      "duration_seconds": 0.485
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "scripts/run_release_checks.js",
+        "--output",
+        "audits/2026-12-09/release-checks"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/release-checks.log",
+      "duration_seconds": 144.921
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "run_nightly.js",
+        "10",
+        "2026-12-09",
+        "reports"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/nightly.log",
+      "duration_seconds": 22.86
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "run_nightly.js",
+        "10",
+        "2026-12-09",
+        "audits/2026-12-09/reproducibility-reports"
+      ],
+      "cwd": "game",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/reproducibility-nightly.log",
+      "duration_seconds": 21.625
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/observatory-tests.log",
+      "duration_seconds": 3.109
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "scripts/collect_research.py",
+        "--date",
+        "2026-12-09"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/collect-research.log",
+      "duration_seconds": 5.516
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "run_accuracy.js",
+        "--date",
+        "2026-12-09",
+        "--game-root",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/accuracy.log",
+      "duration_seconds": 2.094
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\.work\\daily-orchestration-smoke\\game\\observatory\\build_research_queue.js",
+        "--report-dir",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\reports\\2026-12-09"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/research-queue.log",
+      "duration_seconds": 0.234
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\.work\\daily-orchestration-smoke\\game\\observatory\\run_monte_carlo.js",
+        "--date",
+        "2026-12-09",
+        "--game-root",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game",
+        "--out-dir",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\reports\\2026-12-09",
+        "--samples",
+        "8",
+        "--seeds",
+        "10",
+        "--bootstrap",
+        "200"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/monte-carlo.log",
+      "duration_seconds": 141.625
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\command-process-owner\\bin\\node.CMD",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\.work\\daily-orchestration-smoke\\game\\observatory\\run_cadence.js",
+        "--date",
+        "2026-12-09",
+        "--game-root",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game",
+        "--out-dir",
+        "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\reports\\2026-12-09",
+        "--years",
+        "1"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/cadence.log",
+      "duration_seconds": 3.735
+    },
+    {
+      "argv": [
+        "C:\\Users\\oscar\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "scripts/build_deck_data.py",
+        "--date",
+        "2026-12-09"
+      ],
+      "cwd": "game/observatory",
+      "exit_code": 0,
+      "log_path": "game/audits/2026-12-09/build-deck.log",
+      "duration_seconds": 0.391
+    }
+  ],
+  "configuration": {
+    "scenarios": [
+      "gfc2008",
+      "realign2016",
+      "dbe2030"
+    ],
+    "personas": [
+      "humanitarian",
+      "statesman",
+      "nationalist",
+      "machine",
+      "machiavelli"
+    ],
+    "seeds": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "cadence": "quarterly",
+    "turns": 60,
+    "counterfactual_decision_turn": 6,
+    "counterfactual_horizon_turns": 12
+  },
+  "artifacts": [
+    {
+      "path": "game/reports/2026-12-09/traces.json",
+      "sha256": "89de6b6213511919f09c48028f8c6a34d6ee93abdbfd31757f0a548f611bccae",
+      "bytes": 11506572,
+      "media_type": "application/json",
+      "role": "nightly-data-of-record-local"
+    },
+    {
+      "path": "game/reports/2026-12-09/summary.md",
+      "sha256": "8615c93036f140b9bb1d5ad5182d7c1ee9d892b79f1ca57f4ca057b94320f730",
+      "bytes": 8144,
+      "media_type": "text/markdown",
+      "role": "nightly-digest"
+    },
+    {
+      "path": "game/reports/2026-12-09/meta.json",
+      "sha256": "ebc5e19cd2e961b544369bb29b55ed2f115b6390f78ce3c74979face13db5cbb",
+      "bytes": 243,
+      "media_type": "application/json",
+      "role": "nightly-metadata"
+    },
+    {
+      "path": "game/reports/2026-12-09/report.html",
+      "sha256": "50337796dadfc2dabd6bbb2c5e67f350b787bc17bf161b7263a80c6f204f632d",
+      "bytes": 776888,
+      "media_type": "text/html",
+      "role": "nightly-full-report"
+    },
+    {
+      "path": "game/reports/2026-12-09/report-committed.html",
+      "sha256": "65187cc4b2e1ff1f853013158c38b9a4fa7cf18cd7d22eb0b17cccfb550e93cd",
+      "bytes": 30862,
+      "media_type": "text/html",
+      "role": "nightly-compact-report"
+    },
+    {
+      "path": "game/audits/2026-12-09/reproducibility-reports/2026-12-09/traces.json",
+      "sha256": "89de6b6213511919f09c48028f8c6a34d6ee93abdbfd31757f0a548f611bccae",
+      "bytes": 11506572,
+      "media_type": "application/json",
+      "role": "same-source-repeat-traces-local"
+    },
+    {
+      "path": "game/audits/2026-12-09/nightly-comparison.json",
+      "sha256": "50dc3ca2d9af213af323898f3a1df27337f313a684051afa5a3de0762255c2e3",
+      "bytes": 2251,
+      "media_type": "application/json",
+      "role": "cross-run-reproducibility"
+    },
+    {
+      "path": "game/audits/2026-12-09/release-checks/verification.json",
+      "sha256": "a10a5cf02c8778a3deec1ff8281022c87e79112b136b7ac3c2ecf779efc39397",
+      "bytes": 11085,
+      "media_type": "application/json",
+      "role": "structural-test-ledger"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/accuracy.json",
+      "sha256": "5d9355f877229d70f401b5d6766229275f530857b4f987fddea843727ec96386",
+      "bytes": 24481,
+      "media_type": "application/json",
+      "role": "historical-replay-scores"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/accuracy.md",
+      "sha256": "4fb546577bbb7047f8dc4f27b2c161e4f210060bd842f3a8f9301f7c8ef37e88",
+      "bytes": 15934,
+      "media_type": "text/markdown",
+      "role": "historical-replay-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/replay_historical_decisions.json",
+      "sha256": "da86a3168393af9990d5c3176b6583aa86de636b3f64daf3d302233d90ffa7ae",
+      "bytes": 212829,
+      "media_type": "application/json",
+      "role": "historical-replay-data"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/historical_decision_coverage.json",
+      "sha256": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "bytes": 51312,
+      "media_type": "application/json",
+      "role": "coverage-input-snapshot"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/counterfactuals.json",
+      "sha256": "ddba6e107827dc2f17777386a9b19c2814ad45944ea21f5d2e98f361e1f67557",
+      "bytes": 141369,
+      "media_type": "application/json",
+      "role": "paired-counterfactuals"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/counterfactuals_trajectories.json",
+      "sha256": "dbfae8cc1b50bb4a54625c6abb846dff2d13cbf13aa9fc8aa87f086f1dbe44d5",
+      "bytes": 576223,
+      "media_type": "application/json",
+      "role": "counterfactual-trajectories"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/promotion_gate_tests.json",
+      "sha256": "47279bbbfc487550304b70fca37961784767d73a70608008f8f74ba130c96d84",
+      "bytes": 3224,
+      "media_type": "application/json",
+      "role": "promotion-gate-negative-controls"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/monte_carlo.json",
+      "sha256": "2459171edd49c5a864c800c5f28af9f50faceb780df01100b08ba3ef9a61b216",
+      "bytes": 322056,
+      "media_type": "application/json",
+      "role": "monte-carlo-scenario-quantiles"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/monte_carlo_samples.json",
+      "sha256": "25d417db12d5eaad06436631bc3cb0e8922c086f6a97a05d1da0dce17ff73de6",
+      "bytes": 4634560,
+      "media_type": "application/json",
+      "role": "monte-carlo-raw-ledger-local"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/monte_carlo_summary.csv",
+      "sha256": "a3e308640f25fcfc4c53d38f91c8742b2f33d8d952c4154b2927b91ec6832c9a",
+      "bytes": 72590,
+      "media_type": "text/csv",
+      "role": "monte-carlo-summary-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/monte_carlo.md",
+      "sha256": "d927ad60df3ab66e3dc2476dc3eec0602783cecc34c4ade5906f8b761ea4b253",
+      "bytes": 20653,
+      "media_type": "text/markdown",
+      "role": "monte-carlo-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/cadence_perturbations.json",
+      "sha256": "983b972213026d219cebcfa21dc974c8a5211f962d1462158929db2e046193a0",
+      "bytes": 67106,
+      "media_type": "application/json",
+      "role": "cadence-perturbation-results"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/cadence_trajectories.json",
+      "sha256": "bc0f4b775dea5cb5d649166bd791c4420551f5ef302a2d0ed7b51dd640c5d0c8",
+      "bytes": 194482,
+      "media_type": "application/json",
+      "role": "cadence-full-trajectories-local"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/cadence_perturbations.csv",
+      "sha256": "45df5049123b0b74768edb19c983c5610a29f28ed4fd2f46812bf777d84e6be6",
+      "bytes": 12263,
+      "media_type": "text/csv",
+      "role": "cadence-summary-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/cadence_perturbations.md",
+      "sha256": "002d9d1286afa22156e05a1b0e55a49b7eec446c092eba21526e74093651ce09",
+      "bytes": 1434,
+      "media_type": "text/markdown",
+      "role": "cadence-digest"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/research_priority_queue.json",
+      "sha256": "6ac7c7d471550ecb652c79ec9250f53589c7da0b7dee1d441e6d30c3ae81f172",
+      "bytes": 82811,
+      "media_type": "application/json",
+      "role": "drift-ranked-pending-research-queue"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/research_priority_queue.csv",
+      "sha256": "be3b904c868f6f408e6a5912442e3373b5477f63a90b621deedb505ed2dc53f1",
+      "bytes": 1661,
+      "media_type": "text/csv",
+      "role": "research-queue-table"
+    },
+    {
+      "path": "game/observatory/reports/2026-12-09/research_priority_queue.md",
+      "sha256": "4b3f4777e5c61fb08c1d990edbb70c94ffba588a762fee50178d6be18bcc3c79",
+      "bytes": 1156,
+      "media_type": "text/markdown",
+      "role": "research-queue-digest"
+    },
+    {
+      "path": "game/observatory/data/observatory_data.js",
+      "sha256": "61822298de68e8b0d2e59f57d9498cdba94cde18ef5a7faa5ceb5541d6dcdb99",
+      "bytes": 630071,
+      "media_type": "application/javascript",
+      "role": "compiled-observatory-payload"
+    }
+  ],
+  "tests": [
+    {
+      "suite": "test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "a8c863eec91fa407d79d40f1e76b03a451b01aa7c015ee960b986e5f99e4f580"
+    },
+    {
+      "suite": "test_time_macro.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "9a3b11ce1e1bad305a2e0928b4c4ae89a501d7fc0e1e347c075c399c74ac284f"
+    },
+    {
+      "suite": "fiscal_test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "58fd73678b8d8cdc592c1bcd35127fbafe70aaa9886f68cfb9db12387a8e00ac"
+    },
+    {
+      "suite": "test_finance_corrections.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "10b3dbc0c42a9632366d93ae3443879e825ffcf6af597d5da47f50461fed71b0"
+    },
+    {
+      "suite": "test_media_outcomes.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "1c32265b1b7d5973fe42b562ae76f9305540203f97540721d23ad9b2fab700d9"
+    },
+    {
+      "suite": "test_industrial_dynamics.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "6b71417493335501569182658c46b75ac2571550641bca518030ebe86ad3a94b"
+    },
+    {
+      "suite": "test_campaign_cadence.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "8ee6b2009b8a2087a4761a79e03bdb5bf13f5595640e1cc46966a352e04cf7d7"
+    },
+    {
+      "suite": "test_vnext_integration.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "570e3492d125198db966a564bd966ced3779aabdbcfbcbcbd872dae1ca1beaf0"
+    },
+    {
+      "suite": "test_nightly_rules.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "005577560096ec58d8c5e42297f0327edff6f8363ce7828dd1e25f3192a6db1f"
+    },
+    {
+      "suite": "test_ai_isolation.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "9cb0a41f7a91975d1ed2734c5c0b4363a99203a9b6146e2122bf0f470a47aef4"
+    },
+    {
+      "suite": "test_candidate_elections.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "6400da5286f5fb3d32de30115c47e03fc38f2752a7108106a62a5aa78f646bc0"
+    },
+    {
+      "suite": "test_election_resolution.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "2f56c2631ba57520c84e77663d0e45e6b23a61ce3c2725a71c7f7968b5d6f5d2"
+    },
+    {
+      "suite": "test_court.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "bca5aa8d6a29722764563f39f1e2817c84367ad7fb253fa0c9a6bf4a33d95b40"
+    },
+    {
+      "suite": "support_vnext_test.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "634ab4ce1caa3f07477bdc9b91769af6a40bae1e60b15881be536100b0e1d2bf"
+    },
+    {
+      "suite": "test_theme_static.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "cd38bd61ba93106400e84eb3aa9bc5e9f5baaeabb5b411581d656d2c0fdfd5a8"
+    },
+    {
+      "suite": "test_vice_balance.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "886dd00c0379f6935f75ac83c811fb1714c86d6a170903595058337f953101a4"
+    },
+    {
+      "suite": "test_weekly_events.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "a6b196ef55d61f8932ef08f620607726661301df642d2549ac41034a359f8209"
+    },
+    {
+      "suite": "validate.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "fcdd767e17f90b0f9d0a91ad548a79fdebb51ea45dc816101dbca483f140c39e"
+    },
+    {
+      "suite": "observatory/tests/test_accuracy.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "7bf88a04e43532a2bd345cf5a7b60ebf95d2bbc2b960924bdade7b86a6d2e37d"
+    },
+    {
+      "suite": "test_browser_controls.js",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "1e912382e00ebaed105e4bf81e75d61af7fe6b0c89fd7474b57801778e403c20"
+    },
+    {
+      "suite": "research-log.schema.json + example",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "0a46c9cf17ee13db6a47f6e19610f6a31e4fa1df60653f71ebb779c0d4d2e0f6"
+    },
+    {
+      "suite": "observatory Python unittest",
+      "status": "passed",
+      "passed": 9,
+      "failed": 0,
+      "not_run": 0,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "ae51f947920a8848e9ca409b625507b477527e0266f9d7413a8ebe000b68ddab"
+    },
+    {
+      "suite": "accuracy orchestration",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "2a23d8368e96e422c7a6cb9d64baf2b3562dbcf993062fd1bf8ab2d40ba4b7a4"
+    },
+    {
+      "suite": "Monte Carlo scenario diagnostics",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "dbe7e6b450d23a46fda43000027f1a3dd6145d729e01d65cb0da96a33dcd11ee"
+    },
+    {
+      "suite": "cadence and small-perturbation diagnostics",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "f3b551a101b217c54d7523dce95dc7ada12af566907f938300f34dac2b314288"
+    },
+    {
+      "suite": "Observatory deck build",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "not_run": null,
+      "messages": [
+        "Observed exit code 0; see archived output."
+      ],
+      "log_sha256": "fdb62ad265f838ddd5aadd6ce70fb505b64ad85f46063b03fb9139f2103fc078"
+    }
+  ],
+  "metrics": {
+    "run_count": 150,
+    "flags_by_rule": {
+      "B": 1,
+      "C": 150
+    },
+    "noop_debt_gdp_delta_points": {
+      "gfc2008": 49.6,
+      "realign2016": 71.7,
+      "dbe2030": 98.8
+    },
+    "replay_errors": [
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:gdp_level",
+        "n": 9,
+        "mae": 149.24330254161558,
+        "rmse": 187.00875578670255,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:gdp_nominal",
+        "n": 9,
+        "mae": 175.9992547403397,
+        "rmse": 229.62696742324823,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:unemployment",
+        "n": 9,
+        "mae": 1.2893129681032773,
+        "rmse": 1.5063016217732084,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:debt_gdp",
+        "n": 9,
+        "mae": 13.895805349893818,
+        "rmse": 14.887853139248822,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:inflation",
+        "n": 9,
+        "mae": 0.7694197050148525,
+        "rmse": 0.9296568456032592,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:revenue_bn",
+        "n": 9,
+        "mae": 119.154253217998,
+        "rmse": 150.14406217901487,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "fred:outlays_bn",
+        "n": 9,
+        "mae": 200.07042764114306,
+        "rmse": 266.88942913694177,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:gdp_level",
+        "n": 8,
+        "mae": 216.36162634446464,
+        "rmse": 273.4167321417219,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:gdp_nominal",
+        "n": 8,
+        "mae": 1232.2042157265773,
+        "rmse": 1557.759517224559,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:unemployment",
+        "n": 8,
+        "mae": 1.7092152947262291,
+        "rmse": 1.7377700975265284,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:debt_gdp",
+        "n": 8,
+        "mae": 20.722772044140598,
+        "rmse": 21.52791338613176,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:inflation",
+        "n": 8,
+        "mae": 1.7195205586029527,
+        "rmse": 2.617043114213285,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:med_income",
+        "n": 8,
+        "mae": 3163.605227294209,
+        "rmse": 3642.2369114484477,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:revenue_bn",
+        "n": 8,
+        "mae": 322.68413955606,
+        "rmse": 431.3677330898282,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "fred:outlays_bn",
+        "n": 8,
+        "mae": 501.0596326440673,
+        "rmse": 557.034587646855,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:homelessness",
+        "n": 9,
+        "mae": 20.85153995038498,
+        "rmse": 23.561412399247285,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:overdoses",
+        "n": 9,
+        "mae": 1896.0559376519684,
+        "rmse": 2301.7283229338227,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:incarcerated",
+        "n": 9,
+        "mae": 0.014657453986796002,
+        "rmse": 0.01738072413315091,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "social:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:homelessness",
+        "n": 8,
+        "mae": 46.345419067441455,
+        "rmse": 79.51174986677438,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:overdoses",
+        "n": 8,
+        "mae": 5865.2963817471755,
+        "rmse": 6629.185374385406,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:incarcerated",
+        "n": 8,
+        "mae": 0.11057263949073054,
+        "rmse": 0.14759464228613423,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "social:med_income",
+        "n": 8,
+        "mae": 3163.605227294209,
+        "rmse": 3642.2369114484477,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:education",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:innovation",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:competitiveness",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:military",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:trade",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:output",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:fincenter",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2008-2016",
+        "metric": "determinants:reserve_fx",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:education",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 4.911720676097125,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:innovation",
+        "n": 8,
+        "mae": 4.150521571284809,
+        "rmse": 4.219529792489625,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:competitiveness",
+        "n": 8,
+        "mae": 12.674739214357572,
+        "rmse": 12.777661460712693,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:military",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 3.952847075210474,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:trade",
+        "n": 8,
+        "mae": 1.375,
+        "rmse": 1.9685019685029528,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:output",
+        "n": 8,
+        "mae": 24.888991528845068,
+        "rmse": 25.105840118228265,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:fincenter",
+        "n": 8,
+        "mae": 3.95510431425706,
+        "rmse": 4.0417615691892825,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "control",
+        "era": "2017-2024",
+        "metric": "determinants:reserve_fx",
+        "n": 8,
+        "mae": 16.520026078564396,
+        "rmse": 16.644244422645542,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:gdp_level",
+        "n": 9,
+        "mae": 149.24330254161558,
+        "rmse": 187.00875578670255,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:gdp_nominal",
+        "n": 9,
+        "mae": 175.9992547403397,
+        "rmse": 229.62696742324823,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:unemployment",
+        "n": 9,
+        "mae": 1.2893129681032773,
+        "rmse": 1.5063016217732084,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:debt_gdp",
+        "n": 9,
+        "mae": 13.895805349893818,
+        "rmse": 14.887853139248822,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:inflation",
+        "n": 9,
+        "mae": 0.7694197050148525,
+        "rmse": 0.9296568456032592,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:revenue_bn",
+        "n": 9,
+        "mae": 119.154253217998,
+        "rmse": 150.14406217901487,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "fred:outlays_bn",
+        "n": 9,
+        "mae": 200.07042764114306,
+        "rmse": 266.88942913694177,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:gdp_level",
+        "n": 8,
+        "mae": 210.71385667318282,
+        "rmse": 264.8632090946514,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:gdp_nominal",
+        "n": 8,
+        "mae": 1220.794403088145,
+        "rmse": 1538.9820920680365,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:unemployment",
+        "n": 8,
+        "mae": 1.6979903765410116,
+        "rmse": 1.72578757881932,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:debt_gdp",
+        "n": 8,
+        "mae": 20.589846789071963,
+        "rmse": 21.401363355954786,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:inflation",
+        "n": 8,
+        "mae": 1.7155315412028298,
+        "rmse": 2.6135025486897265,
+        "unit": "percentage_points",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:med_income",
+        "n": 8,
+        "mae": 3148.409092165737,
+        "rmse": 3628.2627906280914,
+        "unit": "$",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:revenue_bn",
+        "n": 8,
+        "mae": 318.6550430242273,
+        "rmse": 425.8445678057444,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "fred:outlays_bn",
+        "n": 8,
+        "mae": 470.6380867121718,
+        "rmse": 521.0396765634281,
+        "unit": "$bn",
+        "reference_class": "official_fred",
+        "comparable": true
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:homelessness",
+        "n": 9,
+        "mae": 20.85153995038498,
+        "rmse": 23.561412399247285,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:overdoses",
+        "n": 9,
+        "mae": 1896.0559376519684,
+        "rmse": 2301.7283229338227,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:incarcerated",
+        "n": 9,
+        "mae": 0.014657453986796002,
+        "rmse": 0.01738072413315091,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "social:med_income",
+        "n": 9,
+        "mae": 2924.1520432881694,
+        "rmse": 3548.5517896194233,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:homelessness",
+        "n": 8,
+        "mae": 46.407643515431374,
+        "rmse": 79.60930237193018,
+        "unit": "k",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:overdoses",
+        "n": 8,
+        "mae": 5865.2963817471755,
+        "rmse": 6629.185374385406,
+        "unit": "annual",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:incarcerated",
+        "n": 8,
+        "mae": 0.11057263949073054,
+        "rmse": 0.14759464228613423,
+        "unit": "millions",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "social:med_income",
+        "n": 8,
+        "mae": 3148.409092165737,
+        "rmse": 3628.2627906280914,
+        "unit": "$",
+        "reference_class": "authored_bundled_reference",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:education",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:innovation",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:competitiveness",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:military",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:trade",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:output",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:fincenter",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2008-2016",
+        "metric": "determinants:reserve_fx",
+        "n": 0,
+        "mae": null,
+        "rmse": null,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:education",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 4.911720676097125,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:innovation",
+        "n": 8,
+        "mae": 4.150521571284809,
+        "rmse": 4.219529792489625,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:competitiveness",
+        "n": 8,
+        "mae": 12.674739214357572,
+        "rmse": 12.777661460712693,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:military",
+        "n": 8,
+        "mae": 3.875,
+        "rmse": 3.952847075210474,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:trade",
+        "n": 8,
+        "mae": 1.375,
+        "rmse": 1.9685019685029528,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:output",
+        "n": 8,
+        "mae": 24.88932966822592,
+        "rmse": 25.106155973912248,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:fincenter",
+        "n": 8,
+        "mae": 3.95510431425706,
+        "rmse": 4.0417615691892825,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      },
+      {
+        "arm": "bounded",
+        "era": "2017-2024",
+        "metric": "determinants:reserve_fx",
+        "n": 8,
+        "mae": 16.520026078564396,
+        "rmse": 16.644244422645542,
+        "unit": "index",
+        "reference_class": "authored_scenario",
+        "comparable": false
+      }
+    ],
+    "counterfactuals": {
+      "branch_count": 33,
+      "all_pre_decision_digests_match": true,
+      "first_divergence_turn": 6,
+      "all_stated_debt_checks_pass": true
+    },
+    "reproducibility": {
+      "compared_runs": 150,
+      "decision_trace_mismatches": 0,
+      "runs_with_scalar_end_state_differences": 0,
+      "largest_absolute_numeric_difference": 0.0,
+      "largest_relative_numeric_difference": 0.0
+    }
+  },
+  "research": {
+    "new_pending_review": 12,
+    "metadata_screened_relevant": 10,
+    "approved": 0,
+    "rejected": 0,
+    "duplicates": 4,
+    "query_errors": 0,
+    "deck_records": 184,
+    "source_snapshot_hashes": {
+      "game/observatory/data/historical_decision_coverage.json": "48b761a7c1f6c3e49c6487f8444bee1f65e60a4c7308f903ad35bf1609687268",
+      "game/observatory/data/foundations.json": "3682a00bc4c4878f9792998747fb54ee180669337947560f81ee7584e1fadeb1",
+      "game/observatory/data/discovered_online.json": "806d76fc9df32e79d3d44896a89a09b724671677bbd24b210a7e97858238b29e",
+      "game/observatory/data/discovery_state.json": "48c99f30b3b110b1fe1e82ba4debfb132bd639f1e9d3d0e2e7e4c6989994be55",
+      "game/observatory/data/observatory_data.js": "61822298de68e8b0d2e59f57d9498cdba94cde18ef5a7faa5ceb5541d6dcdb99"
+    },
+    "holdout_disclosure": "Annual observations through 2024 were inspected during discovery; corrected GFC growth, early cyclical receipts, social equations and the replay-only overdose driver are calibration targets or fitted reduced-form components, so there is no pristine holdout through 2024 and internal determinism is not empirical accuracy."
+  },
+  "findings": [
+    {
+      "id": "D20261209-C",
+      "severity": "S1",
+      "class": "calibration",
+      "summary": "All 150 nightly runs triggered RULE C; no-op debt/GDP also escalated in every scenario.",
+      "reproduction": "Run the recorded nightly command and inspect summary.md and traces.json.",
+      "evidence_paths": [
+        "game/reports/2026-12-09/summary.md",
+        "game/reports/2026-12-09/traces.json"
+      ],
+      "disposition": "weekly_candidate"
+    },
+    {
+      "id": "D20261209-B",
+      "severity": "S2",
+      "class": "inference",
+      "summary": "1 RULE B policy-window association remains a screening signal, not a causal estimate.",
+      "reproduction": "Inspect realign2016/nationalist/s2 and isolate frozen co-decisions before attribution.",
+      "evidence_paths": [
+        "game/reports/2026-12-09/summary.md",
+        "game/observatory/reports/2026-12-09/counterfactuals.json"
+      ],
+      "disposition": "reproduce"
+    },
+    {
+      "id": "D20261209-HOLDOUT",
+      "severity": "S1",
+      "class": "evidence",
+      "summary": "No pristine empirical holdout exists through 2024; replay scores are in-sample diagnostics.",
+      "reproduction": "Read calibrationDisclosure in the dated accuracy.json.",
+      "evidence_paths": [
+        "game/observatory/reports/2026-12-09/accuracy.json"
+      ],
+      "disposition": "document_only"
+    }
+  ],
+  "claims": {
+    "deterministic_replay_observed": true,
+    "pristine_empirical_holdout": false,
+    "causal_identification": false,
+    "lean_machine_checked": false,
+    "github_push_observed": false,
+    "release_download_verified": false,
+    "external_publication_observed": false
+  }
+}

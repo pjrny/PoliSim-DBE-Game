@@ -1,0 +1,94 @@
+PASS system theme follows dark OS preference at first paint
+PASS all seven main tabs are present
+PASS GFC Govern starts through the real scenario/mode UI
+PASS Report exposes six research/roadmap links whose local targets all exist
+PASS paper PDF and Markdown are real downloadable Report resources
+PASS median-income education popup exposes its FRED source link
+PASS education popup title retains dark readable contrast on its white dialog
+PASS metric source links use safe new-tab isolation
+PASS median-income popup documents the accepted annual compounding equation
+PASS Escape dismisses metric education and restores keyboard focus
+PASS Enter opens a focused metric trigger and places keyboard focus inside the dialog
+PASS overdose popup links both historical data and contextual policy evidence
+PASS overdose popup documents the accepted joint ODE and scoped ramp
+PASS Overview includes Continuous Campaign
+PASS Overview includes Outcome Attribution
+PASS Overview includes Delayed Decisions & Results
+PASS Overview includes Owned-Media Suppression
+PASS Big Cycle rendering preserves engine state and creates no parallel model
+PASS Big Cycle view renders all 18 engine determinants
+PASS Big Cycle view reports engine elapsed-time stage state
+PASS theme cycle selects and persists explicit dark
+PASS theme cycle selects and persists light
+PASS theme cycle returns to system without losing dark OS resolution
+PASS system theme survives reload
+PASS system theme follows a live OS switch to light
+PASS candidate and congressional previews persist no nominees or results
+PASS candidate preview renders multiple ballot lines and attributes
+PASS regional decision resolves once with exact PC/fund costs
+PASS delayed outcome card links cause, active status, and current effect
+PASS delayed outcome expands to timing and its related news/social entry
+PASS owned-media suppression logs attempt/memory and charges exact costs
+PASS attribution selector renders domestic/external/cyclical decomposition after a real turn
+PASS sector transition button commits an ownership Act and PC cost
+PASS conversion control executes coalition_broker
+PASS conversion control executes fundraiser_callin
+PASS conversion control executes paid_grassroots
+PASS conversion control executes access_for_contribution
+PASS conversion control executes independent_advocacy
+PASS Super PAC creation transfers initial funding into exactly one committee
+PASS Super PAC external receipt credits the selected committee
+PASS oversized Super PAC receipt is rejected without changing committee, pool, or campaign funds
+PASS Super PAC independent expenditure is recorded
+PASS Treasury-to-SWF capitalization updates cash and principal
+PASS SWF asset purchase converts cash to an equal-value investment
+PASS acquisition control records purchase value, funding, and holding
+PASS Campaign opens the real Budget & Tax editor
+PASS tax editor applies a bounded rate and logs the change
+PASS tax editor can eliminate a federal tax
+PASS tax editor can re-enable an eliminated tax
+PASS losing the presidency opens Opposition Command without resetting play
+PASS opposition control executes bargain
+PASS opposition control executes obstruct
+PASS opposition control executes oversight
+PASS opposition control executes amend
+PASS opposition control executes court_challenge
+PASS opposition control executes state_lab
+PASS SWF and acquisition controls disable during opposition
+PASS opposition-only institutional campaign conversion executes
+PASS all sector transition controls disable during opposition
+PASS Budget & Tax controls disable during opposition
+PASS return to power restores governing state in the same campaign
+PASS manual rival-turn spam control is absent
+PASS reduced-motion preference disables Campaign transitions
+PASS theme control is keyboard focusable
+PASS dark theme recolors the actual page surface, not only cards
+PASS Campaign bar labels use a readable dark-theme text token
+PASS 1440px Campaign layout has no page-width overflow
+PASS 390px Campaign layout has no page-width overflow
+PASS 390px Dashboard education popup and source links stay within the settled mobile layout
+PASS fresh campaign exposes Establish Treasury before public-cash controls
+PASS Treasury establishment opens the account without creating cash or debt
+PASS Treasury debt issuance adds exactly $10,000M cash, $10,000M interface debt, and $10bn federal debt
+PASS Treasury debt issuance preserves campaign and Super PAC financial firewalls
+PASS Treasury UI explains legal cash sources and the absence of free money
+PASS VAT Act at 100 enables 25% VAT, activates full replacement, and disables every other tax instrument
+PASS full VAT replacement counts positive net tax revenue exactly once and keeps every diagnostic field finite
+PASS VAT replacement preserves Social Security, Medicare, and Medicaid benefit outlays
+PASS vice options render clickable evidence/source links
+PASS vice option button charges exact PC and stores one current option with one voter queue entry
+PASS restricted gambling applies one 0.3-point harm stock, a two-quarter voter transition, and a 0.5-year cooldown
+PASS voter-bloc modal explains representation, drivers, makeup, voting behavior, sourced turnout, and sources
+PASS voter-bloc modal distinguishes influence weight from population/turnout and supplies source links
+PASS Campaign UI explains independent per-action calendar-quarter slots
+PASS Ad Blitz charges $25M once and records its authored calendar quarter
+PASS used Ad Blitz locks only itself while Debate remains independently available
+PASS disabled same-quarter campaign control cannot charge funds or increment counters again
+PASS Ad Blitz becomes available only after actual turn advancement reaches a new calendar quarter
+PASS desktop live feed is docked left and Event Center is docked right without overlap
+PASS Realignment starts the player on the N ballot line
+PASS N Court UI fills one genuine vacancy with a centrist nominee and one PC charge
+PASS zero browser/page console errors
+PASS zero external network requests under file://
+
+Browser checks: 92 passed, 0 failed.

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-17",
+  "mode": "foundation",
+  "domain": "health_drugs",
+  "queries": [
+    {
+      "query": "drug decriminalization overdose causal evidence conflicting studies",
+      "returned": 8,
+      "new": 6,
+      "relevantNew": 2,
+      "duplicates": 2,
+      "screenedOut": 4
+    },
+    {
+      "query": "incarceration crime deterrence Becker evidence review",
+      "returned": 8,
+      "new": 8,
+      "relevantNew": 2,
+      "duplicates": 0,
+      "screenedOut": 6
+    }
+  ],
+  "newRecords": 14,
+  "relevantNewRecords": 4,
+  "duplicates": 2,
+  "screenedOut": 10,
+  "errors": [],
+  "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+  "lowYieldRuns": 0,
+  "domainStopped": false
+}

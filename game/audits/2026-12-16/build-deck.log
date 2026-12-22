@@ -1,0 +1,15 @@
+{
+  "output": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\data\\observatory_data.js",
+  "records": 242,
+  "rawCounts": {
+    "foundations": 35,
+    "discoveries": 187,
+    "datasets": 17,
+    "repositories": 3
+  },
+  "duplicatesRemoved": 0,
+  "accuracyDirectory": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\reports\\2026-12-16",
+  "accuracyRun": true,
+  "counterfactualRun": true,
+  "productionHashesMatch": true
+}

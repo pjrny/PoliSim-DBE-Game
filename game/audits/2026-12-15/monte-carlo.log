@@ -1,0 +1,23 @@
+Monte Carlo cells: 10; executed sample paths: 80
+Monte Carlo cells: 20; executed sample paths: 160
+Monte Carlo cells: 30; executed sample paths: 240
+Monte Carlo cells: 40; executed sample paths: 320
+Monte Carlo cells: 50; executed sample paths: 400
+Monte Carlo cells: 60; executed sample paths: 480
+Monte Carlo cells: 70; executed sample paths: 560
+Monte Carlo cells: 80; executed sample paths: 640
+Monte Carlo cells: 90; executed sample paths: 720
+Monte Carlo cells: 100; executed sample paths: 800
+Monte Carlo cells: 110; executed sample paths: 880
+Monte Carlo cells: 120; executed sample paths: 960
+Monte Carlo cells: 130; executed sample paths: 1040
+Monte Carlo cells: 140; executed sample paths: 1120
+Monte Carlo cells: 150; executed sample paths: 1200
+{
+  "outDir": "C:\\Users\\oscar\\Downloads\\PsyPoliEcoBusSim\\feature-W51\\repo\\game\\observatory\\reports\\2026-12-15",
+  "cells": 150,
+  "executedSamplePaths": 1200,
+  "internalNoOpBaselinePathsAlsoExecuted": 1200,
+  "summaryRows": 216,
+  "productionSourcesUnchanged": true
+}

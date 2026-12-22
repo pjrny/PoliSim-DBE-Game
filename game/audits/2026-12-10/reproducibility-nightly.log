@@ -1,0 +1,4 @@
+nightly 2026-12-10: 150 runs (10 seeds × 5 personas × 3 scenarios) in 21570ms
+  traces.json sha256[0:16] = 013c6b1ca6df7f71 · 11134 KB
+  calibration flags: 151 (C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,B,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C)
+  wrote audits\2026-12-10\reproducibility-reports\2026-12-10/{traces.json,report.html,report-committed.html,summary.md,meta.json} + index.html + ledger
